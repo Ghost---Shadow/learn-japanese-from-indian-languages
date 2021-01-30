@@ -64,6 +64,8 @@ aru = hoy
 teru = hocche
 daro = deshou = hote pare
 kamoshiremasen = na hote pare
+hyottoshite = hote pare?
+moshiya = hote pare
 
 tsumori = ichha/(korbo-i)
 
@@ -118,6 +120,10 @@ tsuikai = smaran
 hima = khali
 amari = ar/khub (e.g. ar chinta koro na)
 amarini = taihen = khub
+chou = khub
+
+bimi = susadhu
+oyeshii = susadhu
 
 kiku = sona/jigesh kora
 miru = dhekha
@@ -154,12 +160,13 @@ doko = where = kothay
 nani = what = ki 
 itsu = when = kokhon
 ikutsu = how many = koto gulo
-dou = how = ki bhabe
+dou = how = ki bhabe/kemon
 dou desu ka = kamon hoto?
 naze = why = keno
 ikura = how much = kotota
 doredake = koto obdi / kotota
 dochira = kon
+dochirasama = ke?
 dokomo = sob jaygaye
 dokonimo = kothau na
 nanikano = kono karone
@@ -204,6 +211,8 @@ nigeru = palano
 isoide = taratari kore
 magaru = fera/ghora (turn)
 ryokou = ghora (travel)
+dekiru = hoye jabe
+ni natte = hoye jabo/jabe
 
 uchi = bari
 kuruma = gari
@@ -218,6 +227,8 @@ kita = ashechi(lam)
 modoru = fera
 
 chotto = ektu
+nanka = ektu
+nanka sa = ektu alada
 takusan = onek
 ooki = boro 
 chisana = chhoto
@@ -257,6 +268,7 @@ modochatta = fire gelo
 me = chok
 karada = bodon/deho
 onaka = pet/khide
+hara = pet
 atama = matha
 hana = nak
 hoho = gal
@@ -319,6 +331,7 @@ daga = kintu
 demo = kintu
 kedo = kintu
 shikashi = kintu
+dakedo = kintu
 
 atsui node mado wo akeru = gorom bole janala ta kholo (more polite)
 atsui kara mado wo akeru = gorom bole janala ta kholo
@@ -340,6 +353,7 @@ soreto = ta chara
 konohou = ei ta
 
 omoi = bhaba / bhari
+omoitsuku = bhablam
 karui = halka
 
 yori = theke 
@@ -411,6 +425,10 @@ denai = na hole (is not)
 ikutsu = koto gulo
 ikutsuka = koekta
 ikutsumo = onekta
+
+kanari = onekta
+ippai = onekta
+peko = bhukartho
 
 6 ji = 6 ta
 
@@ -512,4 +530,32 @@ kusuri wo nonda hou ga ii desu yo = oshud khele bhalo hoto
 mou yoru osoi kara, denwa wo kakenai hou ga ii desu = khub rat eshegache bole, phone na korle-i bhalo hoto
 yoru = kache eshe jaowa
 
+subeki = korte hobe
+subeki koto = korar jinish
+okusu na koto = bhoyer byapar
+
+naraku = narak (https://www.youtube.com/watch?v=HE-T7VmGVm4)
+
+kanarazu = sorboda
+
+omachi = rice used in sake production
+ohiru = lunch
+gohan = rice/food
+okashi = misti (confectionary)
+
+
+kansei = sesh
+kekkyoku = seshe
+saisho = shuru
+maki = ?
+igo = tar por
+
+tokoro = jayga
+tokorode = by the way (formal) / Jeta bolchilam
+chinamini = by the way (informal) / jai hok
+sawaide = holla korcho
+
+tsukurou = thik kora
+
+bu = department
 
