@@ -82,6 +82,7 @@ yomu = pora (read)
 sagero = tola/pora (hang)
 furi = pora/nama (rainfall/descend)
 ochiru = pora (fall down)
+taore = pora (fall down)
 oite iru = pore ache/rakha ache (kept on)
 
 kakeru = WTF???
@@ -559,3 +560,22 @@ tsukurou = thik kora
 
 bu = department
 
+fuku = jama
+nozomu = ichha
+mezurashii = utbhot
+erabu = choose
+ikinari = hotath kore
+kangae = bhabna
+kangaeru = bhabbo
+dashi = bar kora
+
+dotarakotara = ei oi
+masaka = hotei pare na = ashombhob
+
+mattaku = ek dom
+uma = ghora
+sokode = ekhon theke? = tarpor?
+suku = chaoa = pochondo kora
+
+medatsu = conspicuous
+arienai = ashombhob
