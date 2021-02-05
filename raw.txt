@@ -58,7 +58,7 @@ ku = tai = chai
 iru = hoy (non-living) = chai
 aru = hou (living)
 
-suru = kora
+suru = kora / cholbe
 yaru = kora
 aru = hoy
 teru = hocche
@@ -143,6 +143,7 @@ kana = tai na/hoy na/bujhi
 karakai = khapano/thatta
 kochira = e dike
 mattaku = ek dom
+mochiron = oboshoii
 koso = ek dom thik
 kochirakoso = It is I who should say so
 
@@ -162,11 +163,14 @@ nani = what = ki
 itsu = when = kokhon
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
+donna = which = kon ta
+dono = which = kon ta
+donnani = how much = koto ta
 dou desu ka = kamon hoto?
 naze = why = keno
 ikura = how much = kotota
 doredake = koto obdi / kotota
-dochira = kon
+dochira = kon dike
 dochirasama = ke?
 dokomo = sob jaygaye
 dokonimo = kothau na
@@ -245,8 +249,11 @@ kane = taka
 mochi = ala
 kanemochi = taka ala
 takai = uchu / dami
+nedan = dam
 otakai = ohonkari
-yasui = shoshta
+yasui = shoshta (adjective)
+yasu = shosta (verb)
+yasuku = shosta (adverb)
 
 sasiburi = onek din
 kairu = fera
@@ -331,8 +338,11 @@ kiru = chera
 daga = kintu
 demo = kintu
 kedo = kintu
-shikashi = kintu
+shikashi = kintu = ta holeo
 dakedo = kintu
+
+samui = thanda (bad)
+suzushii = thanda (good)
 
 atsui node mado wo akeru = gorom bole janala ta kholo (more polite)
 atsui kara mado wo akeru = gorom bole janala ta kholo
@@ -414,7 +424,13 @@ tooku = door
 
 takusan tabetemo, futorimasen = onek khele-o, mota hobe na
 
+suku = pochondo kora (verb)
+sukunai = kom (adjective)
+ooi = onek (adjective)
+
 jikan = somoe/ghonta
+
+sentaku = jama dhoa
 
 nemu = ghumano (verb)
 nemui = ghum (adjective)
@@ -524,6 +540,11 @@ shisugiru koto = shisugi = beshi korle
 mou tatemasen = ar darate parche na
 
 nasasugimasu = ek dom nai
+nagasugimasu = khub lomba
+
+naga = lomba
+mijika = choto/khato
+nasa = nai = nai
 
 hou ga ii desu = bhalo hoto
 kusuri wo nonda hou ga ii desu yo = oshud khele bhalo hoto
@@ -574,8 +595,23 @@ masaka = hotei pare na = ashombhob
 
 mattaku = ek dom
 uma = ghora
-sokode = ekhon theke? = tarpor?
+sokode = ekhon theke = tar por? = er por?
 suku = chaoa = pochondo kora
 
 medatsu = conspicuous
 arienai = ashombhob
+
+ookii = big (adjective)
+ookiku = big (adverb)
+
+satou = chini
+hanbun = ordhek
+
+nibai = dugun
+
+mokuteki = uddesho
+
+iro = rong
+kiiro = holudh
+akai = lal
+ao = shobuj/nil
