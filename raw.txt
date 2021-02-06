@@ -17,6 +17,7 @@ hazure = chorom
 
 kare = she (masculine)
 kanojo = she (feminine)
+joshi = meye
 
 kara = theke / jonne / bole
 dakara = se jonne
@@ -118,6 +119,8 @@ hito = lok/byakti (gender neutral)
 
 tsuikai = smaran
 
+nagare = chole galo/hole galo/boye galo/bheshe galo
+
 hima = khali
 amari = ar/khub (e.g. ar chinta koro na)
 amarini = taihen = khub
@@ -159,23 +162,27 @@ moshiwake = jodi hetu?
 moshikashite = jodi hoy to
 
 doko = where = kothay
-nani = what = ki 
+nani = what = ki
+dare = ke
 itsu = when = kokhon
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
-donna = which = kon ta
+donna = ki rokom
 dono = which = kon ta
 donnani = how much = koto ta
 dou desu ka = kamon hoto?
 naze = why = keno
 ikura = how much = kotota
 doredake = koto obdi / kotota
+dore = konta
 dochira = kon dike
 dochirasama = ke?
 dokomo = sob jaygaye
 dokonimo = kothau na
 nanikano = kono karone
 kazu = sonkha
+soko/asoko = ota/okhane
+ano/sono hito wa = oi lok ta
 
 shika = sudhu
 dake = byas / chara
@@ -303,6 +310,7 @@ jouzu = ustad
 heta = adokkho / durbol
 
 shokudo = khaowar ghor
+shoku = khaowar
 okawari = ar ekta (another helping)
 
 kai = bar
@@ -314,7 +322,7 @@ nozoi = sorano
 
 inaka = grameen
 
-yappari = ek dom (?)
+yappari = ek dom (?)/ ta holeo
 
 kanata = o pare
 
@@ -474,9 +482,13 @@ nara = conditions on events which are beyond control (if it rains)
 watashi wa otoko dattara, ragubi- ga shitai desu = Ami jodi chele hotam, tahole ragbi keltam (exception)
 natsu yasumi ga kitara, oosaka e ikimasu = Gorom jokhon porbe, tokhon Osaka e jabo (exception)
 
+moshi = jodi
+
+oshii = hotashajonok
+
 kinzo = dhatu
 bubun = ongsho
-yoku = bhalo kore 
+yoku = bhalo kore/onek bar
 ana = phuto
 hakari = maap
 naka = bhetore
@@ -564,7 +576,11 @@ omachi = rice used in sake production
 ohiru = lunch
 gohan = rice/food
 okashi = misti (confectionary)
+okashii = obak/ashchorjo
 
+dostano = ki holo(?)
+
+hijo = emergency
 
 kansei = sesh
 kekkyoku = seshe
@@ -615,3 +631,9 @@ iro = rong
 kiiro = holudh
 akai = lal
 ao = shobuj/nil
+
+kamawanai = jae ashe na
+
+mendokusai = biroktikor
+
+hage = nyara/takla
