@@ -20,7 +20,7 @@ kanojo = she (feminine)
 joshi = meye
 
 kara = theke / jonne / bole
-dakara = se jonne
+dakara = da kara = se jonne / tar jonne
 node = jonne / bole 
 nanode = jonne / bole
 made = obdi
@@ -40,9 +40,13 @@ moshiwake arimasen = sorry (very formal)
 sumimasen = sorry
 gomenasai = sorry (informal)
 
+soto = baire
+naibu = bhitore
+
+fukuzatsu = jotil
+
 ii = bhalo
 yosa = bhalo
-yoku = bhalo
 warui = kharap
 iie = na
 hai = ha
@@ -70,7 +74,6 @@ moshiya = hote pare
 
 tsumori = ichha/(korbo-i)
 
-itsumo = sob somoe
 kau = kena
 
 kaburu = pora (hat)
@@ -89,7 +92,7 @@ oite iru = pore ache/rakha ache (kept on)
 kakeru = WTF???
 yoru = WTF???
 
-tamesu = chesta
+tamesu = chesta kora
 ichido = ek bar
 ichiban saisoni = prothom
 nandomo = bohu bar
@@ -135,7 +138,6 @@ yobu = daka
 yuu = bola
 hanashi = kothabarta
 
-yoku = sundorbhabe
 
 sai = boyeshe
 
@@ -165,6 +167,7 @@ doko = where = kothay
 nani = what = ki
 dare = ke
 itsu = when = kokhon
+itsumo = sob somoe
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
 donna = ki rokom
@@ -183,6 +186,16 @@ nanikano = kono karone
 kazu = sonkha
 soko/asoko = ota/okhane
 ano/sono hito wa = oi lok ta
+? = jodi
+
+toru = neowa
+morau = paowa
+kureru = deowa
+
+akeru = khola
+shimeru = bondho kora
+
+chousen = chesta
 
 shika = sudhu
 dake = byas / chara
@@ -202,6 +215,7 @@ katachi = rokom
 nanimonai = kichu na
 
 koko = eta
+sonna koto = ei jinish
 asoko = oita
 
 yuube = sondha
@@ -216,7 +230,7 @@ deru = berono
 dekake = berobo byas (deru + dake?)
 itte = jaowa
 aruku = hata
-sanpo = chola
+sanpo = chola / hata
 tobu = ora
 hashiru = dourano
 nigeru = palano
@@ -229,6 +243,7 @@ ni natte = hoye jabo/jabe
 uchi = bari
 kuruma = gari
 tomeru = thamano
+owari = shesh
 yamu = thama
 shashin = chobi
 
@@ -248,6 +263,8 @@ chisana = chhoto
 okinakereba ikemasen = you have to get up = na utle cholbe na
 okinakereba narimasen = you have to get up = na utle hobe na
 okinakutemo ii desu = na utle o thik ache
+
+nakute = chere
 
 hanadzi = nosebleed
 makase = leave it to me
@@ -309,6 +326,12 @@ mo X = X-o
 jouzu = ustad
 heta = adokkho / durbol
 
+yasumu = onuposhthith (verb)
+
+kotae = uttor (answer)
+
+tsugou = poristhiti
+
 shokudo = khaowar ghor
 shoku = khaowar
 okawari = ar ekta (another helping)
@@ -369,13 +392,17 @@ hokkaidou to oosaka to dochira ga atsui desu ka
 to = ba / ar (and) / na
 soretomo = ta na hole
 soreto = ta chara
+katsu = ta charao
 konohou = ei ta
+sorehodo = otota
 
 omoi = bhaba / bhari
 omoitsuku = bhablam
 karui = halka
 
-yori = theke 
+kowaremashita = dhongshegyachilo
+
+yori = theke
 nihon wa amerika yori chiisai desu = Japan ta America theke chhoto hoi
 
 onjin na hito = bhalo chele
@@ -393,6 +420,7 @@ kuse = obbhash
 warau = hasha
 e(ee) = chobi
 miseru = dekhano
+au = dekha (to meet)
 roku = satisfactory
 wanai = osojho/otulonio
 kuchi = mukh (mouth)
@@ -405,6 +433,14 @@ sakeru = avoid
 yugameru = bakano
 omoide = memories
 tsuyoi = potent
+
+kyonen = goto bochor
+nen = bochor
+kinou = goto kal
+ashita = agami kal
+kyou = ajke
+
+de = te
 
 kuse ni = obbhash-e 
 
@@ -447,6 +483,11 @@ inai = bhetore
 nai = nai
 denai = na hole (is not)
 
+wakari = bojha
+shiru = jana
+
+Sonna koto shitteru = ei jinish jana
+
 ikutsu = koto gulo
 ikutsuka = koekta
 ikutsumo = onekta
@@ -474,6 +515,8 @@ narubeku = jotota sombhob/jodi sombhob
 ? = jokhon
 ? = tokhon
 
+nyu-su wo kiite, bikkurishimashita = khobor ta shun-e chomkegyachilam
+
 permissiveness(tara > nara > to)
 
 tara = conditions on intentional actions (if you drink), wishes
@@ -488,7 +531,7 @@ oshii = hotashajonok
 
 kinzo = dhatu
 bubun = ongsho
-yoku = bhalo kore/onek bar
+yoku = bhalo kore/onek bar/sundorbhabe
 ana = phuto
 hakari = maap
 naka = bhetore
