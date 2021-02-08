@@ -173,6 +173,7 @@ dou = how = ki bhabe/kemon
 doushite = kano/ki karone/ki bhabe/ki kore
 donna = ki rokom
 dono = which = kon ta
+dono kurai = koto ta/koto khon
 donnani = how much = koto ta
 dou desu ka = kamon hoto?
 naze = why = keno
@@ -285,7 +286,8 @@ sekinin = dayetto
 
 sodate = palon kora
 
-make = har (defeat)
+make = makeru = har (defeat)
+shouri = kachi = jeet (victory)
 
 oru = bhanga
 
@@ -549,6 +551,9 @@ wazato = ichha kore
 
 kimochi = laga
 
+hajime = shuru
+dashi = shuru?
+
 http://www.languagesgulper.com/eng/Bengali.html
 https://en.wikipedia.org/wiki/Japanese_verb_conjugation
 
@@ -684,7 +689,7 @@ hage = nyara/takla
 
 yakusoku wo shita noni, kanojo wa kimasendeshita = Kotha ta diye o, meye ta ashe nai
 
-noni = tobuo
+noni = tobuo/holeo/ta holeo
 
 ichinichijuu = puro din
 isshou = puro jibon
@@ -710,3 +715,30 @@ watashi wa yamano san ni nihongo wo oshiete moraimashita = amake Yamano da Japan
 yamano san wa [watashi ni] nihongo wo oshiete kuremashita = Yamano da [ama ke] Japani ta shikhiye diyechilo (receiver is grateful and giver is voluntary)
 
 https://www.learn-japanese-adventure.com/
+
+nani shite no = ki holo
+
+yotte = tai?
+
+komakai = choto byapar/kom byapar/kom kotha
+
+karite = dhar (borrower)
+
+kono mama = e bhabhe (at this rate)
+
+kurai = gurai = kom beshi
+heikin = kom beshi (average)
+
+kakete mite = chesta kore dakho
+
+soko = Ek dom tolae (bottom)
+
+damasu = thokano (verb)
+
+nakanaka = besh bhalo
+
+mokkai = abar
+
+shuufuku = thik (repair)
+
+Kankeinai = unrelated = jay ashe na = 
