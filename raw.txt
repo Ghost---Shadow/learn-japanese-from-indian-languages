@@ -52,7 +52,7 @@ iie = na
 hai = ha
 
 tabun = bod hoy 
-kurai = praye
+kurai = praye/ondhokar
 sassuru = guess
 
 We can say, "Donatsu wa atsui" = "Donuts are hot", but we dont say, "Donuts are eat", so in that case, we must use "ga".
@@ -170,6 +170,7 @@ itsu = when = kokhon
 itsumo = sob somoe
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
+doushite = kano/ki karone/ki bhabe/ki kore
 donna = ki rokom
 dono = which = kon ta
 donnani = how much = koto ta
@@ -188,9 +189,7 @@ soko/asoko = ota/okhane
 ano/sono hito wa = oi lok ta
 ? = jodi
 
-toru = neowa
-morau = paowa
-kureru = deowa
+
 
 akeru = khola
 shimeru = bondho kora
@@ -599,6 +598,8 @@ nagasugimasu = khub lomba
 
 naga = lomba
 mijika = choto/khato
+semai = choto/abodho (cramped)
+hiroi = boro/proshosto (spacious)
 nasa = nai = nai
 
 hou ga ii desu = bhalo hoto
@@ -680,3 +681,32 @@ kamawanai = jae ashe na
 mendokusai = biroktikor
 
 hage = nyara/takla
+
+yakusoku wo shita noni, kanojo wa kimasendeshita = Kotha ta diye o, meye ta ashe nai
+
+noni = tobuo
+
+ichinichijuu = puro din
+isshou = puro jibon
+kenmei = jorse
+isshoukenmei = puro jore
+
+kekka = fol (result)
+
+kazoku = poribar
+
+ni = ke/te
+
+ageru = deowa
+kureru = deowa
+morau = deowa/paowa/neowa?
+toru = neowa
+
+yuzuru = diye deowa
+
+watashi wa kazoku ni shashin wo misemashita = ami poribar ke photo ta dekhiyechilam (stating the fact)
+watashi wa kazoku ni shashin wo misete agemashita = ami poribar ke photo ta dekhiye diyechilam (receiver is grateful but the offer was forced)
+watashi wa yamano san ni nihongo wo oshiete moraimashita = amake Yamano da Japani shikhiye diyechilo (receiver is grateful and the offer was requested?)
+yamano san wa [watashi ni] nihongo wo oshiete kuremashita = Yamano da [ama ke] Japani ta shikhiye diyechilo (receiver is grateful and giver is voluntary)
+
+https://www.learn-japanese-adventure.com/
