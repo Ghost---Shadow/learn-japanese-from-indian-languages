@@ -88,6 +88,7 @@ furi = pora/nama (rainfall/descend)
 ochiru = pora (fall down)
 taore = pora (fall down)
 oite iru = pore ache/rakha ache (kept on)
+oku = rakha
 
 kakeru = WTF???
 yoru = WTF???
@@ -127,8 +128,11 @@ nagare = chole galo/hole galo/boye galo/bheshe galo
 
 hima = khali
 amari = ar/khub (e.g. ar chinta koro na)
+kamau = chinta
 amarini = taihen = khub
 chou = khub
+
+yokatta = bachlam
 
 bimi = susadhu
 oyeshii = susadhu
@@ -180,6 +184,7 @@ donna = ki rokom
 dono = which = kon ta
 dono kurai = koto ta/koto khon
 donnani = how much = koto ta
+korekurai = eto ta
 dou desu ka = kamon hoto?
 naze = why = keno
 ikura = how much = kotota
@@ -250,12 +255,14 @@ uchi = bari
 kuruma = gari
 tomeru = thamano
 owari = shesh
+shimau = shomapto kora/ bondho kora
 yamu = thama
 shashin = chobi
 
 hairu = ddhoka (physically or enrollment) / neowa
 deru = berono
 kuru = asha (come)
+kureru = deowa
 kita = ashechi(lam)
 modoru = fera
 
@@ -769,3 +776,25 @@ to you koto wa? = Tar mane holo je?
 dashi = hoe gachi?
 
 michi = rashta
+
+nareru = obbhash hoye jaye
+
+wakarinikui = bojha mushkil
+wakariyasui = bojha soja
+
+nomisugiru = beshi kheyefelechi
+
+arukinagara = hatte hatte/hatar somoe
+
+motsu = dhore
+
+sumu = thaki (inhabit)
+
+shuuchuu = dyan
+
+dashi = with?
+nashi = without
+
+otoko rashi kara = chele haowar jonno (because you are a man)
+
+docchimo = dutoi
