@@ -53,6 +53,7 @@ hai = ha
 
 tabun = bod hoy 
 kurai = praye/ondhokar
+oshii = praye
 sassuru = guess
 
 We can say, "Donatsu wa atsui" = "Donuts are hot", but we dont say, "Donuts are eat", so in that case, we must use "ga".
@@ -126,7 +127,7 @@ tsuikai = smaran
 
 nagare = chole galo/hole galo/boye galo/bheshe galo
 
-hima = khali
+hima = khali/khali somoe
 amari = ar/khub (e.g. ar chinta koro na)
 kamau = chinta
 amarini = taihen = khub
@@ -172,6 +173,7 @@ moshikashite = jodi hoy to
 
 doko = where = kothay
 nani = what = ki
+nandakanda = kono bhabe
 dare = ke
 itsu = when = kokhon
 donna toki = kon somoe/kokhon
@@ -201,6 +203,7 @@ soko/asoko = ota/okhane
 ano/sono hito wa = oi lok ta
 ? = jodi
 doshtanda? = ki holo
+sonnan = serokom byapar
 
 akeru = khola
 shimeru = bondho kora
@@ -240,6 +243,7 @@ ikeru = jaowa
 deru = berono
 dekake = berobo byas (deru + dake?)
 itte = jaowa
+itte = bolbo / bolo
 aruku = hata
 sanpo = chola / hata
 tobu = ora
@@ -271,6 +275,7 @@ nanka = ektu
 nanka sa = ektu alada
 betsuno = alada
 chigau = alada (bhul)
+machigau = bhul kora
 takusan = onek
 ooki = boro 
 chisana = chhoto
@@ -474,6 +479,7 @@ mich = rasta
 
 kirai = apochondo
 kirei = sundor
+kireru = bhanga
 
 isogashi = byasto
 
@@ -762,6 +768,7 @@ damasu = thokano (verb)
 nakanaka = besh bhalo
 
 mokkai = abar
+mata = abar
 
 shuufuku = thik (repair)
 
@@ -769,7 +776,7 @@ Kankeinai = unrelated = jay ashe na =
 
 ato de = tar por
 
-bareru = leak the secret
+bareru = beriye jache (leak the secret)
 
 to you koto wa? = Tar mane holo je?
 
@@ -798,3 +805,18 @@ nashi = without
 otoko rashi kara = chele haowar jonno (because you are a man)
 
 docchimo = dutoi
+
+nokoku = ek jaygaye thaka
+
+tabe sasete = khaowabe
+
+nerumaini = ghumabar age/somoe
+
+tabetai = khetechai
+hoshi = chai (want)
+
+kane = taka = taka
+
+sore kurai = o rokom
+
+kuro = kalo
