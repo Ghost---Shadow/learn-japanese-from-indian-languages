@@ -5,6 +5,7 @@ yabai = khatarnak/sanghatik
 
 tame ni = (bhalor) jonne
 sakini = age
+osaki = age
 mukashi = onek din age/agekar
 sueni = pore
 toru = tola/neowa
@@ -20,7 +21,7 @@ kanojo = she (feminine)
 joshi = meye
 
 kara = theke / jonne / bole
-dakara = da kara = se jonne / tar jonne
+dakara = da kara = se jonne / tar jonne / er jonne
 node = jonne / bole 
 nanode = jonne / bole
 made = obdi
@@ -130,8 +131,10 @@ nagare = chole galo/hole galo/boye galo/bheshe galo
 hima = khali/khali somoe
 amari = ar/khub (e.g. ar chinta koro na)
 kamau = chinta
+nayami = chinta
 amarini = taihen = khub
 chou = khub
+yohodo = khub
 
 yokatta = bachlam
 
@@ -154,6 +157,7 @@ jirojiromiru = cheye cheye dekha
 
 kana = tai na/hoy na/bujhi
 karakai = khapano/thatta
+joudan = thatta/mojak
 kochira = e dike
 mattaku = ek dom
 mochiron = oboshoii
@@ -175,6 +179,7 @@ doko = where = kothay
 nani = what = ki
 nandakanda = kono bhabe
 dare = ke
+dareka = keu
 itsu = when = kokhon
 donna toki = kon somoe/kokhon
 iro iro? = kokhono kokhono
@@ -250,6 +255,9 @@ tobu = ora
 hashiru = dourano
 nigeru = palano
 isoide = taratari kore
+sassa = taratari
+sorosoro = ashte ashte
+soresore = taratari koro
 magaru = fera/ghora (turn)
 ryokou = ghora (travel)
 dekiru = hoye jabe
@@ -275,6 +283,7 @@ nanka = ektu
 nanka sa = ektu alada
 betsuno = alada
 chigau = alada (bhul)
+betsuno no koto = onno kichu
 machigau = bhul kora
 takusan = onek
 ooki = boro 
@@ -312,6 +321,9 @@ shouri = kachi = jeet (victory)
 oru = bhanga
 
 ikinari = hotath
+
+kanchi = bojha (perception)
+kanchigai = bhul bojha bujhi
 
 kangae = bhabna
 
@@ -400,6 +412,8 @@ dakedo = kintu
 
 samui = thanda (bad)
 suzushii = thanda (good)
+
+kigasuru = more hoy
 
 atsui node mado wo akeru = gorom bole janala ta kholo (more polite)
 atsui kara mado wo akeru = gorom bole janala ta kholo
@@ -562,7 +576,8 @@ bubun = ongsho
 yoku = bhalo kore/onek bar/sundorbhabe
 ana = phuto
 hakari = maap
-naka = bhetore
+naka = bhetore/poribar
+nakama = comrade
 orereru = bhanga
 nama = kacha (natural)
 
@@ -579,7 +594,6 @@ wazato = ichha kore
 kimochi = laga
 
 hajime = shuru
-dashi = shuru?
 
 http://www.languagesgulper.com/eng/Bengali.html
 https://en.wikipedia.org/wiki/Japanese_verb_conjugation
@@ -668,6 +682,7 @@ igo = tar por
 
 tokoro = jayga
 tokorode = by the way (formal) / Jeta bolchilam
+tokode = jaygaye
 chinamini = by the way (informal) / jai hok
 sawaide = holla korcho
 
@@ -682,12 +697,12 @@ erabu = choose
 ikinari = hotath kore
 kangae = bhabna
 kangaeru = bhabbo
-dashi = bar kora
 
 dotarakotara = ei oi
 masaka = hotei pare na = ashombhob
 
 mattaku = ek dom
+tashikani = ek dom thik
 uma = ghora
 sokode = ekhon theke = tar por? = er por?
 suku = chaoa = pochondo kora
@@ -713,6 +728,7 @@ ao = shobuj/nil
 kamawanai = jae ashe na
 
 mendokusai = biroktikor
+jama = birokto (interfere)
 
 hage = nyara/takla
 
@@ -743,6 +759,8 @@ watashi wa kazoku ni shashin wo misemashita = ami poribar ke photo ta dekhiyechi
 watashi wa kazoku ni shashin wo misete agemashita = ami poribar ke photo ta dekhiye diyechilam (receiver is grateful but the offer was forced)
 watashi wa yamano san ni nihongo wo oshiete moraimashita = amake Yamano da Japani shikhiye diyechilo (receiver is grateful and the offer was requested?)
 yamano san wa [watashi ni] nihongo wo oshiete kuremashita = Yamano da [ama ke] Japani ta shikhiye diyechilo (receiver is grateful and giver is voluntary)
+
+oshiete = bolo
 
 https://www.learn-japanese-adventure.com/
 
@@ -780,8 +798,6 @@ bareru = beriye jache (leak the secret)
 
 to you koto wa? = Tar mane holo je?
 
-dashi = hoe gachi?
-
 michi = rashta
 
 nareru = obbhash hoye jaye
@@ -799,7 +815,12 @@ sumu = thaki (inhabit)
 
 shuuchuu = dyan
 
+dashi = bar kora?
+dashi = hoe gachi?
 dashi = with?
+dashi = shuru?
+dashi = moton?
+dashi = hoy?
 nashi = without
 
 otoko rashi kara = chele haowar jonno (because you are a man)
@@ -820,3 +841,13 @@ kane = taka = taka
 sore kurai = o rokom
 
 kuro = kalo
+
+shoujiki = sorol lok
+
+henji = jobab
+
+nozoku = jhanka (to peek)
+
+mushiro = tar jaygaye
+
+kininari = koutoholi/chintito
