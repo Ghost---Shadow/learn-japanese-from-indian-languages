@@ -69,7 +69,7 @@ suru = kora / cholbe
 yaru = kora
 aru = hoy
 teru = hocche
-daro = deshou = hote pare
+daro = deshou = hote pare = tai na
 kamoshiremasen = na hote pare
 hyottoshite = hote pare?
 moshiya = hote pare
@@ -162,10 +162,14 @@ kochira = e dike
 mattaku = ek dom
 mochiron = oboshoii
 koso = ek dom thik
+kitto = ek dom/hotath/praye
 kochirakoso = It is I who should say so
+
+atte yuma? = chokher jholoke?
 
 sugi kara sugi = ekta theke ar ekta? = porer por por?
 mazui = bishyad
+mazu = prothom
 sugu = ekhon
 
 ojama = intrusion = nak golano
@@ -184,6 +188,7 @@ itsu = when = kokhon
 donna toki = kon somoe/kokhon
 iro iro? = kokhono kokhono
 itsumo = sob somoe
+sho = e sob
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
 doushite = kano/ki karone/ki bhabe/ki kore
@@ -270,6 +275,9 @@ owari = shesh
 shimau = shomapto kora/ bondho kora
 yamu = thama
 shashin = chobi
+
+abunai = khotornak
+yabai = shangatik
 
 hairu = ddhoka (physically or enrollment) / neowa
 deru = berono
@@ -590,6 +598,7 @@ shinji iru = bishyash
 Ittekimasu = giye ashbo
 
 wazato = ichha kore
+wazawaza = ichha kore
 
 kimochi = laga
 
@@ -669,6 +678,7 @@ ohiru = lunch
 gohan = rice/food
 okashi = misti (confectionary)
 okashii = obak/ashchorjo
+kuzen = obak (on coincidence)
 
 dostano = ki holo(?)
 
@@ -676,6 +686,7 @@ hijo = emergency
 
 kansei = sesh
 kekkyoku = seshe
+saigo = sesh
 saisho = shuru
 maki = ?
 igo = tar por
@@ -815,12 +826,7 @@ sumu = thaki (inhabit)
 
 shuuchuu = dyan
 
-dashi = bar kora?
-dashi = hoe gachi?
-dashi = with?
-dashi = shuru?
-dashi = moton?
-dashi = hoy?
+dashi = des? (informal)
 nashi = without
 
 otoko rashi kara = chele haowar jonno (because you are a man)
@@ -851,3 +857,5 @@ nozoku = jhanka (to peek)
 mushiro = tar jaygaye
 
 kininari = koutoholi/chintito
+
+kimaru = thik kora (to decide)
