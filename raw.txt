@@ -575,17 +575,19 @@ nara = conditions on events which are beyond control (if it rains)
 watashi wa otoko dattara, ragubi- ga shitai desu = Ami jodi chele hotam, tahole ragbi keltam (exception)
 natsu yasumi ga kitara, oosaka e ikimasu = Gorom jokhon porbe, tokhon Osaka e jabo (exception)
 
-moshi = jodi
+moshi = jodi?
 
+zetsubou = hotasha
 oshii = hotashajonok
 
 kinzo = dhatu
 bubun = ongsho
-yoku = bhalo kore/onek bar/sundorbhabe
 ana = phuto
 hakari = maap
 naka = bhetore/poribar
 nakama = comrade
+yoku = bhalo kore/onek bar/sundorbhabe
+nakayoku = on good terms (bhalo bondhu)
 orereru = bhanga
 nama = kacha (natural)
 
@@ -859,3 +861,4 @@ mushiro = tar jaygaye
 kininari = koutoholi/chintito
 
 kimaru = thik kora (to decide)
+
