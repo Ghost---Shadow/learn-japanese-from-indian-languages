@@ -28,8 +28,12 @@ made = obdi
 mada = ekhon porjonto
 
 sugu = ekhon
-mosugu = ekhon-i
+mou = ekhoni/aro/abar
+mosugu = ekhoni
 ima = ekhon
+sugu = ekhon
+shibaraku = ekhoner jonno
+sokode = ekhon theke = tar por? = er por?
 zutto = onek knon
 maeni = kalke
 mae ni = age/samne
@@ -147,7 +151,6 @@ yobu = daka
 yuu = bola
 hanashi = kothabarta
 
-shibaraku = ekhoner jonno
 kanben = khoma
 
 sai = boyeshe
@@ -170,7 +173,6 @@ atte yuma? = chokher jholoke?
 sugi kara sugi = ekta theke ar ekta? = porer por por?
 mazui = bishyad
 mazu = prothom
-sugu = ekhon
 
 ojama = intrusion = nak golano
 tonari = pashe
@@ -717,7 +719,6 @@ masaka = hotei pare na = ashombhob
 mattaku = ek dom
 tashikani = ek dom thik
 uma = ghora
-sokode = ekhon theke = tar por? = er por?
 suku = chaoa = pochondo kora
 
 medatsu = conspicuous
