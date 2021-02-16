@@ -10,7 +10,6 @@ mukashi = onek din age/agekar
 sueni = pore
 toru = tola/neowa
 
-kochirakoso = boli ki 
 so you = seta
 wake = karon
 hazu = uchit
@@ -166,7 +165,7 @@ mattaku = ek dom
 mochiron = oboshoii
 koso = ek dom thik
 kitto = ek dom/hotath/praye
-kochirakoso = It is I who should say so
+kochirakoso = It is I who should say so/boli ki
 
 atte yuma? = chokher jholoke?
 
