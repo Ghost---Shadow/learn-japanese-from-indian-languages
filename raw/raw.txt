@@ -21,7 +21,7 @@ joshi = meye
 
 kara = theke / jonne / bole
 dakara = da kara = se jonne / tar jonne / er jonne
-node = jonne / bole 
+node = jonne / bole
 nanode = jonne / bole
 made = obdi
 mada = ekhon porjonto
@@ -55,7 +55,7 @@ warui = kharap
 iie = na
 hai = ha
 
-tabun = bod hoy 
+tabun = bod hoy
 kurai = praye/ondhokar
 oshii = praye
 sassuru = guess
@@ -233,6 +233,7 @@ oto = aowaj
 urusai = chup (both declearative and imperative)
 
 konna kanji = e rokom
+kono mama = e rokom
 onaji kanji = ek-i rokom
 katachi = rokom
 
@@ -295,7 +296,7 @@ chigau = alada (bhul)
 betsuno no koto = onno kichu
 machigau = bhul kora
 takusan = onek
-ooki = boro 
+ooki = boro
 chisana = chhoto
 
 okinakereba ikemasen = you have to get up = na utle cholbe na
@@ -307,7 +308,7 @@ nakute = chere
 hanadzi = nosebleed
 makase = hoyejabe/hojayega (leave it to me)
 
-kane = taka 
+kane = taka
 mochi = ala
 kanemochi = taka ala
 takai = uchu / dami
@@ -404,8 +405,8 @@ kisama = kutta!
 ashita no party wa jeans de ii desu ka? = kalke-r party-te jeans-ta thik ache ki?
 ashita no party wa jeans ga ii desu ka? = kalke-r party-te jeans-ta thik ache ki? (more forceful)
 
-ano onna no hito wa shinsetsu sou desu = oi mohila-ta doyalu, dekhe mone hoi 
-korekara samukunari sou desu = ekhon theke thanda hobe, dekhe mone hoi 
+ano onna no hito wa shinsetsu sou desu = oi mohila-ta doyalu, dekhe mone hoi
+korekara samukunari sou desu = ekhon theke thanda hobe, dekhe mone hoi
 ame ga futta you desu = bristi ta porechilo, mone hoi
 akihabara e ittara dou desu ka = Akihabara te gale kamon hoto?
 
@@ -431,7 +432,7 @@ okureru = deri holo
 
 kasu = dhar (lend)
 
-osoi = deri 
+osoi = deri
 hayaku = taratari
 
 kyuugyou = bondho
@@ -492,7 +493,7 @@ kyou = ajke
 
 de = te
 
-kuse ni = obbhash-e 
+kuse ni = obbhash-e
 
 shite imas = kore ache = ache
 
@@ -549,7 +550,7 @@ peko = bhukartho
 
 6 ji = 6 ta
 
-taberu = khaowa 
+taberu = khaowa
 tabenakereba = khele
 tabete = kheye
 
@@ -803,7 +804,7 @@ mata = abar
 
 shuufuku = thik (repair)
 
-Kankeinai = unrelated = jay ashe na = 
+Kankeinai = unrelated = jay ashe na =
 
 ato de = tar por
 
