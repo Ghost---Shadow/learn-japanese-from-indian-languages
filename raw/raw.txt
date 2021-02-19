@@ -224,6 +224,7 @@ chousen = chesta
 shika = sudhu
 dake = byas / chara
 takaga = sudhu
+bakkari = sudhu
 
 kotoba = kotha
 koto = jinish/byapar
@@ -394,6 +395,7 @@ nozoi = sorano
 inaka = grameen
 
 yappari = ek dom (?)/ ta holeo
+mechha? = ek dom
 
 kanata = o pare
 
@@ -545,7 +547,7 @@ ikutsuka = koekta
 ikutsumo = onekta
 
 kanari = onekta
-ippai = onekta
+ippai = onekta/bhora
 peko = bhukartho
 
 6 ji = 6 ta
