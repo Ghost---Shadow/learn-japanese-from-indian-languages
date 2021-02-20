@@ -1,7 +1,7 @@
 ---
 title: "no"
 description: "no description"
-lead: "no lead"
+lead: "Think *of* but backwards"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
 draft: false
@@ -13,10 +13,50 @@ weight: 201
 toc: true
 ---
 
-## Section 1
+## In mid sentence
 
-Content 1
+In English if we say `A of B` then that is equivalent of `B no A`. Also, in English we often contract `A of B` as `B A`. Lets us clarify with some examples.
 
-## Section 2
+### Possesion
 
-Content 2
+```
+English:            Rabbit of mine
+English(alternate): My rabbit
+Japanese:           Watashi no usagi
+Hindi:              Mera khargosh
+Bengali:            Amar khorgosh
+```
+
+### Characteristic
+
+```
+English:            House made of mud
+English(alternate): Mud house
+Japanese:           Tsuchi no ie
+Hindi:              Mitti ka ghar
+Bengali:            Matir ghor
+```
+
+### Purpose
+
+```
+English:            Room of eating
+English(alternate): Eating room
+Japanese:           Shokuji no heya (Shokudo)
+Hindi:              Khane ka ghar
+Bengali:            Khaowar ghor
+```
+
+## At sentence end
+
+### Seeking confirmation
+
+`no` is also used at the end of sentences to confirm what is being said.
+
+```
+English:            Mr. Tanaka is a teacher, am I correct?
+English(alternate): Mr. Tanaka is a teacher, right?
+Japanese:           Takana-san wa sensei des, no?
+Hindi:              Takana-ji shikshak hain, na?
+Bengali:            Takana-da shikkhok na?
+```
