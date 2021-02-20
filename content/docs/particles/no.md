@@ -17,6 +17,8 @@ toc: true
 
 In English if we say `A of B` then that is equivalent of `B no A`. Also, in English we often contract `A of B` as `B A`. Lets us clarify with some examples.
 
+In Hindi, we can use the word `ka` in place `no` for most cases. For Bengali we need to use the suffix `-er` and its variants.
+
 ### Possesion
 
 ```
@@ -24,6 +26,7 @@ English:            Rabbit of mine
 English(alternate): My rabbit
 Japanese:           Watashi no usagi
 Hindi:              Mera khargosh
+Hindi(alternate):   Apun ka khargosh
 Bengali:            Amar khorgosh
 ```
 
