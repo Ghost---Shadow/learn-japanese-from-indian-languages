@@ -38,3 +38,8 @@ p.meta {
   margin-top: 0.5rem;
   font-size: $font-size-base;
 }
+
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}
