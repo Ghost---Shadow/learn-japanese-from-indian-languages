@@ -189,6 +189,7 @@ itsu = when = kokhon
 donna toki = kon somoe/kokhon
 iro iro? = kokhono kokhono
 itsumo = sob somoe
+sono toki = sei somoe
 sho = e sob
 ikutsu = how many = koto gulo
 dou = how = ki bhabe/kemon
@@ -215,6 +216,12 @@ ano/sono hito wa = oi lok ta
 ? = jodi
 doshtanda? = ki holo
 sonnan = serokom byapar
+dou you koto = Tar mane ki
+dou you koto wa = Tar mane holo je
+
+imi = mane
+sei = dosh (blame)
+kiyaku = niom
 
 akeru = khola
 shimeru = bondho kora
@@ -812,7 +819,6 @@ ato de = tar por
 
 bareru = beriye jache (leak the secret)
 
-to you koto wa? = Tar mane holo je?
 
 michi = rashta
 
