@@ -34,13 +34,11 @@ Bengali:  [apni] khaan
 
 Here is an equivalency matrix for verbs.
 
-```
 | Explanation        | English | Japanese | Hindi    | Bengali |
 | -------------------| --------| ---------| ---------| --------|
 | Formal             | eat     | tabemas  | khaiyein | khaan   |
 | Familial respectful| eat     | tabemas  | khaiyein | khao    |
 | Informal           | eat     | taberu   | kha      | kha     |
-```
 
 ## Honorifics
 
@@ -57,14 +55,12 @@ Bengali:  Tanaka-da, sob thik ache ki?
 
 Here is a table of the commonly used suffixes and their equivalents in other languages.
 
-```
 | Explanation                                          | English  | Japanese   | Hindi   | Bengali  |
 | -----------------------------------------------------| ------   |---------   | ------- | -------- |
 | Used to address people formally                      | Mr./Mrs. | -san       | -ji     | -da/di   |
 | Used for Gods or Emperors                            | Sir/Lord | -sama      | -huzoor | -moshai  |
 | Used for people (masculine) of similar rank or lower | _        | -kun       | _       | _        |
 | Used for people (feminine) of similar rank or lower  | _        | -chan      | _       | _        |
-```
 
 It is to be noted that `-kun` and `-chan` are not to be confused with brother or sister i.e. `-bhai/-behen` as it is possible for a mother to address her child with the `-kun` or `-chan` suffixes.
 
@@ -74,7 +70,6 @@ This is not an exhaustive list of honorifics, the full list can be found on [Wik
 
 In addition to the keigo and non-keigo forms, we shall take this opportunity to list some more esoteric pronouns as well.
 
-```
 | Explanation           | English            | Japanese | Hindi    | Bengali |
 | --------------------- | --------------     | ---------| ---------| --------|
 | Formal                | you                | anata    | aap      | apni    |
@@ -85,12 +80,12 @@ In addition to the keigo and non-keigo forms, we shall take this opportunity to 
 | Informal              | I                  | ore      | mein     | ami     |
 | Informal masculine    | I                  | boku     | mein     | ami     |
 | Informal derogatory   | you [bastard]      | teme     | sala     | sala    |
+| Informal derogatory   | you [bastard]      | kisama   | sala     | sala    |
 | Informal/Formal       | he                 | kare     | wo       | shey    |
 | Informal/Formal       | she                | kanojo   | wo       | shey    |
 | Informal/Formal       | that person        | hito     | wo       | lok     |
 | Informal/Formal       | one person/alone   | hitori   | ek jan   | ek jon  |
 | Informal/Formal       | two people         | futari   | do jan   | dui jon |
-```
 
 Plurals will be discussed in a [separate section](../../miscellaneous/tachi_and_toka/).
 
