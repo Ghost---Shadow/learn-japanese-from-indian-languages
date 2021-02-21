@@ -17,7 +17,7 @@ toc: true
 
 If we look at Japanese text, we would notice that there are no spaces between words.
 
-![particles introduction 1](../../../images/vendor/particles_introduction_1.png)
+![particles introduction 1](../../../images/particles_introduction_1.png)
 
 Words are punctuated with special words called particles. These decide the interactions between words.
 
