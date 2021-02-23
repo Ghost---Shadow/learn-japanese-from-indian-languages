@@ -17,19 +17,19 @@ toc: true
 
 `wa` and `ga` are difficult to translate to Hindi as they are often completely omitted. In Bengali it is omitted too but sometimes both `wa` and `ga` are replaced with `ta` (specificity marker).
 
-```
-English:  This cat is cute
-Japanese: Kono neko wa kawaii des
-Hindi:    Ye billi pyari hai
-Bengali:  Ei beral ta sundor
-```
+<pre class="word-highlighter">
+English:  #1{This} #2{cat} #3{is} #4{cute}
+Japanese: #1{Kono} #2{neko} #3{wa} #4{kawaii} #5{des}
+Hindi:    #1{Ye} #2{billi} #4{pyari} #5{hai}
+Bengali:  #1{Ei} #2{beral} #3{ta} #4{sundor}
+</pre>
 
-```
-English:  Cats are cute
-Japanese: Neko wa kawaii des
-Hindi:    Billi pyari hoti hai
-Bengali:  Beral sundor hoi
-```
+<pre class="word-highlighter">
+English:  #2{Cats} #3{are} #4{cute}
+Japanese: #2{Neko} #3{wa} #4{kawaii} #5{des}
+Hindi:    #2{Billi} #4{pyari} #6{hoti} #5{hain}
+Bengali:  #2{Beral} #4{sundor} #6{hoi}
+</pre>
 
 Here is a [stackexchange post](https://japanese.stackexchange.com/a/51/41336) which goes into a great detail.
 
