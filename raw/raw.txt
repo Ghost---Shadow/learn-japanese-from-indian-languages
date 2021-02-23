@@ -38,6 +38,10 @@ maeni = kalke
 mae ni = age/samne
 ato = pore/pechone
 
+umeru = pota
+
+tarinai mono = je jinish nei (insufficient)
+
 douzo = doya kore
 kudasai = doya koro
 moshiwake arimasen = sorry (very formal)
@@ -360,7 +364,7 @@ ude = bahu (arm)
 ita = byatha
 kibun = mon
 
-jinsei = jibon
+jinsei = jibone
 jibun = amar
 
 dori = mutabik
@@ -389,11 +393,15 @@ yahari = Eta-o hote pare je
 tsugou = poristhiti
 
 shokudo = khaowar ghor
+hijou = emergency
 shoku = khaowar
+hijou shoku = emergency rations
 okawari = ar ekta (another helping)
 
 kai = bar
 kon kai = e bar
+
+Taberareta = was eaten
 
 nabe = hari
 
@@ -425,7 +433,7 @@ kiru = chera
 
 daga = kintu
 demo = kintu
-kedo = kintu
+kedo = keredo = kendo = kintu
 shikashi = kintu = ta holeo
 dakedo = kintu
 
@@ -436,6 +444,8 @@ kigasuru = more hoy
 
 atsui node mado wo akeru = gorom bole janala ta kholo (more polite)
 atsui kara mado wo akeru = gorom bole janala ta kholo
+
+ikenai mono = na cholar jinish
 
 okureru = deri holo
 
@@ -695,7 +705,6 @@ kuzen = obak (on coincidence)
 
 dostano = ki holo(?)
 
-hijo = emergency
 
 kansei = sesh
 kekkyoku = seshe
