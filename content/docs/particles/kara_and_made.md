@@ -24,6 +24,15 @@ Hindi:    #2{Eeha} #1{se} #4{woha} #3{tak}
 Bengali:  #2{Ekhan} #1{theke} #4{okhan} #3{obdi}
 </pre>
 
+It can also be used for time
+
+<pre class="word-highlighter">
+English:  #1{From} #2{now}
+Japanese: #2{Ima} #1{kara}
+Hindi:    #2{Ab} #1{se}
+Bengali:  #2{Ekhon} #1{theke}
+</pre>
+
 ### kara for reasoning
 
 `kara` has a similar usage pattern as `is liye` (Hindi) or `jonne` (Bengali).
@@ -43,7 +52,7 @@ Bengali(alt): #2{Goromer} #1{jonne} #7{janala} #5{ta} #3{kholo}
 `node` is hard to translate to English, but it has a similar usage pattern as `bolke` (Hindi) or `bole` (Bengali).
 
 <pre class="word-highlighter">
-English:  #1{Because} the #2{rain} #7{fell}, I #9{didnt} #5{go}
+English:  #1{Because} the #2{rain} #7{fell}, I #9{did not} #5{go}
 Japanese: #2{Ame} #3{ga} #7{futta}#1{node}, #5{ika}#9{nakatta}
 Hindi:    #2{Barish} #7{huwatha} #1{bolke}, #9{nahi} #5{gaya}
 Bengali:  #2{Bristi} #3{ta} #7{porechilo} #1{bole}, #5{gelam} #9{na}
