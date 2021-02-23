@@ -21,45 +21,39 @@ In Hindi, we can use the word `ka` in place `no` for most cases. For Bengali we 
 
 ### Possesion
 
-```
-English:            Rabbit of mine
-English(alternate): My rabbit
-Japanese:           Watashi no usagi
-Hindi:              Mera khargosh
-Hindi(alternate):   Apun ka khargosh
-Bengali:            Amar khorgosh
-```
+<pre class="word-highlighter">
+English:            #1{Rabbit} #2{of} #3{mine}
+English(alternate): #3{My} #1{rabbit}
+Japanese:           #3{Watashi} #2{no} #1{usagi}
+Hindi:              #3{Me}#2{ra} #1{khargosh}
+Hindi(alternate):   #3{Apun} #2{ka} #1{khargosh}
+Bengali:            #3{Am}#2{ar} #1{khorgosh}
+</pre>
 
 ### Characteristic
 
-```
-English:            House made of mud
-English(alternate): Mud house
-Japanese:           Tsuchi no ie
-Hindi:              Mitti ka ghar
-Bengali:            Matir ghor
-```
+<pre class="word-highlighter">
+English:            #1{House} made #2{of} #3{mud}
+English(alternate): #3{Mud} #1{house}
+Japanese:           #3{Tsuchi} #2{no} #1{ie}
+Hindi:              #3{Mitti} #2{ka} #1{ghar}
+Bengali:            #3{Mati}#2{r} #1{ghor}
+</pre>
 
 ### Purpose
 
-```
-English:            Room of eating
-English(alternate): Eating room
-Japanese:           Shokuji no heya (Shokudo)
-Hindi:              Khane ka ghar
-Bengali:            Khaowar ghor
-```
+<pre class="word-highlighter">
+English:            #1{Room} #2{of} #3{eating}
+English(alternate): #3{Eating} #1{room}
+Japanese:           #3{Shokuji} #2{no} #1{heya} (Shokudo)
+Hindi:              #3{Khane} #2{ka} #1{ghar}
+Bengali:            #3{Khaowa}#2{r} #1{ghor}
+</pre>
 
 ## At sentence end
 
-### Seeking confirmation
+### Emphasis
 
-`no` is also used at the end of sentences to confirm what is being said.
-
-```
-English:            Mr. Tanaka is a teacher, am I correct?
-English(alternate): Mr. Tanaka is a teacher, right?
-Japanese:           Takana-san wa sensei des, no?
-Hindi:              Takana-ji shikshak hain, na?
-Bengali:            Takana-da shikkhok na?
-```
+<pre class="word-highlighter">
+TODO
+</pre>
