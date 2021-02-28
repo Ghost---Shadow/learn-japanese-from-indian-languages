@@ -149,9 +149,11 @@ body {
 
 .docs-navigation {
   border-top: 1px solid $gray-200;
+  border-bottom: 1px solid $gray-200;
   margin-top: 2rem;
   margin-bottom: 0;
   padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 .docs-navigation a {
