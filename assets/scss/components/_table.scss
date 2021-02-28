@@ -1,20 +1,20 @@
 td {
-  border-right: 2px solid $dark-brown;
+  border-right: 2px solid $secondary;
   padding: 0px 1rem 0px 1rem;
   color: $gray-600;
 }
 
 tr:nth-child(even) {
-  background-color: $beige;
+  background-color: $highlight;
 }
 
 th {
-  border: 2px solid $dark-brown;
+  border: 2px solid $secondary;
   padding: 0px 1rem 0px 1rem;
-  color: $dark-brown;
+  color: $secondary;
 }
 
 table {
   margin: 1rem 0px 1rem 0px;
-  border: 2px solid $dark-brown;
+  border: 2px solid $secondary;
 }
