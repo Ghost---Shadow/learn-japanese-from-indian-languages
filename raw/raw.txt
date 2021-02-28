@@ -6,6 +6,7 @@ yabai = khatarnak/sanghatik
 tame ni = (bhalor) jonne
 sakini = age
 osaki = age
+saki = ager
 mukashi = onek din age/agekar
 sueni = pore
 toru = tola/neowa
@@ -135,6 +136,7 @@ kariru = dhar
 hitoshi = ityadi
 
 hito = lok/byakti (gender neutral)
+yatsu = lok
 
 tsuikai = smaran
 
@@ -228,6 +230,8 @@ doshtanda? = ki holo
 sonnan = serokom byapar
 dou you koto = Tar mane ki
 dou you koto wa = Tar mane holo je
+nantoka = kichu
+nantokanaru/nantokanantoka = konobhabe
 
 imi = mane
 sei = dosh (blame)
@@ -296,6 +300,7 @@ tomeru = thamano
 owari = shesh
 shimau = shomapto kora/ bondho kora
 yamu = thama
+yameru = thama
 shashin = chobi
 
 abunai = khotornak
@@ -350,8 +355,6 @@ sodate = palon kora
 make = makeru = har (defeat)
 shouri = kachi = jeet (victory)
 
-oru = bhanga
-
 ikinari = hotath
 
 kanchi = bojha (perception)
@@ -373,6 +376,7 @@ te = hath
 ude = bahu (arm)
 ita = byatha
 kibun = mon
+kao = mukh (face)
 
 jinsei = jibone
 jibun = amar
@@ -419,7 +423,7 @@ nozoi = sorano
 inaka = grameen
 
 yappari = ek dom (?)/ ta holeo
-mechha? = ek dom
+mecha = ek dom/khub/baje kotha
 
 kanata = o pare
 
@@ -566,6 +570,7 @@ denai = na hole (is not)
 
 wakari = bojha
 shiru = jana
+shirumono = jana jinish
 
 Sonna koto shitteru = ei jinish jana
 
@@ -621,6 +626,7 @@ yoku = bhalo kore/onek bar/sundorbhabe
 nakayoku = on good terms (bhalo bondhu)
 naku = kanna
 orereru = bhanga
+oru = bhanga
 nama = kacha (natural)
 
 junbi = toyri
@@ -877,6 +883,7 @@ nokoku = ek jaygaye thaka
 tabe sasete = khaowabe
 
 nerumaini = ghumabar age/somoe
+neteru = shule/ghumale
 
 tabetai = khetechai
 hoshi = chai (want)
