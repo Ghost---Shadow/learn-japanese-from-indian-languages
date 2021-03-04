@@ -61,12 +61,75 @@ The `-te` form will be covered in detail a dedicated chapter.
 
 ## Potential form
 
+`-u` becomes `-eru`.
+
+The potential is used to express that one has the [ability](https://japanese.stackexchange.com/a/33063/41336) to do something.
+
+<pre class="word-highlighter">
+English(wiki): I #3{can read} #1{Japanese}
+English(alt):  #1{Japanese} #2{is} #3{readable} by me.
+Japanese:      #1{nihongo} #2{ga} #3{yomeru}
+Hindi:         #1{japani} #3{pad sakta hun}
+Bengali:       #1{japani} #3{porte pari}
+</pre>
+
+It can also be used for requests e.g.  `kohi kaeru?: "Can (you) buy (some) coffee?"`
+
 ## Passive
+
+`-u` becomes `-areru`
+
+<pre class="word-highlighter">
+English:  #1{This} #2{TV} #3{was} #7{made by} #4{Toshiba}
+Japanese: #1{kono} #2{terebi} #3{wa} #4{Toshiba} #5{ni yotte} #7{tsukurareta}
+Hindi:    #1{yeh} #2{TV} #4{Toshiba} #5{ke dwara} #7{banaya gaya tha}
+Bengali:  #1{ei} #2{TV} #3{ta} #4{Toshiba}#5{r dara} #7{bananohoyechilo}
+</pre>
 
 ## Causative
 
+`-u` becomes `-aseru` and `-ru` becomes `-saseru`
+
+This is to inform if someone is letting or making someone do something.
+
+<pre class="word-highlighter">
+English:  (I) #2{make} (him) do #1{homework}
+Japanese: #1{shukudai} o #2{saseru}
+Hindi:    #1{padai-likhai} #2{karaunga}
+Bengali:  #1{porashona} #2{korabo}
+</pre>
+
+<pre class="word-highlighter">
+English:  #2{Do} #3{not} #2{let} #1{eat}
+Japanese: #1{tabe}#2{sase}#3{nai}
+Hindi:    #1{khane} #3{mat} #2{do}
+Bengali   #1{khete} #2{diyo} #3{na}
+</pre>
+
 ## Causative passive
+
+<pre class="word-highlighter">
+English:  (I) #2{was made to} #1{buy} (something)
+Japanese: #1{kawa}#2{serare}#3{ta}
+Hindi:    #1{kharid}#2{waya}#3{tha}
+Bengali:  #1{kin}#2{iye}#3{chilo}
+</pre>
+
+## Conditional
+
+Conditional forms will be discussed in detail in a later chapter
 
 ## Imperative
 
+`-u` is replaced with `-e`
+
+<pre class="word-highlighter">
+English:  (you) #1{stop}
+Japanese: #1{tomar}#2{e}
+Hindi:    #1{ruk}#2{o}
+Bengali:  #1{tham}#2{o}
+</pre>
+
 ## Volitional
+
+TODO
