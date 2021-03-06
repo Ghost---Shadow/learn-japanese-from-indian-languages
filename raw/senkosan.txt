@@ -39,12 +39,10 @@ kono kurai = ei shob
 shippo = lej (tail)
 yusure = jhakano
 janbun = tai na
+shikai = field of vision
 
 tapperu = ?
-skaikata = ?
-skaikonashite = learn?
 jinjou =
 arete =
-skuanodewanai =
 do natte =
 amawake =
