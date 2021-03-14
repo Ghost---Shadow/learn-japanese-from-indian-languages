@@ -923,3 +923,10 @@ good night = oyasuminasai
 tsudzukeru = chalao (continue)
 
 furikaeru = matha ghorano (turn head around, over the shoulder)
+
+tanomi = sometimes?
+
+tokoro de = bole?
+
+mushi = disregard
+

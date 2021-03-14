@@ -168,4 +168,4 @@ sabishi = ekla (lonesome)
 onsei = golar aowaj
 yakei = night view
 shikatanai = kono upae nai (no other way)
-
+sugi ni = tar por
