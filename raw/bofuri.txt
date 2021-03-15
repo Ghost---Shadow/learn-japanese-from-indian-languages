@@ -41,7 +41,6 @@ mite no tori = as you can see
 renraku = to contact
 kochuu = coward
 totte = nao
-sasuga = ta holeo
 tamau = deowa
 tatoeba = jamon
 kyodai = boro
@@ -136,3 +135,124 @@ kikai = jontro
 jinkai = manusher duniya
 awateru = to become confused
 kiri = fog
+tenkai = progress
+taiju = big tree
+hoken = guarantee
+kanari = onek ta
+yotei dori = according to plan
+henzou = alteration
+tanomu = chaowa
+kiotskete = careful
+kakuma = surrounded
+dete koi = beriye ay
+bunshi = branch
+sada = ek dom
+higeki = tragedy
+hodo = obdi (extent)
+hanzoku = rebel
+hitotsugai = du jon
+kougeki = attack
+ippai = jotheshto
+toberu = ora
+damasu = thokano
+shogeru = nirash
+odoro
+kanza
+waku waku
+shiteki
+mekaka
+senrokyu
+zokyo
+kiyai
+hisuou
+daiko
+tariru
+pittari
+teisatsu
+sodan
+sudou
+johou
+miske
+shinshesta
+keccaku
+tsuri
+atarenakunai
+choka sakusen
+koshan
+banbanzai
+seisuru
+hokoni
+jishin
+shoki
+hereba
+shabitte
+toriaezu
+hikkiri
+tokuni
+kakuji
+taiyokai
+taihen
+kawarazu
+abareta
+okkan
+tanomoshi
+okorareru
+oshikashete
+obuototte
+sakini
+yatsukeandukara
+iwaretemireba
+kembutso
+tekshiu
+shindeou
+tappuri
+ente
+katasete
+nokotte
+yarasenai
+kinodoku
+hannin
+kitsuit
+hasai
+daitai
+sanson
+yasabutte
+osotto
+konai
+tonde
+koma
+uasani
+kikuue
+mariwanai
+osareteru
+muttai
+taironado
+rinkato
+haze
+taore
+yarareta
+tonda
+meru
+watasanai
+kakaru
+juunbi
+namerarete
+bakemasen
+aragai
+harare
+nita
+kagiranai
+subayakte
+osaikondete
+zenryokme
+seiken
+kitu
+bakari
+abakarete
+shikamo
+kyoashikana
+daikibo
+bankai
+kaiku
+yorokoba
+izonashkana
