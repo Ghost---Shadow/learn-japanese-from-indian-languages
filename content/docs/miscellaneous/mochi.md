@@ -1,6 +1,6 @@
 ---
 title: "mochi"
-description: "mochi description"
+description: "possession"
 lead: "possession"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -13,10 +13,13 @@ weight: 410
 toc: true
 ---
 
-## Section 1
+## possession
 
-Content 1
+`-mochi` is used to denote that a person has something
 
-## Section 2
-
-Content 2
+<pre class="word-highlighter">
+English:  #1{Rich} #3{person}
+Japanese: #1{okane}#2{mochi} #3{hito}
+Hindi:    #1{paisa}#2{wala} #3{banda}
+Bengali:  #1{taka}#2{ala} #3{lok}
+</pre>
