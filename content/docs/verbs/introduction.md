@@ -14,3 +14,23 @@ toc: true
 ---
 
 In Japanese verbs in present tense end with an `u`. This is called the dictionary form as these words are found like so in the dictionary.
+
+## Motion verbs
+
+In Hindi and Bengali there is a practice of using many motion verbs e.g. `chalta hain`. In Japanese these motion verbs are not used.
+
+<pre class="word-highlighter">
+English:  #1{I} am #3{going} to #2{sleep}
+Japanese: #1{ore} wa #2{neru} yo
+Hindi:    #1{mein} #2{sone} #3{ja raha hoon}
+Bengali:  #1{ami} #2{ghumate} #3{jachhi}
+</pre>
+
+However, it is sometimes used for double negation.
+
+<pre class="word-highlighter">
+English:  If you #2{dont} #1{eat}, then it #4{wont be good}
+Japanese: #1{tabe}#2{naide} #3{ike}#4{masen}
+Hindi:    #2{na} #1{khaya} to #4{nahi} #3{chalega}
+Bengali:  #2{na} #1{khele} to #3{cholbe} #4{na}
+</pre>
