@@ -81,7 +81,7 @@ daro = deshou = hote pare = tai na
 tai o na = tai na
 kamoshiremasen = na hote pare
 hyottoshite = hote pare?
-moshiya = hote pare
+moshiya = hote pare/jodi hoye
 
 tsumori = ichha/(korbo-i)
 
@@ -189,7 +189,7 @@ tonari = pashe
 
 wake = hetu
 moshiwake = jodi hetu?
-moshikashite = jodi hoy to
+moshikashite = jodi hoy to/hote pare ki
 
 doko = where = kothay
 nani = what = ki
@@ -225,7 +225,6 @@ kazu = sonkha
 soko/asoko = ota/okhane
 are = ota
 ano/sono hito wa = oi lok ta
-? = jodi
 doshtanda? = ki holo
 sonnan = serokom byapar
 dou you koto = Tar mane ki
@@ -611,8 +610,6 @@ nara = conditions on events which are beyond control (if it rains)
 watashi wa otoko dattara, ragubi- ga shitai desu = Ami jodi chele hotam, tahole ragbi keltam (exception)
 natsu yasumi ga kitara, oosaka e ikimasu = Gorom jokhon porbe, tokhon Osaka e jabo (exception)
 
-moshi = jodi?
-
 zetsubou = hotasha
 oshii = hotashajonok
 
@@ -930,3 +927,6 @@ tokoro de = bole?
 
 mushi = disregard
 
+
+moshi = jodi
+https://japanese.stackexchange.com/a/557/41336
