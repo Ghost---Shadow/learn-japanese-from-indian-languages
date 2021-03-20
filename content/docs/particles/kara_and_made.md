@@ -1,7 +1,7 @@
 ---
 title: "kara and made"
 description: "kara and made description"
-lead: "'from', 'to' and reasoning"
+lead: "from, to and reasoning"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
 draft: false
@@ -64,7 +64,7 @@ Bengali:  #2{Bristi} #3{ta} #7{porechilo} #1{bole}, #5{gelam} #9{na}
 
 <pre class="word-highlighter">
 English:  ...#1{so}, #2{I} #3{did not} #4{sleep}
-Japanese: ...#1{dakara}, #2{watashi} wa #4{nemura}#3{nakatta}
+Japanese: ...#1{dakara}, #2{boku} wa #4{nemuru}#3{nakatta}
 Hindi:    ...#1{is liye}, #2{main} #3{nahi} #4{soya} #3{tha}
 Bengali:  ...#1{ei jonne}, #2{ami} #4{ghumai} #3{ni}
 </pre>

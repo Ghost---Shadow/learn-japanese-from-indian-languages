@@ -15,9 +15,9 @@ toc: true
 
 ## In mid sentence
 
-In English if we say `A of B` then that is equivalent of `B no A`. Also, in English we often contract `A of B` as `B A`. Lets us clarify with some examples.
-
 In Hindi, we can use the word `ka` in place `no` for most cases. For Bengali we need to use the suffix `-er` and its variants.
+
+In English if we say `A of B` then that is equivalent of `B no A`. Also, in English we often contract `A of B` as `B A`. Lets us clarify with some examples.
 
 ### Possesion
 
@@ -50,10 +50,17 @@ Hindi:              #3{Khane} #2{ka} #1{ghar}
 Bengali:            #3{Khaowa}#2{r} #1{ghor}
 </pre>
 
+The [remaining examples](https://www.learn-japanese-adventure.com/japanese-nouns-2.html) have been left as an exercise for the reader.
+
 ## At sentence end
 
 ### Emphasis
 
+`no` when used at the end of a sentence is used for emphasis and confirmation.
+
 <pre class="word-highlighter">
-TODO
+English:  You have #4{not} #3{eaten} #2{yet}. #6{So} you #8{are not} feeling #7{energetic}.
+Japanese: #1{ima} #2{made} #3{tabe}#4{nai} #5{no}. #6{dakara} #7{genki} #8{ja nai}
+Hindi:    #1{ab} #2{tak} #3{khana} #4{nahi} #3{khaya} #5{na}. #6{is liye} #7{josh} #8{nahi hai}
+Bengali:  #1{ekhon} #2{obdi} #3{khao} #4{ni} #5{na}. #6{ei jonne} #7{sokti} #8{nei}
 </pre>

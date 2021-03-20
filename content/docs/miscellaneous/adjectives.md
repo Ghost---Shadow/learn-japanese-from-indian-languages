@@ -13,16 +13,23 @@ weight: 401
 toc: true
 ---
 
-In Japanese, adjectives usually end with `-i` and are not followed by any particles
+In Japanese, adjectives usually end with `-i` or `-n` and are usually not followed by any particles. If they do, the `na` particle is used.
 
 <pre class="word-highlighter">
 English:  #1{lovely} #2{child}
-Japanese: #1{kirei}  #2{kodomo}
+Japanese: #1{kirei} na #2{kodomo}
 Hindi:    #1{pyara}  #2{bachha}
 Bengali:  #1{sundor} #2{bachha}
 </pre>
 
-Here is a list of common adjectives
+<pre class="word-highlighter">
+English:  #1{lovely} #2{child}
+Japanese: tanaka san wa yasashii desu
+Hindi:    #1{pyara}  #2{bachha}
+Bengali:  #1{sundor} #2{bachha}
+</pre>
+
+Here is a list of some common adjectives
 
 | English  | Japanese | Hindi     | Bengali    |
 | ---------| ---------| ----------| -----------|
@@ -37,3 +44,5 @@ Here is a list of common adjectives
 | open     | hiroi    | khula     | khola      |
 | large    | ookii    | bara      | boro       |
 | small    | chiisai  | chota     | choto      |
+
+The [remaining examples](https://www.learn-japanese-adventure.com/japanese-adjectives.html) have been left as an exercise for the reader.
