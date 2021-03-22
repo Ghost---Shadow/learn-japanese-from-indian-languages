@@ -20,6 +20,14 @@ shibaraku = kichu khoner jonno
 shitagau = manya (obey)
 kusuri = oshudh (medicine)
 katakoto = totlano
+yahari = etao
+shosuru = paro (to deal with)
+nagara = kaleen (while)
+kanari = onekta (considerably)
+keiyaku = contract
+korehodo = etota/etogulo
+taisetsu = dorkari (treasure?)
+yogoreru = nongra hoye jaowa
 
 wake yotte
 esani
@@ -61,3 +69,15 @@ setsu
 ikashite
 nagareru
 nomerikomi
+motenashi
+haerioni
+shikoshou
+awasatta
+obiesasite
+tsumoi
+jouho
+toriaezu
+senjitsu
+seban
+hokanu
+kimeru
