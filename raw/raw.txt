@@ -930,3 +930,7 @@ mushi = disregard
 
 moshi = jodi
 https://japanese.stackexchange.com/a/557/41336
+
+nakareba = na hole
+
+kore youri = ekhon theke?
