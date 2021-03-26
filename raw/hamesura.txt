@@ -13,6 +13,7 @@ kando = disown?
 omedeto = congrats?
 aiyatsu =
 natskukashite = nostalgic?
+ensho = agoon?
 
 zutto = onek/shara[khon]
 kinchou = chinta (nervous)
@@ -139,7 +140,6 @@ aremokoremo
 tondo
 tojikomerare
 tsuremeshimas
-ensho
 kasho
 yuwake
 keshki
@@ -153,7 +153,6 @@ soujiki
 yomou
 kizukanai
 awari
-ensho
 sareteiru
 gudai
 oshabiri

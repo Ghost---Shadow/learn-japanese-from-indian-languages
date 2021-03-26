@@ -1,7 +1,6 @@
 soremo = tar upor
 totemo = aro
 temo = (hole)-o
-yabai = khatarnak/sanghatik
 
 tame ni = (bhalor) jonne
 sakini = age
@@ -9,10 +8,9 @@ osaki = age
 saki = ager
 mukashi = onek din age/agekar
 sueni = pore
-toru = tola/neowa
 
 so you = seta
-wake = karon
+wake = karon/hetu
 hazu = uchit
 hazure = chorom
 
@@ -31,7 +29,6 @@ sugu = ekhon
 mou = ekhoni/aro/abar
 mosugu = ekhoni
 ima = ekhon
-sugu = ekhon
 shibaraku = ekhoner jonno
 sokode = ekhon theke = tar por? = er por?
 zutto = onek knon
@@ -62,7 +59,7 @@ hai = ha
 
 tabun = bod hoy
 kurai = praye/ondhokar
-oshii = praye
+oshii = praye/hotashajonok
 sassuru = guess
 
 We can say, "Donatsu wa atsui" = "Donuts are hot", but we dont say, "Donuts are eat", so in that case, we must use "ga".
@@ -71,9 +68,7 @@ Similarly, "Donatsu wa tabemono" = "Donuts are edible"
 
 ku = tai = chai
 iru = hoy (non-living) = chai
-aru = hou (living)
 
-suru = kora / cholbe
 yaru = kora
 aru = hoy
 teru = hocche
@@ -92,8 +87,8 @@ kau = kena
 kakomu = ghera
 
 kaburu = pora (hat)
-kiru = pora (wear upper body)
-haku = pora (wear lower body)
+kiru = pora/chera (wear upper body)
+haku = pora/sada (wear lower body)
 kakeru = pora (wear blanket/glasses)
 suru = pora (wear tie)
 hameru = pora/dhokano
@@ -105,9 +100,6 @@ taore = pora (fall down)
 oite iru = pore ache/rakha ache (kept on)
 oku = rakha
 
-kakeru = WTF???
-yoru = WTF???
-
 tamesu = chesta kora
 ichido = ek bar
 ikkai = ek bar
@@ -116,7 +108,6 @@ nandomo = bohu bar
 hanbun = ordhek
 
 kangeru = bhaba
-ryokou = jatra (travel)
 
 so des ka? = tai dekhi ki?
 so des ne? = tai dekhi na?
@@ -172,7 +163,6 @@ kana = tai na/hoy na/bujhi
 karakai = khapano/thatta
 joudan = thatta/mojak
 kochira = e dike
-mattaku = ek dom
 mochiron = oboshoii
 koso = ek dom thik
 kitto = ek dom/hotath/praye
@@ -187,8 +177,6 @@ mazu = prothom
 ojama = intrusion = nak golano
 tonari = pashe
 
-wake = hetu
-moshiwake = jodi hetu?
 moshikashite = jodi hoy to/hote pare ki
 
 doko = where = kothay
@@ -202,7 +190,9 @@ iro iro? = kokhono kokhono
 itsumo = sob somoe
 sono toki = sei somoe
 sho = e sob
-ikutsu = how many = koto gulo
+ikutsu = koto gulo
+ikutsuka = koekta
+ikutsumo = onekta
 dou = how = ki bhabe/kemon
 doushite = kano/ki karone/ki bhabe/ki kore
 donna = ki rokom
@@ -254,7 +244,7 @@ oto = aowaj
 urusai = chup (both declearative and imperative)
 
 konna kanji = e rokom
-kono mama = e rokom
+kono mama = e rokom/e bhabhe (at this rate)
 onaji kanji = ek-i rokom
 katachi = rokom
 kanji iru = lage
@@ -275,10 +265,8 @@ ikemasen = cholbe na
 ugoki = nora
 idou = nora
 ikeru = jaowa
-deru = berono
 dekake = berobo byas (deru + dake?)
-itte = jaowa
-itte = bolbo / bolo
+itte = jaowa/ bolbo / bolo
 aruku = hata
 sanpo = chola / hata
 tobu = ora
@@ -309,7 +297,10 @@ hairu = ddhoka (physically or enrollment) / neowa
 deru = berono
 dasu = bar kora
 kuru = asha (come)
+ageru = deowa
 kureru = deowa
+morau = deowa/paowa/neowa?
+toru = neowa
 kita = ashechi(lam)
 modoru = fera
 kazu hiku = shordi laga
@@ -359,8 +350,6 @@ ikinari = hotath
 kanchi = bojha (perception)
 kanchigai = bhul bojha bujhi
 
-kangae = bhabna
-
 chatta = gelo
 modochatta = fire gelo
 
@@ -378,14 +367,12 @@ kibun = mon
 kao = mukh (face)
 
 jinsei = jibone
-jibun = amar
 
 dori = mutabik
 yakusoku = promise
 kotobajichi = promise
 
 
-kureru = dyawa
 ukeru = paona
 
 awasete = sob miliye
@@ -394,7 +381,7 @@ nowa X = X-i
 mo X = X-o
 
 jouzu = ustad
-heta = adokkho / durbol
+heta = adokkho / durbol / kacha
 
 yasumu = onuposhthith (verb)
 
@@ -441,7 +428,6 @@ akihabara e ittara dou desu ka = Akihabara te gale kamon hoto?
 
 kaban = thola
 himo = fite
-kiru = chera
 
 daga = kintu
 demo = kintu
@@ -497,7 +483,6 @@ no you ni = -er moton (adverb)
 tsuite = bapare/moton
 -rashi = moton
 tte = bole
-heta = kacha
 kuse = obbhash
 warau = hasha
 e(ee) = chobi
@@ -573,10 +558,6 @@ shirumono = jana jinish
 
 Sonna koto shitteru = ei jinish jana
 
-ikutsu = koto gulo
-ikutsuka = koekta
-ikutsumo = onekta
-
 kanari = onekta
 ippai = onekta/bhora
 peko = bhukartho
@@ -597,21 +578,18 @@ denakattara = na thakle
 tara = (thak)le
 kitara = porle/ashle
 narubeku = jotota sombhob/jodi sombhob
-? = jokhon
-? = tokhon
 
 nyu-su wo kiite, bikkurishimashita = khobor ta shun-e chomkegyachilam
 
 permissiveness(tara > nara > to)
 
-tara = conditions on intentional actions (if you drink), wishes
-nara = conditions on events which are beyond control (if it rains)
+-tara = conditions on intentional actions (if you drink), wishes
+-nara = conditions on events which are beyond control (if it rains)
 
 watashi wa otoko dattara, ragubi- ga shitai desu = Ami jodi chele hotam, tahole ragbi keltam (exception)
 natsu yasumi ga kitara, oosaka e ikimasu = Gorom jokhon porbe, tokhon Osaka e jabo (exception)
 
 zetsubou = hotasha
-oshii = hotashajonok
 
 kinzo = dhatu
 bubun = ongsho
@@ -747,7 +725,6 @@ fuku = jama
 nozomu = ichha
 mezurashii = utbhot
 erabu = choose
-ikinari = hotath kore
 kangae = bhabna
 kangaeru = bhabbo
 
@@ -759,7 +736,6 @@ masaka = hotei pare na = ashombhob
 mattaku = ek dom
 tashikani = ek dom thik
 uma = ghora
-suku = chaoa = pochondo kora
 
 medatsu = conspicuous
 arienai = ashombhob
@@ -768,7 +744,6 @@ ookii = big (adjective)
 ookiku = big (adverb)
 
 satou = chini
-hanbun = ordhek
 
 nibai = dugun
 
@@ -802,11 +777,6 @@ kazoku = poribar
 
 ni = ke/te
 
-ageru = deowa
-kureru = deowa
-morau = deowa/paowa/neowa?
-toru = neowa
-
 yuzuru = diye deowa
 
 watashi wa kazoku ni shashin wo misemashita = ami poribar ke photo ta dekhiyechilam (stating the fact)
@@ -826,9 +796,6 @@ komakai = choto byapar/kom byapar/kom kotha
 
 karite = dhar (borrower)
 
-kono mama = e bhabhe (at this rate)
-
-kurai = gurai = kom beshi
 heikin = kom beshi (average)
 
 kakete mite = chesta kore dakho
@@ -885,13 +852,10 @@ neteru = shule/ghumale
 tabetai = khetechai
 hoshi = chai (want)
 
-kane = taka = taka
-
 sore kurai = o rokom
 
 kuro = kalo
 shiro = sada
-haku = sada
 
 shoujiki = sorol lok
 
