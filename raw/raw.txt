@@ -189,6 +189,7 @@ donna toki = kon somoe/kokhon
 iro iro? = kokhono kokhono
 itsumo = sob somoe
 sono toki = sei somoe
+ano toki = oi somoe
 sho = e sob
 ikutsu = koto gulo
 ikutsuka = koekta
