@@ -42,23 +42,23 @@ The [remaining examples](https://www.learn-japanese-adventure.com/arimasu-imasu-
 | non-living non-keigo          | is      | aru      | hain      | ache    |
 | living non-keigo negation     | is not  | inai     | nahi hain | nei     |
 | non-living non-keigo negation | is not  | nai      | nahi hain | nei     |
-| living keigo                  | is      | imasu    | hain      | ache    |
+| living keigo                  | is      | imasu    | hain      | achen   |
 | non-living keigo              | is      | arimasu  | hain      | ache    |
 | living keigo negation         | is not  | imasen   | nahi hain | nei     |
 | non-living keigo negation     | is not  | arimasen | nahi hain | nei     |
 
 ### past
 
-| Explanation                   | English | Japanese         | Hindi     | Bengali |
-| ------------------------------| --------| -----------------| ----------| --------|
-| living non-keigo              | was     | itta             | tha       | chhilo  |
-| non-living non-keigo          | was     | atta             | tha       | chhilo  |
-| living non-keigo negation     | was not | inakatta         | nahi tha  | chhilona|
-| non-living non-keigo negation | was not | nakatta          | nahi tha  | chhilona|
-| living keigo                  | was     | imashita         | tha       | chhilo  |
-| non-living keigo              | was     | arimashita       | tha       | chhilo  |
-| living keigo negation         | was not | imasen deshita   | nahi tha  | chhilona|
-| non-living keigo negation     | was not | arimasen deshita | nahi tha  | chhilona|
+| Explanation                   | English | Japanese         | Hindi     | Bengali  |
+| ------------------------------| --------| -----------------| ----------| -------- |
+| living non-keigo              | was     | itta             | tha       | chhilo   |
+| non-living non-keigo          | was     | atta             | tha       | chhilo   |
+| living non-keigo negation     | was not | inakatta         | nahi tha  | chhilona |
+| non-living non-keigo negation | was not | nakatta          | nahi tha  | chhilona |
+| living keigo                  | was     | imashita         | tha       | chhilen  |
+| non-living keigo              | was     | arimashita       | tha       | chhilo   |
+| living keigo negation         | was not | imasen deshita   | nahi tha  | chhilenna|
+| non-living keigo negation     | was not | arimasen deshita | nahi tha  | chhilona |
 
 Full list available [here](http://www.japaneseverbconjugator.com/BeingVerbs.asp)
 
