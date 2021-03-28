@@ -47,10 +47,10 @@ In Japanese certain suffixes are used after names to show respect. These are an 
 Let us take an example.
 
 <pre class="word-highlighter">
-English:  #1{Mr.} #2{Takana}, #3{are} #9{you} #5{ok}?
-Japanese: #2{Tanaka}-#1{san}, #5{daijobu} #6{desu} #7{ka}?
-Hindi:    #2{Tanaka}-#1{ji}, #5{sab thik} #6{hai} #7{kya}?
-Bengali:  #2{Tanaka}-#1{da}, #5{sob thik} #6{ache} #7{ki}?
+English:  #1{Mr.} #2{Takana}, are you #3{ok}?
+Japanese: #2{Tanaka}-#1{san}, #3{daijobu} #4{desu} #5{ka}?
+Hindi:    #2{Tanaka}-#1{ji}, #3{sab thik} #4{hai} #5{kya}?
+Bengali:  #2{Tanaka}-#1{da}, #3{sob thik} #4{ache} #5{ki}?
 </pre>
 
 Here is a table of the commonly used suffixes and their equivalents in other languages.
@@ -96,15 +96,15 @@ However, unlike Hindi, the keigo is used depending on whom you are talking to in
 Let us imagine a scenario where you are asking your senior if he has eaten, while informing him that your junior has already eaten.
 
 <pre class="word-highlighter">
-English:            #1{Senior}, have #2{you} #3{eaten}?       #6{Junior} has #7{eaten} #8{already}.
+English:            #1{Senior}, have #2{you} #3{eaten}?       #1{Junior} has #2{eaten} #3{already}.
 
-Japanese (wrong):   #1{Senpai}, #2{anata} ga #3{tabe}#4{masu} #5{ka}? #6{Kouhai} #8{mou} #7{taberu}.
-Hindi (correct):    #1{Bhaiya}, #2{aap} #3{kha} #4{liyen} #5{kya}?    #6{Bhai} ne #7{kha} #9{liya}.
-Bengali (correct):  #1{Dada}, #2{apni} #3{kheye}#4{chen} #5{ki}?      #6{Bhai} #7{kheye} #9{niyeche}.
+Japanese (wrong):   #1{Senpai}, #2{anata} ga #3{tabe}#4{masu} #5{ka}? #1{Kouhai} #3{mou} #2{taberu}.
+Hindi (correct):    #1{Bhaiya}, #2{aap} #3{kha} #4{liyen} #5{kya}?    #1{Bhai} ne #2{kha} #4{liya}.
+Bengali (correct):  #1{Dada}, #2{apni} #3{kheye}#4{chen} #5{ki}?      #1{Bhai} #2{kheye} #4{niyeche}.
 
-Japanese (correct): #1{Senpai}, #2{anata} ga #3{tabe}#4{masu} #5{ka}?   #6{Kouhai} #8{mou} #7{tabe}#9{masu}.
-Hindi (wrong):      #1{Bhaiya}, #2{aap} #3{kha} #4{liyen hain} #5{kya}? #6{Bhai} ne #7{kha}#9{yein hain}.
-Bengali (wrong):    #1{Dada}, #2{apni} #3{kheye}#4{chen} #5{ki}?        #6{Bhai} #7{kheye niyech}#9{en}.
+Japanese (correct): #1{Senpai}, #2{anata} ga #3{tabe}#4{masu} #5{ka}?   #1{Kouhai} #3{mou} #2{tabe}#4{masu}.
+Hindi (wrong):      #1{Bhaiya}, #2{aap} #3{kha} #4{liyen hain} #5{kya}? #1{Bhai} ne #2{kha}#4{yein hain}.
+Bengali (wrong):    #1{Dada}, #2{apni} #3{kheye}#4{chen} #5{ki}?        #1{Bhai} #2{kheye niyech}#4{en}.
 </pre>
 
 Since you are talking to your senior, the entire speech must be in the keigo form regardless of whom you are talking about.

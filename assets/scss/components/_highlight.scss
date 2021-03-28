@@ -1,0 +1,41 @@
+.word-highlighter-1 {
+  color: #03a9f4 !important;
+}
+
+.word-highlighter-2 {
+  color: #009688 !important;
+}
+
+.word-highlighter-3 {
+  color: #9c27b0 !important;
+}
+
+.word-highlighter-4 {
+  color: #f44336 !important;
+}
+
+.word-highlighter-5 {
+  color: #3f51b5 !important;
+}
+
+// Dark mode
+
+body.dark .word-highlighter-1 {
+  color: #03a9f4 !important;
+}
+
+body.dark .word-highlighter-2 {
+  color: #8bc34a !important;
+}
+
+body.dark .word-highlighter-3 {
+  color: #ffc107 !important;
+}
+
+body.dark .word-highlighter-4 {
+  color: #f44336 !important;
+}
+
+body.dark .word-highlighter-5 {
+  color: #cddc39 !important;
+}

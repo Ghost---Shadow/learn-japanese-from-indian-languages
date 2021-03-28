@@ -25,10 +25,10 @@ Bengali:  #1{Ei} #2{beral} #3{ta} #4{sundor}
 </pre>
 
 <pre class="word-highlighter">
-English:  #2{Cats} #3{are} #4{cute}
-Japanese: #2{Neko} #3{wa} #4{kawaii} #5{des}
-Hindi:    #2{Billi} #4{pyari} #6{hoti} #5{hain}
-Bengali:  #2{Beral} #4{sundor} #6{hoi}
+English:  #1{Cats} #2{are} #3{cute}
+Japanese: #1{Neko} #2{wa} #3{kawaii} #4{des}
+Hindi:    #1{Billi} #3{pyari} #5{hoti} #4{hain}
+Bengali:  #1{Beral} #3{sundor} #5{hoi}
 </pre>
 
 Here is a [stackexchange post](https://japanese.stackexchange.com/a/51/41336) which goes into a great detail.

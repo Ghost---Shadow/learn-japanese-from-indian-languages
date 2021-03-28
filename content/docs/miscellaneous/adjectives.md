@@ -22,13 +22,6 @@ Hindi:    #1{pyara}  #2{bachha}
 Bengali:  #1{sundor} #2{bachha}
 </pre>
 
-<pre class="word-highlighter">
-English:  #1{lovely} #2{child}
-Japanese: tanaka san wa yasashii desu
-Hindi:    #1{pyara}  #2{bachha}
-Bengali:  #1{sundor} #2{bachha}
-</pre>
-
 Here is a list of some common adjectives
 
 | English  | Japanese | Hindi     | Bengali    |
