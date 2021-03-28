@@ -106,6 +106,16 @@ Hindi:    #1{khane} #3{mat} #2{do}
 Bengali   #1{khete} #2{diyo} #3{na}
 </pre>
 
+In Bengali `-k` suffix is also used
+
+<pre class="word-highlighter">
+English:     #2{If} he #1{dies}, he #3{dies}
+Japanese:    #1{shine}#2{ba} #3{shine}#4{saseru}
+Hindi:       #1{mara} #2{to} #3{mar}#4{ne do}
+Bengali      #1{mor}#2{le} #3{mor}#4{te dao}
+Bengali(alt) #1{mor}#2{le} #3{mor}u#4{k}
+</pre>
+
 ## Causative passive
 
 <pre class="word-highlighter">
