@@ -899,3 +899,6 @@ https://japanese.stackexchange.com/a/557/41336
 nakareba = na hole
 
 kore youri = ekhon theke?
+
+meccha = khub/onek
+

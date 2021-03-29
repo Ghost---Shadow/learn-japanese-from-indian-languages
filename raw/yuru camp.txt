@@ -1,40 +1,44 @@
 jirichaski = freestanding tent?
 juu wake de = dosh karone?
-koteshi = ?
+konomama = ei rokom?
 kono henni = ei jayega?
-kokateki = ?
-kanto = ?
 sonna kuu enshi? = ottota khete parbo na
 kono ai da? = oi dintar jonno
-muri ni sashatatte = ?
-shocho = ?
-skuashurete = ?
-damottero = ?
-jisai ni atte mita = ?
-baje atta kai = ?
-bachiiri = ?
-tocha = ?
-makachaa = ?
-nanakiro = ?
-oshiri ni nega = ?
-midoto = ?
-soyeba = ?
-tonokurai = ?
-wada wada = ?
 kimi ga torokeru = tomar bola?
-akai watsugera = ?
-takabo = ?
 -rashii = moton?
 sate = tar por?
-kochikasho = ?
-hontari = ?
-bacchiri = ?
-konsume = ?
-konomama = ei rokom?
-nidam = ?
-tonku = ?
-amateru = ?
-subaraku = ?
+seshin = photo tolo?
+kesha = society?
+no na no = tai na ki?
+koteshi =
+kokateki =
+kanto =
+muri ni sashatatte =
+shocho =
+skuashurete =
+damottero =
+jisai ni atte mita =
+baje atta kai =
+bachiiri =
+tocha =
+makachaa =
+nanakiro =
+oshiri ni nega =
+midoto =
+soyeba = ta hole?
+tonokurai =
+wada wada =
+akai watsugera =
+takabo =
+kochikasho =
+hontari =
+bacchiri =
+konsume =
+nidam =
+tonku =
+amateru =
+subaraku =
+daibo =
 
 kuu = khaowa
 maki = firewood
@@ -55,7 +59,7 @@ obiyaksu = bhoye paowano
 onabe = hari
 noseru = chora
 yukkuri = ashte (adjective)
-okuru = deowa
+kuru = deowa
 kuji kurai = noy tar dike
 kihongai = expert level
 yuuga = elegant
@@ -112,7 +116,6 @@ sainin = reappointment
 nobori = chora
 seou = bohon kora
 motte = diye/niye/sathe (by means of)
-seshin = photo tolo?
 washi = ami
 mukashi = agekar dine
 tsukare = klanti
@@ -169,3 +172,53 @@ onsei = golar aowaj
 yakei = night view
 shikatanai = kono upae nai (no other way)
 sugi ni = tar por
+yabure = chera
+higatsuku = agoon lagano
+sumi = charcoal/kona
+higa = aghat
+soreja = tahole
+sasou = daka (invite)
+kuchi = mukh (mouth)
+
+ukto
+obore
+mazo
+samosa
+ippai
+tamaranai
+taikatsu
+nantonaku
+daitai
+joito
+saito
+oyeni
+otonari
+marutoko
+ichigai
+maini
+kuri
+puchi
+hitsui
+mijikai
+juubun
+sasugu
+haksai
+serikon
+taosuru
+kuashika
+ochiru
+deru
+fujanibe
+yannai
+yopparu
+kinishinai
+tarani
+shimiru
+butashino
+iirashi
+yuushuu
+nidoi
+sunde
+joiseki
+shiru
+tori
