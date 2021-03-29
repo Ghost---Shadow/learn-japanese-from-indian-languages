@@ -10,6 +10,12 @@ sate = tar por?
 seshin = photo tolo?
 kesha = society?
 no na no = tai na ki?
+matatsa = friction?
+fuuyasumi = winter break?
+akede = er por?
+sonomaeni = tar age?
+sasato = bhitore?
+
 koteshi =
 kokateki =
 kanto =
@@ -179,6 +185,12 @@ higa = aghat
 soreja = tahole
 sasou = daka (invite)
 kuchi = mukh (mouth)
+kiou = sabdhan (alert)
+douzo = doya kore
+tawashi = ghosha (scrubber)
+meibutsu = speciality
+sodateru = othano/boro kora (raise)
+mochi = rice cake
 
 ukto
 obore
@@ -222,3 +234,28 @@ sunde
 joiseki
 shiru
 tori
+hairu
+kyuni
+rejashi
+ishiki
+dono
+hagase
+katamichi
+nokoru
+rinkan
+achi
+yoku
+tsuite
+kikenda
+tamate
+goji
+hijou
+sokobiesto
+katta
+hamatta
+doshio
+tsuaru
+dokokade
+jimedo
+hotaru
+hikari
