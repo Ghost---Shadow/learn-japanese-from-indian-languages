@@ -23,7 +23,7 @@ def find_dup(file_name):
 
 
 def driver():
-    dir_name = sys.argv[1]
+    dir_name = sys.argv[1] if len(sys.argv) >= 2 else './raw/'
     for file_name in os.listdir(dir_name):
         if file_name.endswith('.py'):
             continue
