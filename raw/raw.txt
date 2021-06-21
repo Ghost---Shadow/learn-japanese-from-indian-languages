@@ -461,6 +461,7 @@ to = ba / ar (and) / na
 soretomo = ta na hole
 soreto = ta chara
 katsu = ta charao/jeet
+toshite = charao
 konohou = ei ta
 sorehodo = otota
 
@@ -620,6 +621,7 @@ wazato = ichha kore
 wazawaza = ichha kore
 
 kimochi = laga
+hatte = lagano
 
 hajime = shuru
 
