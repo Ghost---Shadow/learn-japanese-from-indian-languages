@@ -12,7 +12,7 @@ images: []
 
 There are two main sentence structures for most of the widely spoken languages in the world. They are [subject-object-verb](https://en.wikipedia.org/wiki/Subject%E2%80%93object%E2%80%93verb) and [subject-verb-object](https://en.wikipedia.org/wiki/Subject%E2%80%93verb%E2%80%93object).
 
-Japanese and most Indian languages follow the `subject-object-verb` arrangement while English follows the `subject-verb-object` arrangement. This means that learning Japanese from any `subject-object-verb` language is markedly simpler than learning from English or any other `subject-verb-object` language.
+Japanese and most Indian languages follow the `subject-object-verb` arrangement while English follows the `subject-verb-object` arrangement. This means that learning Japanese from any `subject-object-verb` language is markedly simpler than learning from English or any other `subject-verb-object` language. United States Government classifies Japanese as a [Category 5](https://langfocus.com/language-features/what-is-the-easiest-language-to-learn-for-english-speakers/) language. i.e. one of the hardest to learn languages if you only know English.
 
 When our brain parses language, it implicitly tries to predit the next word. If the distribution of incoming words is similar to a distribution of a language that is already familiar to the learner then a significant amount of the knowledge can be reused.
 
