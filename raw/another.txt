@@ -1,0 +1,79 @@
+maini = holeo
+jikoru = durghotona
+nante = ki bhabe
+furi = ashubidha
+kurush = bhoga
+kinisuru = chinta kora
+kita = north/asha (come)
+taisaku = countermeasure
+douzu = doya kore
+zawazawa = noisy
+isuru = arogya (heal)
+itsumonokoto = sob somoer moto
+uchi = bhitor
+maneku = daka
+saken = chechano
+musai = nongra
+bijutsu = art
+dokoka = kothau
+anshin = shanti
+fushigi = ashchorjo
+todoke = delivery
+bukatsu = extracurricular activities
+
+daihiyo = behalf?
+izka = ek din?
+sa = jani na?
+kioskite = chinta?
+
+rakshi
+rijigi
+juyoune
+nadereto
+tainishita
+kondo
+sannen
+daihou
+hikko
+matteru
+hanshin
+kansha
+kinakuni
+kime
+shudan
+yomi
+nakayuku
+tsukari
+masumasu
+kanben
+fuaan
+shinai
+anoshi
+renshou
+refujin
+ayamaru
+majime
+maze
+fuuan
+mazui
+konoko
+hairanai
+susumitai
+mubou
+daiji
+saikin
+kikishitai
+kininaru
+mikake
+shirabe
+ketai
+yoshimi
+gozonjini
+hikakteki
+amari
+shikkou
+rikai
+kekkou
+miteru
+moshikastara
+gantan
