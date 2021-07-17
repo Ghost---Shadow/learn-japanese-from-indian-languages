@@ -20,11 +20,19 @@ anshin = shanti
 fushigi = ashchorjo
 todoke = delivery
 bukatsu = extracurricular activities
+kekkou = chomotkar
+utsuru = shonkramok(contagious)
+mukashibanashi = legend
+ikiru = bacha (live)
+soba = pashe
 
 daihiyo = behalf?
 izka = ek din?
 sa = jani na?
 kioskite = chinta?
+anohi = sei din?
+shoganai = kichu korar nai?
+gantan =
 
 rakshi
 rijigi
@@ -73,7 +81,38 @@ hikakteki
 amari
 shikkou
 rikai
-kekkou
 miteru
 moshikastara
-gantan
+shita
+kakushiteru
+nadetenai
+yokunai
+tsuiturarete
+sakahin
+totte
+jekodatte
+monosugoi
+kanashi
+shinjainai
+shinitakunakatta
+hakarai
+kinenshashi
+waratte
+heiten
+tokoro
+ninen
+kinjou
+modoku
+muda
+kuro
+motte
+sasugani
+enriyoshinai
+uchiwa
+muri
+itsugoro
+wasa
+shinkoku
+raishun
+hitsure
+soroi
