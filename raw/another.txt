@@ -25,6 +25,23 @@ utsuru = shonkramok(contagious)
 mukashibanashi = legend
 ikiru = bacha (live)
 soba = pashe
+kondo = ebar/ekhon
+hanshin = ordhek
+rei = obhash (habit)
+ato = pore/pechone
+sate = jai hok (well then)
+wakeari = circumstances
+kininaru = chinta kora
+otagai = eke oporer
+obieru = bhoe paowa
+kiou = uttejito
+ma ne = hoy to
+tsukaru = chobano
+setsumei = bojhano (explain)
+soushiki = shradhya (funeral)
+shirabe = jachai
+yurushi = khoma (forgiveness)
+ue = upor
 
 daihiyo = behalf?
 izka = ek din?
@@ -39,19 +56,16 @@ rijigi
 juyoune
 nadereto
 tainishita
-kondo
 sannen
 daihou
 hikko
 matteru
-hanshin
 kansha
 kinakuni
 kime
 shudan
 yomi
 nakayuku
-tsukari
 masumasu
 kanben
 fuaan
@@ -71,9 +85,7 @@ mubou
 daiji
 saikin
 kikishitai
-kininaru
 mikake
-shirabe
 ketai
 yoshimi
 gozonjini
@@ -116,3 +128,77 @@ shinkoku
 raishun
 hitsure
 soroi
+kotau
+ipprare
+ammari
+neuwin
+senshou
+jikou
+jitsu
+hidoku
+jishin
+yoshe
+mietenai
+futsuni
+futatsu
+hakken
+narubeku
+irashai
+guzen
+tamatama
+sainuin
+anna
+fueni
+kakujitsu
+irubeki
+misenai
+hakare
+tsumari
+nigate
+kanousei
+guezen
+kenkai
+wazawaza
+jigou
+sawaritikunai
+yada
+norikoenaru
+jikoto
+fushin
+okujon
+kamai
+youroushi
+tanomigoto
+akirame
+gijin
+kizui
+toshikomotteru
+tanjun
+hitsumo
+mitomemas
+ichime
+fueru
+shetsumo
+jinjou
+soshitara
+yurei
+mibake
+kyoko
+maneki
+are kore
+taisho
+omajinai
+teisatsu
+kimari
+kakkou
+habukete
+nagameru
+jijou
+daitai
+genshou
+mushi
+anzen
+akatta
+kyofu
+noroi
+okoru
