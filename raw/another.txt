@@ -42,6 +42,13 @@ soushiki = shradhya (funeral)
 shirabe = jachai
 yurushi = khoma (forgiveness)
 ue = upor
+nigai = teto
+suaru = bosha
+saiyaku = calamity
+fuuin = seal
+fuini = hotath
+mikake = notice
+irashai = welcome
 
 daihiyo = behalf?
 izka = ek din?
@@ -85,7 +92,6 @@ mubou
 daiji
 saikin
 kikishitai
-mikake
 ketai
 yoshimi
 gozonjini
@@ -143,7 +149,6 @@ futsuni
 futatsu
 hakken
 narubeku
-irashai
 guzen
 tamatama
 sainuin
@@ -202,3 +207,21 @@ akatta
 kyofu
 noroi
 okoru
+jyokiyo
+kekka
+jikakteki
+arata
+gashiku
+dante
+odoroku
+hakkiri
+igai
+shibaraku
+mukatshiku
+ittemireba
+rikkou
+yurusanai
+sekkaku
+shikoshi
+shojiki
+bakari
