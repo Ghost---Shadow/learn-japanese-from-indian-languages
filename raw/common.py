@@ -1,0 +1,42 @@
+import sys
+from collections import Counter
+import os
+
+
+def extract_unknown_words(path):
+    with open(path) as f:
+        lines = f.read().split('\n')
+
+        unknowns = []
+
+        for i, _ in enumerate(lines):
+            if not '=' in lines[i]:
+                unknowns.append(lines[i].strip())
+
+        unknowns = filter(lambda x: len(x), unknowns)
+
+    return unknowns
+
+
+def find_dup(words):
+    counts = Counter(words)
+
+    for c in counts:
+        if counts[c] > 1:
+            print(c, counts[c])
+
+
+def driver():
+    dir_name = sys.argv[1] if len(sys.argv) >= 2 else './raw/'
+    words = []
+    for file_name in os.listdir(dir_name):
+        if file_name.endswith('.py'):
+            continue
+        path = dir_name+file_name
+        print(path)
+        words += extract_unknown_words(path)
+    find_dup(words)
+
+
+if __name__ == '__main__':
+    driver()
