@@ -21,9 +21,22 @@ def extract_unknown_words(path):
 def find_dup(words):
     counts = Counter(words)
 
+    dups = set()
+
     for c in counts:
         if counts[c] > 1:
             print(c, counts[c])
+            dups.add(c)
+
+    with open('raw/common.txt', 'r') as f:
+        existing = f.readlines()
+
+        for w in existing:
+            dups.remove(w.strip())
+
+    with open('raw/common.txt', 'a') as f:
+        for d in dups:
+            f.write(f'{d}\n')
 
 
 def driver():
