@@ -1,9 +1,19 @@
 negai = ichha
 kinisuru = chinta kora
 maji = sotti
+juubun = jothesto
+mote = popular
+ayamari = bhul (mistake)
+chikagoro = aajkal
+torewaradu = trapped
+sabishii = ekla (lonely)
 
 dodatte = dutoi?
 dodemo = dutoi?
+manreku = shokti?
+jobutsu = sorgo? (heaven)
+osenko = incense?
+hiteshinai = wont deny?
 
 tanomare
 kawachimatta
@@ -31,9 +41,29 @@ kenzou
 koyomi
 shikatanaku
 ganchou
-toriaezu
 aibo
 kimaranai
 geru
 erai
 yasai
+natsukashi
+nantonaku
+ochinaru
+okage
+higate
+sorenishitemo
+raku
+torinoko
+tanomu
+migake
+uragiri
+kenmei
+enko
+kawatte
+shirode
+bibi
+igai
+mewaku
+kakou
+boshuto
+taido
