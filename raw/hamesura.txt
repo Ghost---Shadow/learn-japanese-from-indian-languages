@@ -82,7 +82,6 @@ kieru = odrisho howa
 sabishii = ekla/ekaki (lonely)
 
 ochaste
-kinishinai
 sasuwarete
 nigiyakade
 jippun
@@ -93,7 +92,6 @@ totsuzein
 toukuzi
 konoi
 kawarashi
-kanashi
 toranakte
 hikisuzuki
 yudan
@@ -180,7 +178,6 @@ dobokete
 yagaresute
 detaranu
 bujokshinai
-waratte
 tanjun
 tanjon
 tenokonda

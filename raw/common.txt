@@ -33,6 +33,7 @@ maini = na holeo
 ayamaru = bhul kora
 jishin = bhumi kompo
 daitai = shongkhep
+nokoru = baki (to remain)
 hitsure =
 katazukete =
 ammari =

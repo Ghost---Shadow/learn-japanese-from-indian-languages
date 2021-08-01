@@ -110,12 +110,10 @@ sakahin
 totte
 jekodatte
 monosugoi
-kanashi
 shinjainai
 shinitakunakatta
 hakarai
 kinenshashi
-waratte
 heiten
 tokoro
 ninen
@@ -212,7 +210,6 @@ kekka
 jikakteki
 arata
 gashiku
-dante
 odoroku
 hakkiri
 igai
@@ -223,5 +220,5 @@ rikkou
 yurusanai
 sekkaku
 shikoshi
-shojiki
+shojikin
 bakari
