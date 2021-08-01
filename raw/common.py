@@ -25,17 +25,21 @@ def find_dup(words):
 
     for c in counts:
         if counts[c] > 1:
-            print(c, counts[c])
             dups.add(c)
 
     with open('raw/common.txt', 'r') as f:
         existing = f.readlines()
 
         for w in existing:
-            dups.remove(w.strip())
+            if '=' in w:
+                w = w.split('=')[0]
+            w = w.strip()
+            if w in dups:
+                dups.remove(w)
 
     with open('raw/common.txt', 'a') as f:
         for d in dups:
+            print(d, counts[d])
             f.write(f'{d}\n')
 
 
