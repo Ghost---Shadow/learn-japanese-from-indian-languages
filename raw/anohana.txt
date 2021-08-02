@@ -10,6 +10,8 @@ sabishii = ekla (lonely)
 erai = oshadharon (excellent)
 nantonaku = kono bhabe
 ka = ma
+sekkaku = kosto kore
+yappari = etao
 
 dodatte = dutoi?
 dodemo = dutoi?
@@ -19,6 +21,8 @@ osenko = incense?
 hiteshinai = wont deny?
 kakken =
 kokoni = ekhane?
+oyatte = kosto kore?
+agate jo dai = bhitore esho?
 
 tanomare
 kawachimatta
@@ -89,7 +93,6 @@ honnin
 issun
 iwanakatta
 obisarete
-sekkaku
 katte
 kakani
 iketa
@@ -106,3 +109,33 @@ hashimoto
 pikapika
 gendu
 uzakete
+obidashimatte
+hantai
+attekuda
+mikatashite
+neku
+kanaeru
+doibou
+suggoku
+daitai
+totte
+nozonderu
+hetatsu
+yashaku
+oshinatta
+kanawanei
+shimitare
+joubutsu
+kakoni
+kodayatte
+kowareta
+mizukashiru
+shouwaru
+odoroku
+kimagure
+sousaku
+kekkoyu
+yowamushi
+tanomi
+sasuga
+mayou
