@@ -7,6 +7,9 @@ ayamari = bhul (mistake)
 chikagoro = aajkal
 torewaradu = trapped
 sabishii = ekla (lonely)
+erai = oshadharon (excellent)
+nantonaku = kono bhabe
+ka = ma
 
 dodatte = dutoi?
 dodemo = dutoi?
@@ -14,6 +17,8 @@ manreku = shokti?
 jobutsu = sorgo? (heaven)
 osenko = incense?
 hiteshinai = wont deny?
+kakken =
+kokoni = ekhane?
 
 tanomare
 kawachimatta
@@ -44,10 +49,8 @@ ganchou
 aibo
 kimaranai
 geru
-erai
 yasai
 natsukashi
-nantonaku
 ochinaru
 okage
 higate
@@ -67,3 +70,39 @@ mewaku
 kakou
 boshuto
 taido
+tateni
+bakka
+hoga
+yokunai
+tekido
+sakubun
+omimai
+zorozoro
+omotto
+yasunde
+okonai
+kinou
+kegasuru
+hokosei
+atto
+honnin
+issun
+iwanakatta
+obisarete
+sekkaku
+katte
+kakani
+iketa
+honki
+kanpa
+yosh
+mesu
+meiboni
+tenjou
+gaten
+chuichui
+kininaru
+hashimoto
+pikapika
+gendu
+uzakete
