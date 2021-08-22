@@ -7,6 +7,10 @@ kikaseru = shonao
 heiki = ostro
 kakeru = tangano
 shikkari = shokto kore (tightly)
+sekkaku = kosto kore
+amai = misti
+kinou = kalke (yesteday)
+hokou = hata (walk)
 
 ikimono
 zankoku
@@ -58,4 +62,101 @@ hage
 gotojiken
 kyoshu
 kizui
-amai
+katetasete
+meiwaku
+tensou
+yorosu shoshin
+shibaraku
+taizai
+nasakeno
+gowakashita
+tettai
+hitotsu
+kanousei
+kakawaru
+ittai
+kikoi
+shirabei
+keitajikan
+ensoku
+keitai
+rokunakoto
+seikei
+oujou
+akakazu
+shimae
+hitsuru
+gotei
+hikkou
+shodan
+kongotomo
+Fukurioro
+ryoku
+tameshi
+nobori
+koken
+jidai
+tokai
+yokei
+rikai
+ryokin
+soken
+handan
+seichou
+shiboui
+deatta
+tsumari
+jinkou
+chodai
+kinchou
+kimeru
+ikaka
+yofuku
+heta
+fukushkamo
+takumade
+iwaru
+kininaru
+osoreshi
+jasumi
+igai
+fukai
+kizou
+mikata
+hijou
+shirabani
+saiyaku
+shirabasu
+rinjin
+hakkiri
+daitai
+shirabete
+kakari
+jotai
+bukatachi
+doroni
+kisou
+otagai
+kitou
+shorai
+hansoku
+bonkura
+jikisensou
+mitomeru
+hakken
+chikasuite
+itami
+kyofu
+hokyojo
+hokoku
+derikashi
+katte
+shakai
+rippai
+kaifuku
+obake
+daibu
+hagurete
+juunbi
+ippai
+shinmonkai
