@@ -40,7 +40,7 @@ def find_dup(words):
     with open('raw/common.txt', 'a') as f:
         for d in dups:
             print(d, counts[d])
-            f.write(f'{d}\n')
+            f.write(f'{d} = \n')
 
 
 def driver():
