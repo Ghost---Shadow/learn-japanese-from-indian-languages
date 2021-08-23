@@ -4,6 +4,7 @@ from collections import Counter
 
 
 def find_dup(file_name):
+    dups = set()
     with open(file_name) as f:
         lines = f.read().split('\n')
 
@@ -19,7 +20,26 @@ def find_dup(file_name):
 
         for c in counts:
             if counts[c] > 1:
+                dups.add(c)
                 print(c, counts[c])
+
+    return dups
+
+
+def move_dups(dups, file_name):
+    clean_lines = list(map(lambda x: f'{x} = ', dups))
+    with open(file_name) as f:
+        lines = f.read().split('\n')
+
+        for i, _ in enumerate(lines):
+            if '=' in lines[i]:
+                clean_lines.append(lines[i])
+            else:
+                if lines[i].strip() not in dups:
+                    clean_lines.append(lines[i])
+
+    with open(file_name, 'w') as f:
+        f.write('\n'.join(clean_lines))
 
 
 def driver():
@@ -27,8 +47,10 @@ def driver():
     for file_name in os.listdir(dir_name):
         if file_name.endswith('.py'):
             continue
-        print(dir_name+file_name)
-        find_dup(dir_name+file_name)
+        full_path = dir_name+file_name
+        print(full_path)
+        dups = find_dup(full_path)
+        move_dups(dups, full_path)
 
 
 if __name__ == '__main__':
