@@ -1,6 +1,26 @@
+shibaraku = kichu khoner jonne
+kaji = agoon
+shojikin = hate poisa
+hantai = birodh
+akashi = proman
+sekkaku = kosto kore
+yokei = onek
+kinjou = impregnable castle
+katachi = chinno/rokom
+shokai = prothom bare
+shiteki = dekhano
+sekkyouku = bhalo (positive)
+tenkai = evolution
+kekkon = biye
+odoroi = obak
 kekkou = chomotkar
 sumari = tar mane
 nigiri = dhora
+sate = ta hole
+sorede = ta hole?
+bachichiri = ?
+shoganai = upaenai?
+jiishin = ?
 
 saishou
 onagashi
@@ -23,7 +43,6 @@ juuken
 teito
 fukai
 mikatomo
-odoroi
 itakite
 bisho
 kyoritsu
@@ -43,8 +62,6 @@ nigeriho
 omoreteta
 shorai
 deatta
-kinjou
-shojiki
 juuibin
 midoto
 nedan
@@ -53,3 +70,175 @@ kekyoku
 jojou
 yukkuri
 odayaka
+shokuzai
+kekka
+tatori
+seifuku
+danna
+yatte
+saikin
+mega
+seiyouku
+kirimori
+shimone
+shikashi
+magokoro
+kashikiri
+yahari
+bachirri
+hakkashi
+oyabina
+sentou
+arau
+hokori
+kinisuru
+ushukoshi
+nantonaku
+shinzoku
+kazoku
+migaki
+shogai
+kobore
+kizamizeketa
+shiroku
+tobiraagetemo
+odorakasete
+igai
+bikkuri
+yamarai
+shinjou
+mukai
+fukusatsu
+watasanai
+hosewa
+fuuben
+nattokuse
+fuufuu
+gomon
+rikou
+buunshuun
+nomikomi
+tanomi
+rekshiyo
+sokoni
+hirogatte
+kandoushite
+hannani
+otonari
+koen
+jokyou
+sabishi
+hanarete
+yubi
+munashi
+dakedo
+yuubigai
+gojasu
+akiramete
+kuradashite
+hodokete
+genzai
+takishi
+chikachika
+gutai
+ochitsamunai
+gozen
+setsumu
+narabete
+jouhou
+hokoshitai
+sakibi
+koryoshiri
+aisatsu
+tereru
+okeynakoto
+datte
+mattaku
+koryoshin
+sekatsu
+gachi
+sugosu
+naniyori
+sugoku
+kaikabai
+genmetsu
+kito
+yurusanai
+kanjou
+heiki
+nakayashi
+teishou
+futeki
+iriguchi
+kajiriteru
+temeshite
+ijiwaru
+erande
+gakkari
+kaikaburi
+eijiki
+gokurosama
+sanaka
+ayamaru
+furuibukken
+fusawashi
+ikagi
+mitomeru
+hikagate
+tsumari
+hitonebore
+tatoeba
+ikikataga
+batsu
+tondake
+shokishi
+keisan
+shinpio
+shunkan
+sarenakute
+mizeketake
+chokkan
+shoumei
+sheiron
+sodashi
+yukari
+kokou
+haksuku
+honban
+goyai
+sakirarete
+katamatte
+sochinante
+hohokukede
+tokorode
+honki
+chinamini
+hikoshini
+wakuwaku
+kaifuku
+negairi
+pereta
+tanomarete
+toriaezu
+manzoukushita
+ikiga
+jiiman
+erabi
+shikofuku
+higanai
+kamawenai
+sugitari
+shikkari
+jinbou
+homeraru
+yuuki
+kanashi
+araimono
+tetsu
+fuku
+kigashite
+anshin
+fushigi
+okoi
+hikai
+shoumou
