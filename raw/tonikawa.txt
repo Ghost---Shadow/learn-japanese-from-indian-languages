@@ -1,3 +1,23 @@
+negai = ichha
+shikkari = shokto kore (tightly)
+taishitemono = khub beshi jinish na
+fuku = jama
+sohin = upohar (gift)
+mitomeru = chena
+honban = sotti karer (real take)
+osewa = sahajyo
+saikin = aaj kal (recently)
+sugoku = prochondo (awfully)
+soutou = jaegae (corresponding to)
+moriagaru = dhipi kora (pile up)
+datte = se jonne (because)
+igai = chara (with exception of)
+tetsu = gyani
+hanarete = alada hoye gele (separated)
+sonkei = somman
+kigashite = mone hole (to feel as if)
+yukkuri = aste (slowly)
+hokahoka = gorom gorom?
 shibaraku = kichu khoner jonne
 kaji = agoon
 shojikin = hate poisa
@@ -17,10 +37,15 @@ kekkou = chomotkar
 sumari = tar mane
 nigiri = dhora
 sate = ta hole
-sorede = ta hole?
+kurakura = matha ghorano
+totte = tule
+sorede = ta hole
+ikkai = ek bar
+senzai = detergent
 bachichiri = ?
 shoganai = upaenai?
 jiishin = ?
+sodashi = ?
 
 saishou
 onagashi
@@ -34,7 +59,7 @@ ryakshu
 yadatta
 kitatoshite
 higagskute
-tamashi
+tamashii
 suberi
 kosoku
 jikkuri
@@ -68,7 +93,6 @@ nedan
 dansei
 kekyoku
 jojou
-yukkuri
 odayaka
 shokuzai
 kekka
@@ -76,7 +100,6 @@ tatori
 seifuku
 danna
 yatte
-saikin
 mega
 seiyouku
 kirimori
@@ -103,7 +126,6 @@ kizamizeketa
 shiroku
 tobiraagetemo
 odorakasete
-igai
 bikkuri
 yamarai
 shinjou
@@ -127,8 +149,7 @@ hannani
 otonari
 koen
 jokyou
-sabishi
-hanarete
+sabishii
 yubi
 munashi
 dakedo
@@ -152,14 +173,12 @@ koryoshiri
 aisatsu
 tereru
 okeynakoto
-datte
 mattaku
 koryoshin
 sekatsu
 gachi
 sugosu
 naniyori
-sugoku
 kaikabai
 genmetsu
 kito
@@ -183,7 +202,6 @@ ayamaru
 furuibukken
 fusawashi
 ikagi
-mitomeru
 hikagate
 tsumari
 hitonebore
@@ -200,11 +218,9 @@ mizeketake
 chokkan
 shoumei
 sheiron
-sodashi
 yukari
 kokou
 haksuku
-honban
 goyai
 sakirarete
 katamatte
@@ -228,17 +244,126 @@ shikofuku
 higanai
 kamawenai
 sugitari
-shikkari
 jinbou
 homeraru
 yuuki
 kanashi
 araimono
-tetsu
-fuku
-kigashite
 anshin
 fushigi
 okoi
 hikai
 shoumou
+gutsu
+kanzen
+shoari
+sukasete
+kakakeru
+hikitsu
+okometai
+donabe
+okome
+caricari
+boujou
+seionishite
+uchi
+gochichousama
+kougou
+sassoku
+kiga
+reiki
+joken
+nirujamasu
+kenka
+nagame
+ikatta
+tanomoshii
+okorashi
+ubensa
+sumeba
+irobashou
+juunbi
+kokoro
+deyatte
+juruisu
+kaizou
+ryokai
+keshite
+saishin
+kake
+osoku
+kansha
+douzen
+hazureta
+hensou
+ketsuron
+kokarega
+kuuzen
+miegate
+suruhoda
+aratamete
+hosukete
+buji
+shaberete
+shakou
+omakurai
+hodokuni
+nattoku
+nisasete
+saberu
+hakkai
+nigiakani
+shinboku
+agete
+umai
+tokui
+nozomi
+katekonai
+ikura
+toshite
+kamaimasen
+setsu
+kairiyou
+saigishite
+dasenai
+atarimae
+kekkoku
+tekage
+mebai
+nigiyaka
+shionkoku
+bucha
+aratame
+teokure
+nezuraku
+akioshitani
+migoto
+metsu
+oshite
+kanari
+hekonda
+kigai
+fuuite
+fukeru
+nuide
+oyakuni
+daishita
+washite
+taichouni
+kinousei
+shinmini
+fueni
+igaru
+hiwai
+iwazuni
+amaete
+niyatteri
+bakka
+tamani
+yomisemu
+shotengai
+komattere
+daiseigi
+nigawarai
+kenkou
+kikanai
