@@ -1,3 +1,5 @@
+okage = ashirbade
+zurui = chotur
 mutegi = khali hate
 igai = chara
 okage = bhagyakrome
@@ -158,3 +160,24 @@ gohou
 kokai
 yunou
 ude
+shiukaku
+mukai
+sujiki
+kikondo
+kimotsu
+zenra
+hada
+senryaku
+mejashite
+kanoshinde
+motaku
+zentai
+magatte
+katsu
+hette
+kinousei
+jutsu
+danda
+mutazukai
+mago
+ishou
