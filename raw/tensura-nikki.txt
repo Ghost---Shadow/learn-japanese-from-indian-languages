@@ -1,8 +1,7 @@
-okage = ashirbade
 zurui = chotur
 mutegi = khali hate
 igai = chara
-okage = bhagyakrome
+okage = bhagyakrome/ashirbade
 sansei = raji howa
 shiteki = dekhano (pointing out)
 tetsu = sahajyo
