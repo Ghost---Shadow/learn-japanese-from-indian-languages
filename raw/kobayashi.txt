@@ -1,3 +1,13 @@
+heiki = ostro
+basho = jayega
+kanashi = dukkhito
+dono = Mr.
+chijou = matir upore
+kamawanai = jaye ashe na
+kitsui = sokto
+anse = hoy
+jitsu = actually
+tetsudau = help
 tetsu = gyani
 nishite = holeo
 koshi = peet?
@@ -8,6 +18,7 @@ majiwakune = charming and cursed
 sore ni = ta chara
 donna = kemon
 nigite = dhore?
+futsu = ?
 
 seibutsu
 samei
@@ -40,7 +51,6 @@ renshu
 ongai
 saisai
 saboretu
-kitsui
 seiyaku
 tanomou
 ayamachi
@@ -52,7 +62,6 @@ seikatsu
 otonashi
 kangeishite
 noroi
-chijou
 hamateru
 tansha
 wakai
@@ -82,10 +91,100 @@ horobase
 kigashita
 shojiki
 otenami
-heiki
 kokai
 mage
 shigyo
 betadane
 buubun
 noryoku
+shokai
+seifuku
+nagai
+konnichi
+gokei
+tsumari
+sasuga
+chouno
+saijou
+gozen
+furumai
+homerarete
+ubayaku
+gokontoku
+tsumawasete
+keshiki
+umai
+bunrui
+hiroku
+kinsei
+sowasowa
+tadashikute
+sakinin
+hattari
+shokan
+tsutsumatsu
+ataenai
+komaru
+hikareru
+kubishimete
+shinshen
+kokofutsu
+dangyou
+butsubutsu
+shikki
+gentei
+ansou
+shousetsu
+nazamuta
+chousei
+amakuchi
+yoppodu
+hazure
+shoppai
+kiyado
+uroku
+kesitari
+okimade
+nozomu
+ohire
+jinoutono
+kinkeo
+hokokushite
+katei
+akei
+gaiyaku
+kedaraku
+harikite
+hikakatte
+joshiki
+kachikan
+hidemashi
+engo
+tsutsume
+mikkane
+kirikiri
+zensaku
+shiteki
+deshite
+saigo
+katachi
+shoujiki
+saikaku
+fuushigi
+genkyou
+ketchaku
+ittai = hotath?
+wazawaza
+mezurashi
+kenkasuru
+nagekawashi
+kenkai
+tamani
+tai tou
+kenkashita
+hansouku
+katabuchi
+doukaku
+shiraberu
+katajikenai
+kekkou
