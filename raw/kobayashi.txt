@@ -1,3 +1,18 @@
+mezurashi = utbhot
+sekkaku = kosto kore
+tamani = kokhono kokhono
+shiraberu = khoj (investigation)
+kotoshi = ei bochor
+akirame = mene jaowa (acceptance)
+amakuchi = mishti (sweet flavour)
+seikatsu = jibon/din kal (livelihood)
+nozomu = ichha
+meiwaku = birokto kora
+fuushigi = bango (sarcasm)
+kondo = ebar
+homerarete = proshonsha kore
+ittai = hotath kore
+kuni = desh
 heiki = ostro
 basho = jayega
 kanashi = dukkhito
@@ -56,9 +71,7 @@ tanomou
 ayamachi
 gokinjou
 kaiyou
-meiwaku
 seikaku
-seikatsu
 otonashi
 kangeishite
 noroi
@@ -86,7 +99,6 @@ senchou
 chokusaren
 anken
 jotai
-kondo
 horobase
 kigashita
 shojiki
@@ -108,7 +120,6 @@ chouno
 saijou
 gozen
 furumai
-homerarete
 ubayaku
 gokontoku
 tsumawasete
@@ -137,7 +148,6 @@ ansou
 shousetsu
 nazamuta
 chousei
-amakuchi
 yoppodu
 hazure
 shoppai
@@ -145,7 +155,6 @@ kiyado
 uroku
 kesitari
 okimade
-nozomu
 ohire
 jinoutono
 kinkeo
@@ -170,21 +179,72 @@ saigo
 katachi
 shoujiki
 saikaku
-fuushigi
 genkyou
 ketchaku
-ittai = hotath?
 wazawaza
-mezurashi
 kenkasuru
 nagekawashi
 kenkai
-tamani
 tai tou
 kenkashita
 hansouku
 katabuchi
 doukaku
-shiraberu
 katajikenai
 kekkou
+kobatta
+tondou
+undoukai
+wagamama
+somosomo
+rikai
+katte
+itazura
+amae
+iwarete
+youshou
+monkou
+hodo
+nayanderu
+kosori
+saiyaku
+osoku
+choushite
+ikubeki
+taoshita
+kimeru
+shikkari
+taishita
+sankuni
+hobosho
+kakaran
+koumou
+osorubeshi
+shoutengai
+keiroyou
+kanshou
+mimamotte
+nurui
+mitomenai
+sechigarai
+juurai
+tekai
+jiji
+imashigata
+fukubiki
+kigoro
+jikka
+mikka
+honkaktene
+shinzen
+hunamori
+osoroi
+omamori
+daikichi
+akeimashita
+shougatsu
+osaetanda
+yuuhan
+girigiri
+zekryoku
+shinraku
