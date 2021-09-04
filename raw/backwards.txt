@@ -17,4 +17,4 @@ khele khak ge
 -er jaygae
 bade
 
-diye
+diye = de
