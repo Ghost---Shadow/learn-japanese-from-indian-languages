@@ -1,3 +1,12 @@
+tsuite = byapare
+enshou = inflamation
+kitai = asha (hope)
+jishin = bhumikompo
+kanzou = liver
+okage = bhaggye (thankfully)
+okiteiru = ottha
+otagai = eke oporer
+takumashii = shokto
 sakini = age
 kansenshou = infection
 jinzou = kidney
@@ -5,6 +14,7 @@ kansha = kritogyota
 jokyo = sorano (remove)
 saibou = onu (cell)
 betsubetsu = alada alada
+jotai = ?
 kagiri
 heyotori
 shokai
@@ -23,9 +33,7 @@ haidai
 izonsei
 kakugoshite
 asobase
-tsuite
 tasai
-kanzou
 asondaso
 kakemawatte
 wakamono
@@ -60,7 +68,6 @@ tenmen
 renchou
 katte
 iksa
-takumashu
 fukumareru
 ganjou
 shuufuku
@@ -71,7 +78,6 @@ kyoki
 kokori
 senryaku
 ririshkunatta
-jishin
 dondon
 bubun
 shoshiki
@@ -81,14 +87,69 @@ sasishou
 ibutsou
 kaimetsu
 ittai
-enshou
 okoshiteru
 osowaretan
 netaashini
 heiwa
 makkani
-okage
 hakudaku
 kuuashin
 toshite
 yasasou
+kizuite
+kekkou
+yahari
+hankou
+youshou
+joshin
+mitomenai
+maiyori
+sanzou
+buji
+hetterushi
+nigi
+kankino
+shinkou
+geiin
+konanja
+hakunde
+minarawai
+sokkei
+abini
+kamaimasen
+sasuga
+mattaku
+hippari
+ashimoto
+keisei
+juunkan
+bakkari
+hanareta
+hoga
+nishitemo
+izka
+sanketsu
+awasete
+koso
+saishou
+meiwake
+fuuansou
+joushou
+sasega
+chimau
+goshido
+sonkei
+akirameru
+chuufuu
+yudan
+tegotai
+saikin
+sorenishitemo
+tatakoto
+oyobi
+kekkan
+gyoko
+samasama
+nishite
+yarubeki
+seichou
