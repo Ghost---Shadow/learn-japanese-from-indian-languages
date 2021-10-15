@@ -1,3 +1,13 @@
+hazure = sesh
+bubun = ongsho (part)
+kekkyouku = shesh porjonto (after all)
+kakawatte = to be influenced
+kenkai = mot (point of view)
+girigiri = ektur jonno
+tsumari = bolte hole
+gokujo = first class
+mitomeru = chena
+kekkou = chomotkar
 mezurashi = utbhot
 sekkaku = kosto kore
 tamani = kokhono kokhono
@@ -33,7 +43,9 @@ majiwakune = charming and cursed
 sore ni = ta chara
 donna = kemon
 nigite = dhore?
+kowasanai = bhengo na?
 futsu = ?
+noryoku = ?
 
 seibutsu
 samei
@@ -48,7 +60,6 @@ shifuku
 tarinai
 shotengai
 kakono
-kakawatte
 kagenshiro
 nigiteru
 harabanai
@@ -57,7 +68,6 @@ renraku
 takuranderu
 mazari
 jiisai
-kekkyouku
 higasai
 shinsheki
 omobuki
@@ -108,13 +118,10 @@ mage
 shigyo
 betadane
 buubun
-noryoku
 shokai
 seifuku
-nagai
 konnichi
 gokei
-tsumari
 sasuga
 chouno
 saijou
@@ -149,7 +156,6 @@ shousetsu
 nazamuta
 chousei
 yoppodu
-hazure
 shoppai
 kiyado
 uroku
@@ -176,7 +182,6 @@ zensaku
 shiteki
 deshite
 saigo
-katachi
 shoujiki
 saikaku
 genkyou
@@ -184,14 +189,12 @@ ketchaku
 wazawaza
 kenkasuru
 nagekawashi
-kenkai
 tai tou
 kenkashita
 hansouku
 katabuchi
 doukaku
 katajikenai
-kekkou
 kobatta
 tondou
 undoukai
@@ -245,6 +248,89 @@ akeimashita
 shougatsu
 osaetanda
 yuuhan
-girigiri
 zekryoku
 shinraku
+kyokigu
+sasiwote
+kodaiko
+toriaezu
+masa
+joshita
+saiyou
+koshite
+sonkei
+nokotte
+jiujitsu
+huubin
+donnamou
+tanonde
+chuumonda
+kotowari
+hatase
+kokujo
+kosei
+taisetsu
+tsunagatte
+kininatte
+kekkai
+kogeki
+nagara
+awasete
+moramora
+ayasi
+agetoru
+abaretarinai
+kizu
+midashite
+tsuzoku
+ishiki
+kizuna
+kaishoku
+gomakashite
+umetari
+dokka
+okijoushiteru
+arawase
+tegara
+yukou
+isaka
+wakaishitai
+butskenai
+kashita
+kowasuna
+negai
+gimudatte
+jodai
+uragiri
+aisatsu
+fukusu
+igai
+kangei
+saikin
+yurushite
+denwa
+jitte
+soshitara
+okagishitai
+kansha
+shoubu
+narande
+saki
+zurui
+kaji
+manzoku
+gyaku
+seichu
+umerai
+erai
+okotto
+shoubou
+yokei
+atari
+tamaniwa
+shizen
+yoku
+igami
+bunka
+kinishi
+osoroshi
