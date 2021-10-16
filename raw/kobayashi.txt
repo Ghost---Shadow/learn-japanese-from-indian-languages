@@ -1,3 +1,11 @@
+igai = bade/chara
+hamateru = ghat
+shikkari = shokto kore (tightly)
+osoroshi = bhoyonkor (terrible)
+renraku = jogajog (make contact)
+shokai = prothom bar
+amae = nirbhorota
+keiyaku = chukti (agreement)
 hazure = sesh
 bubun = ongsho (part)
 kekkyouku = shesh porjonto (after all)
@@ -64,7 +72,6 @@ kagenshiro
 nigiteru
 harabanai
 taburakashita
-renraku
 takuranderu
 mazari
 jiisai
@@ -85,7 +92,6 @@ seikaku
 otonashi
 kangeishite
 noroi
-hamateru
 tansha
 wakai
 komarasete
@@ -118,7 +124,6 @@ mage
 shigyo
 betadane
 buubun
-shokai
 seifuku
 konnichi
 gokei
@@ -203,7 +208,6 @@ somosomo
 rikai
 katte
 itazura
-amae
 iwarete
 youshou
 monkou
@@ -216,7 +220,6 @@ choushite
 ikubeki
 taoshita
 kimeru
-shikkari
 taishita
 sankuni
 hobosho
@@ -304,7 +307,6 @@ jodai
 uragiri
 aisatsu
 fukusu
-igai
 kangei
 saikin
 yurushite
@@ -333,4 +335,30 @@ yoku
 igami
 bunka
 kinishi
-osoroshi
+shojin
+jakten
+okure
+oskare
+shippai
+miju
+shenobi
+kiukeu
+kizukai
+kirarete
+okomari
+hobo
+gishiki
+joken
+gokkou
+kininatta
+idonde
+kamanai
+sotozura
+tozen
+rakshou
+fujimiyo
+okome
+kimateru
+jinshen
+kehin
+konkai
