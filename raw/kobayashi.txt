@@ -1,3 +1,9 @@
+manzoku = tripti (satisfaction)
+oroka = bolte hole/boka
+saikin = aajkal (recently)
+tanonde = chaowa (to request)
+taoshita = chora (to throw)
+shoshite = chaliye (to manage)
 igai = bade/chara
 hamateru = ghat
 shikkari = shokto kore (tightly)
@@ -98,7 +104,6 @@ komarasete
 dokusarun
 komon
 haijou
-oroka
 settei
 sekai
 seichou
@@ -218,7 +223,6 @@ saiyaku
 osoku
 choushite
 ikubeki
-taoshita
 kimeru
 taishita
 sankuni
@@ -266,7 +270,6 @@ nokotte
 jiujitsu
 huubin
 donnamou
-tanonde
 chuumonda
 kotowari
 hatase
@@ -283,7 +286,6 @@ moramora
 ayasi
 agetoru
 abaretarinai
-kizu
 midashite
 tsuzoku
 ishiki
@@ -308,7 +310,6 @@ uragiri
 aisatsu
 fukusu
 kangei
-saikin
 yurushite
 denwa
 jitte
@@ -320,7 +321,6 @@ narande
 saki
 zurui
 kaji
-manzoku
 gyaku
 seichu
 umerai
@@ -334,7 +334,6 @@ shizen
 yoku
 igami
 bunka
-kinishi
 shojin
 jakten
 okure
@@ -362,3 +361,56 @@ kimateru
 jinshen
 kehin
 konkai
+kininaru
+ninshou
+shisei
+juunin
+zaksen
+senreki
+takamareba
+kyofuki
+nozonde
+gakousei
+teido
+shoshimas
+erenakute
+nikai
+kochira
+kikkake
+azumattara
+kengou
+kiba
+mikagiri
+yurai
+haruka
+nosekai
+kanka
+jiuuni
+henken
+boshoushita
+nobitate
+odoroita
+bakugumi
+riyo
+kibun
+koudou
+nagare
+kesan
+shinrai
+tenshon
+mukou
+ryokai
+mikomo
+iuwake
+zawazawa
+yorokonde
+kaoshite
+jokyowa
+konomama
+hokori
+negau
+igokuchi
+fuuzei
+shinran
+moriyagatte
+shinpan
