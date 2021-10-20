@@ -1,3 +1,7 @@
+manzoku = sontosh (satisfaction)
+enryo = songjom (restraint)
+shikkari = jore (tightly)
+senaka = peet
 kinou = yesterday
 yasumeru = bishram neowa
 ijou = sesh porjonto
@@ -46,3 +50,28 @@ jinjou =
 arete =
 do natte =
 amawake =
+tsutawatte
+banshou
+kakushigoto
+muuini
+kenkaku
+tsurakatta
+yukkuri
+kinishinai
+osewani
+nukumuri
+zetsui
+migi
+jyokyo
+kokochi
+kondo
+youroshiku
+koshite
+amari
+sekkaku
+shojiki
+kaoshite
+teshiki
+komatta
+yokubari
+reshin
