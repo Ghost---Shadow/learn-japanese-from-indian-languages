@@ -1,9 +1,15 @@
+kotae = jobab
+totsuzen = hotath
 otagai = eke oporer
 deyai = berono?
 kuse = obbhash?
 nanoni = ta hole?
 izka = ek bar?
 tada = byas?
+doitsumokoitsumo = sobai?
+sorenari = ektu?
+bibi = obak?
+saikin = aj kal?
 gotousan = ?
 sasotte
 himitsu
@@ -28,10 +34,8 @@ taigai
 yasui
 doujou
 kondo
-totsuzen
 hyakumen
 furareta
-kotae
 sugoku
 tokubetsu
 tanjun
@@ -64,3 +68,45 @@ tsumari
 kiri
 nigate
 juujuu
+koban
+erai
+otomari
+settai
+okirimi
+nanigini
+zora
+tmare
+seippai
+henji
+shinadashi
+keishiki
+sentaksu
+shinjou
+detta
+naeta
+juuken
+wakai
+tamashi
+bubun
+maniyai
+kewashi
+agai
+kekkou
+arubeki
+kekkyeku
+bukimi
+henshin
+kachikan
+kizukatteru
+yusen
+renraku
+kokan
+tokoro
+tanto
+nante tatte
+sekkaku
+moriagari
+enryo
+tokechai
+kininaru
+beki
