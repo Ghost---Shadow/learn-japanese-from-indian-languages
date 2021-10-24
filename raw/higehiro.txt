@@ -1,16 +1,27 @@
+okage = jonno (thanks to)
+kekkyoku = sesh porjonto
+sekkaku = kosto kore
+yokei = onek
 kotae = jobab
 totsuzen = hotath
 otagai = eke oporer
+kuse = obbhash
+nanoni = holeo
+itsuka = ek bar
+tada = soja
+doitsumokoitsumo = sobai
+sorenari = jore nari
+bibi = choto
+saikin = aj kal
+totte = neowa
+geiin = karon (cause)
+zenzen = ek dom na
+zutto = sarakhon (continiously)
+girigiri = ektur jonno
+
+sentaksu = ?
 deyai = berono?
-kuse = obbhash?
-nanoni = ta hole?
-izka = ek bar?
-tada = byas?
-doitsumokoitsumo = sobai?
-sorenari = ektu?
-bibi = obak?
-saikin = aj kal?
-gotousan = ?
+
 sasotte
 himitsu
 koshite
@@ -44,7 +55,6 @@ tekitoni
 seiyou
 nega
 kyojyo
-okage
 shiburi
 kakushita
 shikkari
@@ -63,7 +73,6 @@ moromoro
 zukkari
 wazawaza
 tobihanetai
-yokei
 tsumari
 kiri
 nigate
@@ -80,7 +89,6 @@ seippai
 henji
 shinadashi
 keishiki
-sentaksu
 shinjou
 detta
 naeta
@@ -93,7 +101,6 @@ kewashi
 agai
 kekkou
 arubeki
-kekkyeku
 bukimi
 henshin
 kachikan
@@ -104,9 +111,56 @@ kokan
 tokoro
 tanto
 nante tatte
-sekkaku
 moriagari
 enryo
 tokechai
 kininaru
 beki
+jotai
+osoraku
+kate
+ogesa
+rojou
+gimon
+shomonai
+kuashikua
+gozonsi
+josei
+umimashita
+akashita
+aitsumo
+hodondo
+meiwaku
+kakugo
+aida
+tamaniwa
+motomeru
+kugiri
+kiukei
+odoroi
+genjitsu
+deyatte
+mukedashita
+keshin
+kokoni
+nacha
+shomen
+jisei
+nattoku
+deaita
+tozen
+juubun
+tenkai
+fuuri
+wakuwaku
+hikou
+fuueni
+dashite
+kiteru
+kiken
+ipparu
+okujou
+mukatte
+yakuwari
+reshikin
+osewa
