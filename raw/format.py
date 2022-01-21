@@ -1,12 +1,32 @@
 import sys
-from collections import Counter
 import os
+
+
+def _format_file(s):
+    max_index = 0
+    lines = s.split("\n")
+    for line in lines:
+        if "=" in line:
+            max_index = max(max_index, line.index("="))
+
+    for i, line in enumerate(lines):
+        lines[i] = lines[i].strip()
+        if "=" in line:
+            parts = line.split("=")
+            gap = max_index - len(parts[0])
+            lines[i] = parts[0] + " " * gap + "=" + parts[1]
+
+    s = "\n".join(lines)
+
+    return s
 
 
 def format_file(path):
     s = ""
     with open(path, "r", encoding="utf8") as f:
         s = f.read()
+
+    s = _format_file(s)
 
     with open(path, "w", encoding="utf8") as f:
         f.write(s)

@@ -1,13 +1,13 @@
-saki = ager
-maji = seriously
-sokode = ta hole
+saki    = ager
+maji    = seriously
+sokode  = ta hole
 tsumari = bolte hole/ta holo
-mochi = dhorle
+mochi   = dhorle
 jibutsu = byapar
 
-dodemo = dutoi?
-okaken = ?
-kyomi = ?
+dodemo  = dutoi?
+okaken  = ?
+kyomi   = ?
 
 tantou
 hitokushite

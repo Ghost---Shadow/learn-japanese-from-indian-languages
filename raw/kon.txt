@@ -1,19 +1,19 @@
 shigyoshiki = ceremony?
-shibaraku = ekhoner jonno
-gonin = bhul chena (mistaking x for y)
-shikkari = jore (tightly)
-biraku = fliers
-sekkaku = kosto kore
-kakete = jhuliye
-kekkou = chomotkar
-shibutsu = nijer jinish (personal property)
-samishii = ekla
-akirameru = har mana
-hokanomono = onno karo jinish
-senaka = peeth
-tamani = kokhono kokhono (occationally)
-okaeri = fera (return)
-nayamu = chintito
+shibaraku   = ekhoner jonno
+gonin       = bhul chena (mistaking x for y)
+shikkari    = jore (tightly)
+biraku      = fliers
+sekkaku     = kosto kore
+kakete      = jhuliye
+kekkou      = chomotkar
+shibutsu    = nijer jinish (personal property)
+samishii    = ekla
+akirameru   = har mana
+hokanomono  = onno karo jinish
+senaka      = peeth
+tamani      = kokhono kokhono (occationally)
+okaeri      = fera (return)
+nayamu      = chintito
 
 nezamashi
 tsuite

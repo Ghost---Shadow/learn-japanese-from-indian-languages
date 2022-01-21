@@ -1,26 +1,26 @@
-okage = jonno (thanks to)
-kekkyoku = sesh porjonto
-sekkaku = kosto kore
-yokei = onek
-kotae = jobab
-totsuzen = hotath
-otagai = eke oporer
-kuse = obbhash
-nanoni = holeo
-itsuka = ek bar
-tada = soja
+okage            = jonno (thanks to)
+kekkyoku         = sesh porjonto
+sekkaku          = kosto kore
+yokei            = onek
+kotae            = jobab
+totsuzen         = hotath
+otagai           = eke oporer
+kuse             = obbhash
+nanoni           = holeo
+itsuka           = ek bar
+tada             = soja
 doitsumokoitsumo = sobai
-sorenari = jore nari
-bibi = choto
-saikin = aj kal
-totte = neowa
-geiin = karon (cause)
-zenzen = ek dom na
-zutto = sarakhon (continiously)
-girigiri = ektur jonno
+sorenari         = jore nari
+bibi             = choto
+saikin           = aj kal
+totte            = neowa
+geiin            = karon (cause)
+zenzen           = ek dom na
+zutto            = sarakhon (continiously)
+girigiri         = ektur jonno
 
-sentaksu = ?
-deyai = berono?
+sentaksu         = ?
+deyai            = berono?
 
 sasotte
 himitsu

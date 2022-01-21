@@ -1,20 +1,20 @@
-tsuite = byapare
-enshou = inflamation
-kitai = asha (hope)
-jishin = bhumikompo
-kanzou = liver
-okage = bhaggye (thankfully)
-okiteiru = ottha
-otagai = eke oporer
+tsuite     = byapare
+enshou     = inflamation
+kitai      = asha (hope)
+jishin     = bhumikompo
+kanzou     = liver
+okage      = bhaggye (thankfully)
+okiteiru   = ottha
+otagai     = eke oporer
 takumashii = shokto
-sakini = age
+sakini     = age
 kansenshou = infection
-jinzou = kidney
-kansha = kritogyota
-jokyo = sorano (remove)
-saibou = onu (cell)
+jinzou     = kidney
+kansha     = kritogyota
+jokyo      = sorano (remove)
+saibou     = onu (cell)
 betsubetsu = alada alada
-jotai = ?
+jotai      = ?
 kagiri
 heyotori
 shokai

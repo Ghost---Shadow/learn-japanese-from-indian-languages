@@ -1,17 +1,17 @@
-zurui = chotur
-mutegi = khali hate
-igai = chara
-okage = bhagyakrome/ashirbade
-sansei = raji howa
-shiteki = dekhano (pointing out)
-tetsu = sahajyo
-junbi = prostuti
-toshite = ta charao
-kansei = sesh (completion)
+zurui    = chotur
+mutegi   = khali hate
+igai     = chara
+okage    = bhagyakrome/ashirbade
+sansei   = raji howa
+shiteki  = dekhano (pointing out)
+tetsu    = sahajyo
+junbi    = prostuti
+toshite  = ta charao
+kansei   = sesh (completion)
 harikiru = khosh mejaje
-jiishin = atma bishyash
-utage = banquet?
-saiso = shuru (start)
+jiishin  = atma bishyash
+utage    = banquet?
+saiso    = shuru (start)
 
 kichou
 tsusuru

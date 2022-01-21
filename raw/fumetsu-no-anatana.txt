@@ -1,6 +1,6 @@
 sugata = rokom
-kiou = orb?
-kokei = moss?
+kiou   = orb?
+kokei  = moss?
 henka
 nageiru
 kansha
