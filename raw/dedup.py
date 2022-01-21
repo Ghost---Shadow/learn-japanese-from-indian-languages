@@ -5,12 +5,12 @@ from collections import Counter
 
 def find_dup(file_name):
     dups = set()
-    with open(file_name) as f:
-        lines = f.read().split('\n')
+    with open(file_name, "r", encoding="utf8") as f:
+        lines = f.read().split("\n")
 
         for i, _ in enumerate(lines):
-            if '=' in lines[i]:
-                lines[i] = lines[i].split('=')[0].strip()
+            if "=" in lines[i]:
+                lines[i] = lines[i].split("=")[0].strip()
             else:
                 lines[i] = lines[i].strip()
 
@@ -27,31 +27,31 @@ def find_dup(file_name):
 
 
 def move_dups(dups, file_name):
-    clean_lines = list(map(lambda x: f'{x} = ', dups))
-    with open(file_name) as f:
-        lines = f.read().split('\n')
+    clean_lines = list(map(lambda x: f"{x} = ", dups))
+    with open(file_name, "r", encoding="utf8") as f:
+        lines = f.read().split("\n")
 
         for i, _ in enumerate(lines):
-            if '=' in lines[i]:
+            if "=" in lines[i]:
                 clean_lines.append(lines[i])
             else:
                 if lines[i].strip() not in dups:
                     clean_lines.append(lines[i])
 
-    with open(file_name, 'w') as f:
-        f.write('\n'.join(clean_lines))
+    with open(file_name, "w", encoding="utf8") as f:
+        f.write("\n".join(clean_lines))
 
 
 def driver():
-    dir_name = sys.argv[1] if len(sys.argv) >= 2 else './raw/'
+    dir_name = sys.argv[1] if len(sys.argv) >= 2 else "./raw/"
     for file_name in os.listdir(dir_name):
-        if file_name.endswith('.py'):
+        if file_name.endswith(".py"):
             continue
-        full_path = dir_name+file_name
+        full_path = dir_name + file_name
         print(full_path)
         dups = find_dup(full_path)
         move_dups(dups, full_path)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     driver()
