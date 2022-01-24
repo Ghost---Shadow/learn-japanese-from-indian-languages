@@ -1,3 +1,4 @@
+keshite = bodle
 zurui    = chotur
 mutegi   = khali hate
 igai     = chara
@@ -129,7 +130,6 @@ marundashi
 gitai
 akashi
 fuku
-keshite
 shokunin
 chitakoku
 kueroku
@@ -180,3 +180,9 @@ danda
 mutazukai
 mago
 ishou
+kazoe
+shouri
+higowareta
+saikai
+goshido
+kaishatsu
