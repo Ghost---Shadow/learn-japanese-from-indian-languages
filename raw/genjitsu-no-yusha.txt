@@ -1,11 +1,14 @@
-toko = jaygae?
+dekai = bishal
+senshou = jeet
+mata = ta charao
+abura = tel
+toko = jaygae
 setsume
 keikai
 hei
 shiki
 kokkou
 tokoro
-senshou
 kijitsu
 hentou
 mansei
@@ -40,7 +43,6 @@ shoshinsha
 kinmotsu
 shikkamo
 sotou
-dekai
 hakusha
 kakeo
 kezai
@@ -59,3 +61,16 @@ mikata
 kakuro
 banjin
 tadachi
+bango
+nishite
+sentaku
+kiguru
+hakou
+arata
+genwaku
+kaihetai
+oiya
+donto
+egai
+tarashino
+shokan
