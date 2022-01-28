@@ -1,5 +1,5 @@
 chikshou   = 
-oresarete  =
+oresarete  = 
 oshoroshi  = bhoyonkor?
 ogoire     = chechano?
 fuke       = drishya?

@@ -1,7 +1,7 @@
-kioshkite  =
-kufu       =
-kuhu       =
-soshite    =
+kioshkite  = 
+kufu       = 
+kuhu       = 
+soshite    = 
 hitsurete  = ?
 kanarasu   = ?
 osoto      = baire?

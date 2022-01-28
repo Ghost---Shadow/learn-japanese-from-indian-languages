@@ -11,7 +11,6 @@ sochi          = seta
 shikkari       = shokto kore (tightly)
 kikaseru       = shonao
 kakeru         = tangano
-Fukurioro
 akakazu
 ayashi
 binbou
@@ -28,6 +27,7 @@ derikashi
 doroni
 ensoku
 fukai
+fukurioro
 fukushin
 fukushkamo
 fumidashou

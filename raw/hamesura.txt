@@ -1,6 +1,6 @@
-aiyatsu       =
-butai         =
-yana          =
+aiyatsu       = 
+butai         = 
+yana          = 
 ensho         = agoon?
 kie           = boi?
 omedeto       = congrats?

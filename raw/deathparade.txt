@@ -1,6 +1,6 @@
-dozo               =
-ittadake           =
-kiyouku            =
+dozo               = 
+ittadake           = 
+kiyouku            = 
 hoya hoya          = ?
 saite              = chera/outcome?
 okotai             = jobab?

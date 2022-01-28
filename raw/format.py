@@ -7,14 +7,18 @@ def _format_file(s):
     lines = s.split("\n")
     for line in lines:
         if "=" in line:
-            max_index = max(max_index, line.index("="))
+            equals_index = len(line.split("=")[0].strip())
+            max_index = max(max_index, equals_index)
 
     for i, line in enumerate(lines):
         lines[i] = lines[i].strip()
         if "=" in line:
             parts = line.split("=")
-            gap = max_index - len(parts[0])
-            lines[i] = parts[0] + " " * gap + "=" + parts[1]
+            part_0 = parts[0].strip()
+            part_1 = parts[1].strip()
+            gap = max_index - len(part_0) + 1
+            lines[i] = part_0 + " " * gap + "= " + part_1
+            lines[i] = lines[i]
 
     s = "\n".join(lines)
 
@@ -61,7 +65,7 @@ def _sort(s):
 def format_file(path):
     s = ""
     with open(path, "r", encoding="utf8") as f:
-        s = f.read()
+        s = f.read().lower()
 
     s = _sort(s)
     s = _format_file(s)
