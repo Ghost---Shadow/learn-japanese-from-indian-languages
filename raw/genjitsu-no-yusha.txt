@@ -1,8 +1,8 @@
-dekai = bishal
+dekai   = bishal
 senshou = jeet
-mata = ta charao
-abura = tel
-toko = jaygae
+mata    = ta charao
+abura   = tel
+toko    = jaygae
 setsume
 keikai
 hei

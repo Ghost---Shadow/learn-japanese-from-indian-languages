@@ -1,4 +1,4 @@
-keshite = bodle
+keshite  = bodle
 zurui    = chotur
 mutegi   = khali hate
 igai     = chara
