@@ -1,155 +1,155 @@
-tsuite     = byapare
-enshou     = inflamation
-kitai      = asha (hope)
-jishin     = bhumikompo
-kanzou     = liver
-okage      = bhaggye (thankfully)
-okiteiru   = ottha
-otagai     = eke oporer
-takumashii = shokto
+jotai      = ?
 sakini     = age
+betsubetsu = alada alada
+kitai      = asha (hope)
+okage      = bhaggye (thankfully)
+jishin     = bhumikompo
+tsuite     = byapare
+otagai     = eke oporer
 kansenshou = infection
+enshou     = inflamation
 jinzou     = kidney
 kansha     = kritogyota
-jokyo      = sorano (remove)
+kanzou     = liver
 saibou     = onu (cell)
-betsubetsu = alada alada
-jotai      = ?
-kagiri
-heyotori
-shokai
+okiteiru   = ottha
+takumashii = shokto
+jokyo      = sorano (remove)
+abini
 aisatsu
-kakasenai
-kakubun
-sekkyou
-genbaken
-mezashite
-sakkin
-yokei
-tainai
-ibutsu
-hakube
-haidai
-izonsei
-kakugoshite
+akirame
+akirameru
+ashimoto
 asobase
-tasai
 asondaso
-kakemawatte
-wakamono
-shinmai
-kakokune
-manzuk
-sansou
-hokun
-tairyori
+awasete
+bakkari
 bouchou
-kofun
-nagare
+bubun
+buji
+chimau
+chousou
+chuufuu
+dondon
+fukki
+fukumareru
+fuuansou
+ganjou
+geiin
+genba
+genbaken
+goshido
+gyoko
+haidai
+hakube
+hakudaku
+hakunde
+hanareta
+hangeki
+hankou
+heiwa
+hetterushi
+heyotori
+hippari
+hoga
+hokun
+ibutsou
+ibutsu
+iksa
+ittai
+izka
+izonsei
+joshin
+joushou
+juunkan
+kagiri
+kaimetsu
+kakasenai
+kakemawatte
+kakokune
+kakubun
+kakudae
+kakugoshite
 kakukona
-seiko
+kamaimasen
+kanarazu
+kankino
+katte
+keisei
+kekkan
+kekkou
+kikei
+kitawake
+kizuite
+kofun
+kokori
+konanja
+koso
+kuuashin
+kyoki
 mae
 maeni
-seishou
-chousou
-tanjou
-kanarazu
-tairyou
-akirame
-osoraku
-tajishite
-tondenaku
-kikei
-kakudae
-rinkin
-genba
-saizen
-tenmen
-renchou
-katte
-iksa
-fukumareru
-ganjou
-shuufuku
-otomaru
-kitawake
-hangeki
-kyoki
-kokori
-senryaku
-ririshkunatta
-dondon
-bubun
-shoshiki
-fukki
-yarushikinai
-sasishou
-ibutsou
-kaimetsu
-ittai
-okoshiteru
-osowaretan
-netaashini
-heiwa
-makkani
-hakudaku
-kuuashin
-toshite
-yasasou
-kizuite
-kekkou
-yahari
-hankou
-youshou
-joshin
-mitomenai
 maiyori
-sanzou
-buji
-hetterushi
-nigi
-kankino
-shinkou
-geiin
-konanja
-hakunde
-minarawai
-sokkei
-abini
-kamaimasen
-sasuga
+makkani
+manzuk
 mattaku
-hippari
-ashimoto
-keisei
-juunkan
-bakkari
-hanareta
-hoga
-nishitemo
-izka
-sanketsu
-awasete
-koso
-saishou
 meiwake
-fuuansou
-joushou
-sasega
-chimau
-goshido
-sonkei
-akirameru
-chuufuu
-yudan
-tegotai
-saikin
-sorenishitemo
-tatakoto
-oyobi
-kekkan
-gyoko
-samasama
+mezashite
+minarawai
+mitomenai
+nagare
+netaashini
+nigi
 nishite
-yarubeki
+nishitemo
+okoshiteru
+osoraku
+osowaretan
+otomaru
+oyobi
+renchou
+rinkin
+ririshkunatta
+saikin
+saishou
+saizen
+sakkin
+samasama
+sanketsu
+sansou
+sanzou
+sasega
+sasishou
+sasuga
 seichou
+seiko
+seishou
+sekkyou
+senryaku
+shinkou
+shinmai
+shokai
+shoshiki
+shuufuku
+sokkei
+sonkei
+sorenishitemo
+tainai
+tairyori
+tairyou
+tajishite
+tanjou
+tasai
+tatakoto
+tegotai
+tenmen
+tondenaku
+toshite
+wakamono
+yahari
+yarubeki
+yarushikinai
+yasasou
+yokei
+youshou
+yudan

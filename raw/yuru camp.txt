@@ -1,260 +1,257 @@
-jirichaski         = freestanding tent?
-juu wake de        = dosh karone?
-konomama           = ei rokom?
-kono henni         = ei jayega?
-sonna kuu enshi?   = ottota khete parbo na
-kono ai da?        = oi dintar jonno
-kimi ga torokeru   = tomar bola?
--rashii            = moton?
-sate               = tar por?
-seshin             = photo tolo?
-kesha              = society?
-no na no           = tai na ki?
-matatsa            = friction?
-fuuyasumi          = winter break?
-akede              = er por?
-sonomaeni          = tar age?
-sasato             = bhitore?
-
-koteshi            =
-kokateki           =
+akai watsugera     =
+amateru            =
+bacchiri           =
+bachiiri           =
+baje atta kai      =
+daibo              =
+damottero          =
+hontari            =
+jisai ni atte mita =
 kanto              =
+kochikasho         =
+kokateki           =
+konsume            =
+koteshi            =
+makachaa           =
+midoto             =
 muri ni sashatatte =
+nanakiro           =
+nidam              =
+oshiri ni nega     =
 shocho             =
 skuashurete        =
-damottero          =
-jisai ni atte mita =
-baje atta kai      =
-bachiiri           =
+subaraku           =
+takabo             =
 tocha              =
-makachaa           =
-nanakiro           =
-oshiri ni nega     =
-midoto             =
-soyeba             = ta hole?
+tonku              =
 tonokurai          =
 wada wada          =
-akai watsugera     =
-takabo             =
-kochikasho         =
-hontari            =
-bacchiri           =
-konsume            =
-nidam              =
-tonku              =
-amateru            =
-subaraku           =
-daibo              =
-
-kuu                = khaowa
-maki               = firewood
-sonanda            = tai na ni/ tai bu jhi
-semai              = cramped
-ochiba             = fallen leaves
-honto da           = sotti ki/tai ki
-mazu               = prothome
-noba shimas        = lomba kora
-otoshi mono        = pore thaka jinish
-kaihou             = khola
-kekkoku            = darun
-haratashi          = type of mushroom
-damasareta         = thoke gelam
-inudomo            = kukur gulo
-kanpa              = cold wave
-obiyaksu           = bhoye paowano
-onabe              = hari
-noseru             = chora
-yukkuri            = ashte (adjective)
-kuru               = deowa
-kuji kurai         = noy tar dike
-kihongai           = expert level
-yuuga              = elegant
-hakoniwa           = miniature garden
-nerau              = chok rakha (to aim at)
-shikaru            = boka (scold)
-haita koto         = excluded things
-poka poka          = gorom gorom
-enshi              = gela (swallow)
-muri               = cholbe na (unreasonable)
-mezamas            = chomotkar
-mezamas ka shite   = chomotkar korle
-itou               = bhalo lage na (to loath)
-sashi              = modhdhhe (between)
-takibi             = bonfire
-tokibi             = bonfire
 ii wa n kara       = bhalo na hole?
-totte              = niye
-kibishii           = kotheen
-kimeru             = thik kora (choose)
-buchou             = sordar (head/captain)
-baito              = part time job
-saiten             = score
-kekkou             = bhalo
-uchi               = bari
-bosai              = raising of a loan
-hibasami           = fire tongs
-natsui             = prochondo gorom
-saiwa              = retelling
-gata               = type/model
-gechumen           = gechi 
-fuyu               = sheet (winter)
-nisai              = -er somoe
-tatoeba            = jamon
-dasan              = hisab
-kasen              = nodi
-kaori              = gondho
-kikomu             = pora (wear)
-tekini             = upojukto (suitable)
-maku               = pora (wear headgear)
-yokura             = sundorbhabe
-yokuzo             = sundorbhabe
-era                = bishal
-puchi puchi        = bubble wrap
-ue                 = upore
-banko              = onek bari
-dandan             = ashte ashte
-funa               = chinta
-onokuri            = pay forward
-norou              = obhishap
-tappuri            = jothesto
-tariru             = jothesto
-sainin             = reappointment
-nobori             = chora
-seou               = bohon kora
-motte              = diye/niye/sathe (by means of)
-washi              = ami
-mukashi            = agekar dine
-tsukare            = klanti
-yokubou            = khide (desire/lust/hunger)
-shojikin           = ekhon poket-e taka
-irasshai           = swagotta (welcome)
-ochitsuita         = dheersthir
-ohiru              = dupoor
-shikaktachi        = horeen gulo
-kiri               = kuasha
-sasuga             = ashamutabik (as one would expect)
-nishitemo          = holeo
-henji              = uttor (answer)
-shokai             = prothom bar
-hinode             = surjo otha
-yonju              = chollish (fourty)
-onshi              = shikkok
-goro               = moton (approximate time)
-gokurakutonbo      = happy go lucky person
-uwagi              = coat
-osoroshii          = terrible
-tsuini             = sheshe
-kieru              = gayeb hoye jaowa
-sara               = thala
-onsen              = hot spring
-keru               = fyala (reject/refuse)
-sekkaku            = koshto kore
-bochi              = alone
-honsen             = main line
-haiyuu             = actor
-mawaru             = ghora (turn)
-toriaezu           = ekhon kar jonne/sobche age
-yamanari           = banka
-arakajime          = ager theke
-hineru             = mochrano
-kake               = loan
-kansei             = sesh (completion)
-omoikiru           = hotash hoye jaowa
-toru               = neowa
-saki               = ager
-nigate             = durbol
+sasato             = bhitore?
+juu wake de        = dosh karone?
+kono henni         = ei jayega?
+konomama           = ei rokom?
+akede              = er por?
+jirichaski         = freestanding tent?
+matatsa            = friction?
 moshikashite       = hote pare ki?
-kanarazu           = sorboda
+-rashii            = moton?
+seshin             = photo tolo?
+kesha              = society?
+soyeba             = ta hole?
+no na no           = tai na ki?
+sonomaeni          = tar age?
+sate               = tar por?
+kimi ga torokeru   = tomar bola?
+fuuyasumi          = winter break?
+nisai              = -er somoe
+haiyuu             = actor
 katte/katsute      = agekar
+mukashi            = agekar dine
+saki               = ager
+arakajime          = ager theke
+higa               = aghat
+higatsuku          = agoon lagano
+bochi              = alone
+washi              = ami
+sasuga             = ashamutabik (as one would expect)
+yukkuri            = ashte (adjective)
+dandan             = ashte ashte
 takemitsu          = bamboo sword
+yamanari           = banka
+uchi               = bari
+kekkou             = bhalo
+heishin            = bhalo khobor
+itou               = bhalo lage na (to loath)
 waru               = bhanga
 wareteru           = bhongoor
+obiyaksu           = bhoye paowano
 netakiri           = bichanabondi
-nagame             = drishya (scene/view)
-heishin            = bhalo khobor
-kikonda            = wear extra clothes
-sabishii           = ekla (lonesome)
-onsei              = golar aowaj
-yakei              = night view
-shikatanai         = kono upae nai (no other way)
-sugi ni            = tar por
-yabure             = chera
-higatsuku          = agoon lagano
+era                = bishal
+seou               = bohon kora
+shikaru            = boka (scold)
+takibi             = bonfire
+tokibi             = bonfire
+puchi puchi        = bubble wrap
 sumi               = charcoal/kona
-higa               = aghat
-soreja             = tahole
+yabure             = chera
+funa               = chinta
+nerau              = chok rakha (to aim at)
+muri               = cholbe na (unreasonable)
+yonju              = chollish (fourty)
+mezamas            = chomotkar
+mezamas ka shite   = chomotkar korle
+noseru             = chora
+nobori             = chora
+uwagi              = coat
+kanpa              = cold wave
+semai              = cramped
 sasou              = daka (invite)
-kuchi              = mukh (mouth)
-kiou               = sabdhan (alert)
+kekkoku            = darun
+kuru               = deowa
+ochitsuita         = dheersthir
+motte              = diye/niye/sathe (by means of)
 douzo              = doya kore
+nagame             = drishya (scene/view)
+ohiru              = dupoor
+nigate             = durbol
+toriaezu           = ekhon kar jonne/sobche age
+shojikin           = ekhon poket-e taka
+sabishii           = ekla (lonesome)
+yuuga              = elegant
+haita koto         = excluded things
+kihongai           = expert level
+ochiba             = fallen leaves
+hibasami           = fire tongs
+maki               = firewood
+keru               = fyala (reject/refuse)
+kieru              = gayeb hoye jaowa
+gechumen           = gechi 
+enshi              = gela (swallow)
+mawaru             = ghora (turn)
 tawashi            = ghosha (scrubber)
-meibutsu           = speciality
+onsei              = golar aowaj
+kaori              = gondho
+poka poka          = gorom gorom
+gokurakutonbo      = happy go lucky person
+onabe              = hari
+dasan              = hisab
+nishitemo          = holeo
+shikaktachi        = horeen gulo
+onsen              = hot spring
+omoikiru           = hotash hoye jaowa
+tatoeba            = jamon
+tappuri            = jothesto
+tariru             = jothesto
+kuu                = khaowa
+yokubou            = khide (desire/lust/hunger)
+kaihou             = khola
+tsukare            = klanti
+shikatanai         = kono upae nai (no other way)
+sekkaku            = koshto kore
+kibishii           = kotheen
+kiri               = kuasha
+inudomo            = kukur gulo
+kake               = loan
+noba shimas        = lomba kora
+honsen             = main line
+hakoniwa           = miniature garden
+hineru             = mochrano
+sashi              = modhdhhe (between)
+goro               = moton (approximate time)
+kuchi              = mukh (mouth)
+toru               = neowa
+yakei              = night view
+totte              = niye
+kasen              = nodi
+kuji kurai         = noy tar dike
+norou              = obhishap
+kono ai da?        = oi dintar jonno
+banko              = onek bari
 sodateru           = othano/boro kora (raise)
+sonna kuu enshi?   = ottota khete parbo na
+baito              = part time job
+onokuri            = pay forward
+maku               = pora (wear headgear)
+kikomu             = pora (wear)
+otoshi mono        = pore thaka jinish
+natsui             = prochondo gorom
+shokai             = prothom bar
+mazu               = prothome
+bosai              = raising of a loan
+sainin             = reappointment
+saiwa              = retelling
 mochi              = rice cake
-
-ukto
-obore
-mazo
-samosa
-ippai
-tamaranai
-taikatsu
-nantonaku
-daitai
-joito
-saito
-oyeni
-otonari
-marutoko
-ichigai
-maini
-kuri
-puchi
-hitsui
-mijikai
-juubun
-sasugu
-haksai
-serikon
-taosuru
-kuashika
-ochiru
-deru
-fujanibe
-yannai
-yopparu
-tarani
-shimiru
-butashino
-iirashi
-yuushuu
-nidoi
-sunde
-joiseki
-shiru
-tori
-hairu
-kyuni
-rejashi
-ishiki
-dono
-hagase
-katamichi
-nokoru
-rinkan
+kiou               = sabdhan (alert)
+saiten             = score
+kansei             = sesh (completion)
+fuyu               = sheet (winter)
+tsuini             = sheshe
+onshi              = shikkok
+kanarazu           = sorboda
+buchou             = sordar (head/captain)
+honto da           = sotti ki/tai ki
+meibutsu           = speciality
+yokura             = sundorbhabe
+yokuzo             = sundorbhabe
+hinode             = surjo otha
+irasshai           = swagotta (welcome)
+soreja             = tahole
+sonanda            = tai na ni/ tai bu jhi
+sugi ni            = tar por
+osoroshii          = terrible
+sara               = thala
+kimeru             = thik kora (choose)
+damasareta         = thoke gelam
+haratashi          = type of mushroom
+gata               = type/model
+tekini             = upojukto (suitable)
+ue                 = upore
+henji              = uttor (answer)
+kikonda            = wear extra clothes
 achi
-yoku
-tsuite
-kikenda
-tamate
-goji
-hijou
-sokobiesto
-katta
-hamatta
-doshio
-tsuaru
+butashino
+daitai
+deru
 dokokade
-jimedo
-hotaru
+dono
+doshio
+fujanibe
+goji
+hagase
+hairu
+haksai
+hamatta
+hijou
 hikari
+hitsui
+hotaru
+ichigai
+iirashi
+ippai
+ishiki
+jimedo
+joiseki
+joito
+juubun
+katamichi
+katta
+kikenda
+kuashika
+kuri
+kyuni
+maini
+marutoko
+mazo
+mijikai
+nantonaku
+nidoi
+nokoru
+obore
+ochiru
+otonari
+oyeni
+puchi
+rejashi
+rinkan
+saito
+samosa
+sasugu
+serikon
+shimiru
+shiru
+sokobiesto
+sunde
+taikatsu
+tamaranai
+tamate
+taosuru
+tarani
+tori
+tsuaru
+tsuite
+ukto
+yannai
+yoku
+yopparu
+yuushuu

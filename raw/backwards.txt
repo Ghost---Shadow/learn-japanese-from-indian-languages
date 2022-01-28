@@ -1,20 +1,16 @@
-paper prayeshchitya
-kimbhut kimakar
-tokhon
-
-jokhon
-jotokhon
-jekhane
-jotobhabe
-jotoobdi
-jotobar
-jotodin
-jotojon
-jotota
-
-khele khak ge
-
+diye = de
 -er jaygae
 bade
-
-diye = de
+jekhane
+jokhon
+jotobar
+jotobhabe
+jotodin
+jotojon
+jotokhon
+jotoobdi
+jotota
+khele khak ge
+kimbhut kimakar
+paper prayeshchitya
+tokhon

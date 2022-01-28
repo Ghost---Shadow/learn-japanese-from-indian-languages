@@ -1,77 +1,76 @@
-manzoku      = sontosh (satisfaction)
-enryo        = songjom (restraint)
-shikkari     = jore (tightly)
-senaka       = peet
-kinou        = yesterday
-yasumeru     = bishram neowa
-ijou         = sesh porjonto
-hanno        = response/jobab
-ryojin       = traveller
-yoji         = baki/onno jinish
-amaeru       = dependence
-jaga         = aloo
-sentoku      = na kora
-hada         = chamra
-kuse         = heki 
-happu        = proclamation
-chigai       = alada/bhool
-naniou       = famous
-onushi       = tui
-sanagara     = moton
-soji kurai   = basics
-ugoku        = nora
-kedashi      = ek dom
-sentaku      = laundary
-sentaku mono = dirty clothes
-mawari       = ghurche
-himeru       = lukano
-hino         = praye
-okeba        = rakha
-suihan       = bhat seddo kora
-sachi        = good luck
-erai         = great
-benri        = convenient
-tsukuru      = banano
-tsuku        = neowa
-hie          = thanda
-ikidomari    = dead end
-mata         = abar
-tada         = soja
-ikai         = sorgo
-ochiru       = pora (fall)
-kono kurai   = ei shob
-shippo       = lej (tail)
-yusure       = jhakano
-janbun       = tai na
-shikai       = field of vision
-
-tapperu      = ?
-jinjou       =
+amawake      =
 arete        =
 do natte     =
-amawake      =
-tsutawatte
-banshou
-kakushigoto
-muuini
-kenkaku
-tsurakatta
-yukkuri
-kinishinai
-osewani
-nukumuri
-zetsui
-migi
-jyokyo
-kokochi
-kondo
-youroshiku
-koshite
+jinjou       =
+tapperu      = ?
+mata         = abar
+chigai       = alada/bhool
+jaga         = aloo
+yoji         = baki/onno jinish
+tsukuru      = banano
+soji kurai   = basics
+suihan       = bhat seddo kora
+yasumeru     = bishram neowa
+hada         = chamra
+benri        = convenient
+ikidomari    = dead end
+amaeru       = dependence
+sentaku mono = dirty clothes
+kono kurai   = ei shob
+kedashi      = ek dom
+naniou       = famous
+shikai       = field of vision
+mawari       = ghurche
+sachi        = good luck
+erai         = great
+kuse         = heki 
+yusure       = jhakano
+shikkari     = jore (tightly)
+sentaku      = laundary
+shippo       = lej (tail)
+himeru       = lukano
+sanagara     = moton
+sentoku      = na kora
+tsuku        = neowa
+ugoku        = nora
+senaka       = peet
+ochiru       = pora (fall)
+hino         = praye
+happu        = proclamation
+okeba        = rakha
+hanno        = response/jobab
+ijou         = sesh porjonto
+tada         = soja
+enryo        = songjom (restraint)
+manzoku      = sontosh (satisfaction)
+ikai         = sorgo
+janbun       = tai na
+hie          = thanda
+ryojin       = traveller
+onushi       = tui
+kinou        = yesterday
 amari
+banshou
+jyokyo
+kakushigoto
+kaoshite
+kenkaku
+kinishinai
+kokochi
+komatta
+kondo
+koshite
+migi
+muuini
+nukumuri
+osewani
+reshin
 sekkaku
 shojiki
-kaoshite
 teshiki
-komatta
+tsurakatta
+tsutawatte
 yokubari
-reshin
+youroshiku
+yukkuri
+zetsui

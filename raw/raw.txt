@@ -1,861 +1,619 @@
-soremo                    = tar upor
-totemo                    = aro
-temo                      = (hole)-o
-
-tame ni                   = (bhalor) jonne
-sakini                    = age
-osaki                     = age
-saki                      = ager
-mukashi                   = onek din age/agekar
-sueni                     = pore
-
-so you                    = seta
-wake                      = karon/hetu
-hazu                      = uchit
-hazure                    = chorom
-
-kare                      = she (masculine)
-kanojo                    = she (feminine)
-joshi                     = meye
-
-kara                      = theke / jonne / bole
-dakara                    = da kara
-node                      = jonne / bole
-nanode                    = jonne / bole
-made                      = obdi
-mada                      = ekhon porjonto
-
-sugu                      = ekhon
-mou                       = ekhoni/aro/abar
-mosugu                    = ekhoni
-ima                       = ekhon
-shibaraku                 = ekhoner jonno
-sokode                    = ekhon theke
-zutto                     = onek knon
-maeni                     = kalke
-mae ni                    = age/samne
-ato                       = pore/pechone
-
-umeru                     = pota
-
-tarinai mono              = je jinish nei (insufficient)
-
-douzo                     = doya kore
-kudasai                   = doya koro
-moshiwake arimasen        = sorry (very formal)
-sumimasen                 = sorry
-gomenasai                 = sorry (informal)
-
-soto                      = baire
-naibu                     = bhitore
-
-fukuzatsu                 = jotil
-
-ii                        = bhalo
-yosa                      = bhalo
-warui                     = kharap
-iie                       = na
-hai                       = ha
-
-tabun                     = bod hoy
-kurai                     = praye/ondhokar
-oshii                     = praye/hotashajonok
-sassuru                   = guess
-
-ku                        = tai
-iru                       = hoy (non-living)
-
-yaru                      = kora
-aru                       = hoy
-teru                      = hocche
-daro                      = deshou
-tai o na                  = tai na
-kamoshiremasen            = na hote pare
+taberubekidesu            = ?
+dekake                    = berobo byas (deru + dake?)
+tokoro de                 = bole?
+atte yuma?                = chokher jholoke?
+noru ka?                  = chorbe ki? / cholbe ki?
+morau                     = deowa/paowa/neowa?
+dashi                     = des? (informal)
+yappari                   = ek dom (?)/ ta holeo
+kore youri                = ekhon theke?
+sugi kara sugi            = ekta theke ar ekta?
+kashikiri                 = engaging?
 hyottoshite               = hote pare?
-moshiya                   = hote pare/jodi hoye
-
-tsumori                   = ichha/(korbo-i)
-
-taiyou                    = surjo
-
-kau                       = kena
-
-kakomu                    = ghera
-
-kaburu                    = pora (hat)
-kiru                      = pora/chera (wear upper body)
-haku                      = pora/sada (wear lower body)
-kakeru                    = pora (wear blanket/glasses)
-suru                      = pora (wear tie)
-hameru                    = pora/dhokano
-yomu                      = pora (read)
-sagero                    = tola/pora (hang)
-furi                      = pora/nama (rainfall/descend)
-ochiru                    = pora (fall down)
-taore                     = pora (fall down)
-oite iru                  = pore ache/rakha ache (kept on)
-oku                       = rakha
-
-tamesu                    = chesta kora
-ichido                    = ek bar
-ikkai                     = ek bar
-ichiban saisoni           = prothom
-nandomo                   = bohu bar
-hanbun                    = ordhek
-
-kangeru                   = bhaba
-
+dou desu ka               = kamon hoto?
+dochirasama               = ke?
+dostano                   = ki holo(?)
+naraku                    = narak (https://www.youtube.com/watch?v
+maki                      = pora?
+mukasanai?                = shorbonash?
+tanomi                    = sometimes?
 so des ka?                = tai dekhi ki?
 so des ne?                = tai dekhi na?
-
-denki                     = bidyuth
-kesu                      = bohdo/mochha/nevano
-
-kakenagara                = pora kaleen
-
-yukkuri                   = aste kore/aramse
-
-tsukuri                   = banabo
-jibun                     = ami
-jibunde                   = nije
-
-kariru                    = dhar
-hitoshi                   = ityadi
-
-hito                      = lok/byakti (gender neutral)
-yatsu                     = lok
-
-tsuikai                   = smaran
-
-nagare                    = chole galo/hole galo/boye galo/bheshe galo
-
-hima                      = khali/khali somoe
-amari                     = ar/bakita/khub (e.g. ar chinta koro na)
-kamau                     = chinta
-nayami                    = chinta
-amarini                   = taihen
-chou                      = khub
-yohodo                    = khub
-
-yokatta                   = bachlam
-
-bimi                      = susadhu
-oyeshii                   = susadhu
-
-kiku                      = sona/jigesh kora
-miru                      = dhekha
-yobu                      = daka
-yuu                       = bola
-hanashi                   = kothabarta
-
-kanben                    = khoma
-
-sai                       = boyeshe
-
-tabete iru toki           = khaowar somoe
-jirojiromiru              = cheye cheye dekha
-
-kana                      = tai na/hoy na/bujhi
-karakai                   = khapano/thatta
-joudan                    = thatta/mojak
-kochira                   = e dike
-mochiron                  = oboshoii
-koso                      = ek dom thik
-kitto                     = ek dom/hotath/praye
+yotte                     = tai?
+tame ni                   = (bhalor) jonne
+temo                      = (hole)-o
+tara                      = (thak)le
+no you na                 = -er moton (adjective)
+no you ni                 = -er moton (adverb)
+6 ji                      = 6 ta
+soko                      = Ek dom tolae (bottom)
+yahari                    = Eta-o hote pare je
 kochirakoso               = It is I who should say so/boli ki
-
-atte yuma?                = chokher jholoke?
-
-sugi kara sugi            = ekta theke ar ekta?
-mazui                     = bishyad
-mazu                      = prothom
-
-ojama                     = intrusion
-tonari                    = pashe
-
-moshikashite              = jodi hoy to/hote pare ki
-
-doko                      = where
-nani                      = what
-nandakanda                = kono bhabe
-dare                      = ke
-dareka                    = keu
-itsu                      = when
-donna toki                = kon somoe/kokhon
-iro iro?                  = kokhono kokhono
-itsumo                    = sob somoe
-sono toki                 = sei somoe
-ano toki                  = oi somoe
-sho                       = e sob
-ikutsu                    = koto gulo
-ikutsuka                  = koekta
-ikutsumo                  = onekta
-dou                       = how
-doushite                  = kano/ki karone/ki bhabe/ki kore
-donna                     = ki rokom
-dono                      = which
-dono kurai                = koto ta/koto khon
-donnani                   = how much
-korekurai                 = eto ta
-dou desu ka               = kamon hoto?
-naze                      = why
-ikura                     = how much
-doredake                  = koto obdi / kotota
-dore                      = konta
-dochira                   = kon dike
-dochirasama               = ke?
-dochi                     = kothae
-dokomo                    = sob jaygaye
-dokonimo                  = kothau na
-nanikano                  = kono karone
-kazu                      = sonkha
-soko/asoko                = ota/okhane
-are                       = ota
-ano/sono hito wa          = oi lok ta
-doshtanda?                = ki holo
-sonnan                    = serokom byapar
-dou you koto              = Tar mane ki
 dou you koto wa           = Tar mane holo je
-nantoka                   = kichu
-nantokanaru/nantokanantoka= konobhabe
-
-imi                       = mane
-sei                       = dosh (blame)
-kiyaku                    = niom
-
-akeru                     = khola
-shimeru                   = bondho kora
-
-chousen                   = chesta
-
-shika                     = sudhu
-dake                      = byas / chara
-takaga                    = sudhu
-bakkari                   = sudhu
-
-kotoba                    = kotha
-koto                      = jinish/byapar
-mono                      = jinish
+dou you koto              = Tar mane ki
+nowa X                    = X-i
+mo X                      = X-o
+mokkai                    = abar
+mata                      = abar
+engi                      = acting
+heta                      = adokkho / durbol / kacha
+ashita                    = agami kal
+sakini                    = age
+osaki                     = age
+mae ni                    = age/samne
+saki                      = ager
+kyou                      = ajke
+mochi                     = ala
+betsuno                   = alada
+chigau                    = alada (bhul)
+jibun                     = ami
+nori                      = antha/mar
 koe                       = aowaj
 oto                       = aowaj
-urusai                    = chup (both declearative and imperative)
-
-konna kanji               = e rokom
-kono mama                 = e rokom/e bhabhe (at this rate)
-onaji kanji               = ek-i rokom
-katachi                   = rokom
-kanji iru                 = lage
-
-nanimonai                 = kichu na
-nandemonai                = kichu na
-
-koko                      = eta
-sonna koto                = ei jinish
-asoko                     = oita
-
-yuube                     = sondha
-ban                       = rat
-hi                        = din
-kesa                      = sokal
-
-ikemasen                  = cholbe na
-ugoki                     = nora
-idou                      = nora
-ikeru                     = jaowa
-dekake                    = berobo byas (deru + dake?)
-itte                      = jaowa/ bolbo / bolo
-aruku                     = hata
-sanpo                     = chola / hata
-tobu                      = ora
-hashiru                   = dourano
-nigeru                    = palano
-isoide                    = taratari kore
-sassa                     = taratari
-sorosoro                  = ashte ashte
-soresore                  = taratari koro
-magaru                    = fera/ghora (turn)
-ryokou                    = ghora (travel)
-dekiru                    = hoye jabe
-ni natte                  = hoye jabo/jabe
-
-uchi                      = bari
-kuruma                    = gari
-tomeru                    = thamano
-owari                     = shesh
-shimau                    = shomapto kora/ bondho kora
-yamu                      = thama
-yameru                    = thama
-shashin                   = chobi
-
-abunai                    = khotornak
-yabai                     = shangatik
-
-hairu                     = ddhoka (physically or enrollment) / neowa
-deru                      = berono
-dasu                      = bar kora
+anata                     = apni
+kirai                     = apochondo
+mou tatemasen             = ar darate parche na
+okawari                   = ar ekta (another helping)
+amari                     = ar/bakita/khub (e.g. ar chinta koro na)
+totemo                    = aro
 kuru                      = asha (come)
+kita                      = ashechi(lam)
+arienai                   = ashombhob
+sorosoro                  = ashte ashte
+yukkuri                   = aste kore/aramse
+sakeru                    = avoid
+to                        = ba / ar (and) / na
+yokatta                   = bachlam
+erabi                     = bacho (choose/pick)
+ude                       = bahu (arm)
+soto                      = baire
+yugameru                  = bakano
+tsukuri                   = banabo
+tsuite                    = bapare/moton
+kai                       = bar
+dasu                      = bar kora
+uchi                      = bari
+kihon                     = basics
+bareru                    = beriye jache (leak the secret)
+deru                      = berono
+nakanaka                  = besh bhalo
+nomisugiru                = beshi kheyefelechi
+shisugiru                 = beshi kora
+kangeru                   = bhaba
+omoi                      = bhaba / bhari
+kangaeru                  = bhabbo
+omoitsuku                 = bhablam
+kangae                    = bhabna
+ii                        = bhalo
+yosa                      = bhalo
+onjin na hito             = bhalo chele
+yoku                      = bhalo kore/onek bar/sundorbhabe
+kireru                    = bhanga
+orereru                   = bhanga
+oru                       = bhanga
+inai                      = bhetore
+naka                      = bhetore/poribar
+oozei                     = bhir
+naibu                     = bhitore
+okusu na koto             = bhoyer byapar
+peko                      = bhukartho
+kanchigai                 = bhul bojha bujhi
+machigau                  = bhul kora
+denki                     = bidyuth
+ookii                     = big (adjective)
+ookiku                    = big (adverb)
+mendokusai                = biroktikor
+jama                      = birokto (interfere)
+mazui                     = bishyad
+shinji iru                = bishyash
+nen                       = bochor
+tabun                     = bod hoy
+karada                    = bodon/deho
+kesu                      = bohdo/mochha/nevano
+nandomo                   = bohu bar
+wakari                    = bojha
+kanchi                    = bojha (perception)
+wakarinikui               = bojha mushkil
+wakariyasui               = bojha soja
+yuu                       = bola
+ieru                      = bola jai
+takumashi                 = bold
+tte                       = bole
+oshiete                   = bolo
+kyuugyou                  = bondho
+shimeru                   = bondho kora
+toraware                  = bondi kora
+ooki                      = boro
+hiroi                     = boro/proshosto (spacious)
+koori                     = borof
+sai                       = boyeshe
+kashira                   = bujhi. / samjhu.
+tokorode                  = by the way (formal) / Jeta bolchilam
+chinamini                 = by the way (informal) / jai hok
+dake                      = byas / chara
+isogashi                  = byasto
+ita                       = byatha
+hoshi                     = chai (want)
+tsudzukeru                = chalao (continue)
+toshite                   = charao
+otoko rashi kara          = chele haowar jonno (because you are a man)
+otokonoko tachi           = chelera
+nakute                    = chere
+chousen                   = chesta
+tamesu                    = chesta kora
+kakete mite               = chesta kore dakho
+jirojiromiru              = cheye cheye dekha
+chisana                   = chhoto
+satou                     = chini
+kamau                     = chinta
+nayami                    = chinta
+shashin                   = chobi
+e(ee)                     = chobi
+me                        = chok
+sanpo                     = chola / hata
+ikemasen                  = cholbe na
+nagare                    = chole galo/hole galo/boye galo/bheshe galo
+erabu                     = choose
+noru                      = chora
+hazure                    = chorom
+komakai                   = choto byapar/kom byapar/kom kotha
+semai                     = choto/abodho (cramped)
+mijika                    = choto/khato
+urusai                    = chup (both declearative and imperative)
+bukiyou                   = clumsy/awkward
+nakama                    = comrade
+-nara                     = conditions on events which are beyond control (if it rains)
+-tara                     = conditions on intentional actions (if you drink), wishes
+medatsu                   = conspicuous
+dakara                    = da kara
+yobu                      = daka
+nedan                     = dam
+sekinin                   = dayetto
+hairu                     = ddhoka (physically or enrollment) / neowa
+au                        = dekha (to meet)
+miseru                    = dekhano
 ageru                     = deowa
 kureru                    = deowa
-morau                     = deowa/paowa/neowa?
-toru                      = neowa
-kita                      = ashechi(lam)
-modoru                    = fera
-kazu hiku                 = shordi laga
-
+bu                        = department
+osoi                      = deri
+okureru                   = deri holo
+daro                      = deshou
+kariru                    = dhar
+karite                    = dhar (borrower)
+kasu                      = dhar (lend)
+kinzo                     = dhatu
+miru                      = dhekha
+kowaremashita             = dhongshegyachilo
+motsu                     = dhore
+hi                        = din
+mushi                     = disregard
+yuzuru                    = diye deowa
+tooku                     = door
+nagai                     = door
+sei                       = dosh (blame)
+hashiru                   = dourano
+douzo                     = doya kore
+kudasai                   = doya koro
+nibai                     = dugun
+docchimo                  = dutoi
+shuuchuu                  = dyan
+kon kai                   = e bar
+kochira                   = e dike
+konna kanji               = e rokom
+kono mama                 = e rokom/e bhabhe (at this rate)
+sho                       = e sob
+sonna koto                = ei jinish
+Sonna koto shitteru       = ei jinish jana
+dotarakotara              = ei oi
+konohou                   = ei ta
+ichido                    = ek bar
+ikkai                     = ek bar
+hito kuchi                = ek chumuk
+mattaku                   = ek dom
+nasasugimasu              = ek dom nai
+koso                      = ek dom thik
+tashikani                 = ek dom thik
+kitto                     = ek dom/hotath/praye
+mecha                     = ek dom/khub/baje kotha
+nokoku                    = ek jaygaye thaka
+issho                     = ek sathe
+onaji kanji               = ek-i rokom
+kochi ni mo               = ekhaneo
+sugu                      = ekhon
+ima                       = ekhon
+mada                      = ekhon porjonto
+sokode                    = ekhon theke
+shibaraku                 = ekhoner jonno
+mosugu                    = ekhoni
+mou                       = ekhoni/aro/abar
 chotto                    = ektu
 nanka                     = ektu
 nanka sa                  = ektu alada
-betsuno                   = alada
-chigau                    = alada (bhul)
-betsuno no koto           = onno kichu
-machigau                  = bhul kora
-takusan                   = onek
-ooki                      = boro
-chisana                   = chhoto
-
-okinakereba ikemasen      = you have to get up
-okinakereba narimasen     = you have to get up
-okinakutemo ii desu       = na utle o thik ache
-
-nakute                    = chere
-
-hanadzi                   = nosebleed
-makase                    = hoyejabe/hojayega (leave it to me)
-
-kane                      = taka
-mochi                     = ala
-kanemochi                 = taka ala
-takai                     = uchu / dami
-nedan                     = dam
-otakai                    = ohonkari
-yasui                     = shoshta (adjective)
-yasu                      = shosta (verb)
-yasuku                    = shosta (adverb)
-
-sasiburi                  = onek din
-kairu                     = fera
-
-sekinin                   = dayetto
-
-sodate                    = palon kora
-
-make                      = makeru
-shouri                    = kachi
-
-ikinari                   = hotath
-
-kanchi                    = bojha (perception)
-kanchigai                 = bhul bojha bujhi
-
-chatta                    = gelo
-modochatta                = fire gelo
-
-me                        = chok
-karada                    = bodon/deho
-onaka                     = pet/khide
-hara                      = pet
-atama                     = matha
-hana                      = nak
-hoho                      = gal
-te                        = hath
-ude                       = bahu (arm)
-ita                       = byatha
-kibun                     = mon
-kao                       = mukh (face)
-
-jinsei                    = jibone
-
-dori                      = mutabik
-yakusoku                  = promise
-kotobajichi               = promise
-
-
-ukeru                     = paona
-
-awasete                   = sob miliye
-
-nowa X                    = X-i
-mo X                      = X-o
-
-jouzu                     = ustad
-heta                      = adokkho / durbol / kacha
-
-yasumu                    = onuposhthith (verb)
-
-kotae                     = uttor (answer)
-
-yahari                    = Eta-o hote pare je
-
-tsugou                    = poristhiti
-
-shokudo                   = khaowar ghor
 hijou                     = emergency
-shoku                     = khaowar
 hijou shoku               = emergency rations
-okawari                   = ar ekta (another helping)
-
-kai                       = bar
-kon kai                   = e bar
-
-Taberareta                = was eaten
-
-nabe                      = hari
-
-nozoi                     = sorano
-
-inaka                     = grameen
-
-yappari                   = ek dom (?)/ ta holeo
-mecha                     = ek dom/khub/baje kotha
-
-kanata                    = o pare
-
-anata                     = apni
-kimi                      = tumi
-omae                      = tui
-kisama                    = kutta!
-
-kaban                     = thola
+koko                      = eta
+korekurai                 = eto ta
+modoru                    = fera
+kairu                     = fera
+magaru                    = fera/ghora (turn)
+modochatta                = fire gelo
 himo                      = fite
-
-daga                      = kintu
-demo                      = kintu
-kedo                      = keredo
-shikashi                  = kintu
-dakedo                    = kintu
-
-samui                     = thanda (bad)
-suzushii                  = thanda (good)
-
-kigasuru                  = more hoy
-
-ikenai mono               = na cholar jinish
-
-okureru                   = deri holo
-
-kasu                      = dhar (lend)
-
-osoi                      = deri
-hayaku                    = taratari
-
-kyuugyou                  = bondho
-
-to                        = ba / ar (and) / na
-soretomo                  = ta na hole
-soreto                    = ta chara
-katsu                     = ta charao/jeet
-toshite                   = charao
-konohou                   = ei ta
-sorehodo                  = otota
-
-omoi                      = bhaba / bhari
-omoitsuku                 = bhablam
-karui                     = halka
-
-kowaremashita             = dhongshegyachilo
-
-yori                      = theke
-
-onjin na hito             = bhalo chele
-
-kashira                   = bujhi. / samjhu.
-
-mitai                     = moton
-niru                      = moton
-no you na                 = -er moton (adjective)
-no you ni                 = -er moton (adverb)
-tsuite                    = bapare/moton
--rashi                    = moton
-tte                       = bole
-kuse                      = obbhash
-warau                     = hasha
-e(ee)                     = chobi
-miseru                    = dekhano
-au                        = dekha (to meet)
-roku                      = satisfactory
-wanai                     = osojho/otulonio
-kuchi                     = mukh (mouth)
-kuchibeta                 = totla
-hito kuchi                = ek chumuk
-honma                     = sotti
-bukiyou                   = clumsy/awkward
-nanoni                    = holeo
-ieru                      = bola jai
-sakeru                    = avoid
-yugameru                  = bakano
-omoide                    = memories
-tsuyoi                    = potent
-
-kyonen                    = goto bochor
-nen                       = bochor
-kinou                     = goto kal
-ashita                    = agami kal
-kyou                      = ajke
-
-de                        = te
-
-kuse ni                   = obbhash-e
-
-shite imas                = kore ache
-
-oozei                     = bhir
-
-mich                      = rasta
-
-kirai                     = apochondo
-kirei                     = sundor
-kireru                    = bhanga
-
-isogashi                  = byasto
-
-mizu                      = jol
-koori                     = borof
-tooku                     = door
-
-suku                      = pochondo kora (verb)
-sukunai                   = kom (adjective)
-ooi                       = onek (adjective)
-
-jikan                     = somoe/ghonta
-
-sentaku                   = jama dhoa
-
-nemu                      = ghumano (verb)
+seika                     = fol
+kekka                     = fol (result)
+hoho                      = gal
+kuruma                    = gari
+chatta                    = gelo
+kakomu                    = ghera
+uma                       = ghora
+ryokou                    = ghora (travel)
 nemui                     = ghum (adjective)
-
-inai                      = bhetore
-nai                       = nai
-denai                     = na hole (is not)
-
-wakari                    = bojha
-shiru                     = jana
-shirumono                 = jana jinish
-
-Sonna koto shitteru       = ei jinish jana
-
-kanari                    = onekta
-ippai                     = onekta/bhora
-peko                      = bhukartho
-
-6 ji                      = 6 ta
-
-taberu                    = khaowa
-tabenakereba              = khele
-tabete                    = kheye
-
-naru                      = hoya
-nara                      = hole/hoye gale
-sureba                    = hole
-nareba                    = hole/hoye gale
-dattara                   = thakle
-nakatara                  = na thakle
-denakattara               = na thakle
-tara                      = (thak)le
-kitara                    = porle/ashle
-narubeku                  = jotota sombhob/jodi sombhob
-
-permissiveness(tara > nara > to)
-
--tara                     = conditions on intentional actions (if you drink), wishes
--nara                     = conditions on events which are beyond control (if it rains)
-
-zetsubou                  = hotasha
-
-kinzo                     = dhatu
-bubun                     = ongsho
-ana                       = phuto
-hakari                    = maap
-naka                      = bhetore/poribar
-nakama                    = comrade
-yoku                      = bhalo kore/onek bar/sundorbhabe
-nakayoku                  = on good terms (bhalo bondhu)
-naku                      = kanna
-orereru                   = bhanga
-oru                       = bhanga
-nama                      = kacha (natural)
-
-junbi                     = toyri
-
-muka                      = shorbonash
-mukasanai?                = shorbonash?
-
-ikari                     = ragh
-
-shinji iru                = bishyash
-
+nerumaini                 = ghumabar age/somoe
+nemu                      = ghumano (verb)
 Ittekimasu                = giye ashbo
-
+kyonen                    = goto bochor
+kinou                     = goto kal
+inaka                     = grameen
+sassuru                   = guess
+tachi                     = gulo
+hai                       = ha
+karui                     = halka
+nabe                      = hari
+warau                     = hasha
+aruku                     = hata
+te                        = hath
+arukinagara               = hatte hatte/hatar somoe
+teru                      = hocche
+sureba                    = hole
+nara                      = hole/hoye gale
+nareba                    = hole/hoye gale
+nanoni                    = holeo
+sawaide                   = holla korcho
+kiiro                     = holudh
+zetsubou                  = hotasha
+ikinari                   = hotath
+moshiya                   = hote pare/jodi hoye
+masaka                    = hotei pare na
+dou                       = how
+donnani                   = how much
+ikura                     = how much
+aru                       = hoy
+iru                       = hoy (non-living)
+naru                      = hoya
+dekiru                    = hoye jabe
+ni natte                  = hoye jabo/jabe
+makase                    = hoyejabe/hojayega (leave it to me)
+nozomu                    = ichha
 wazato                    = ichha kore
 wazawaza                  = ichha kore
-
-kimochi                   = laga
-hatte                     = lagano
-
-hajime                    = shuru
-
-http://www.languagesgulper.com/eng/Bengali.html
-https://en.wikipedia.org/wiki/Japanese_verb_conjugation
-
-otokonoko tachi           = chelera
-kutsu toka                = juto gulo
-
-issho                     = ek sathe
-isso                      = setar jaygaye
-isso no koto              = setar che bhalo
-issou                     = tar theke-o bhalo
-
-tachi                     = gulo
+tsumori                   = ichha/(korbo-i)
+ojama                     = intrusion
+hitoshi                   = ityadi
 toka                      = ityadi
-
-toraware                  = bondi kora
-
-engi                      = acting
-
-kae                       = kena
-kaeru                     = kinte parebe/pare (not used for permission)
-
-taberubekidesu            = ?
-
+kamawanai                 = jae ashe na
+fuku                      = jama
+sentaku                   = jama dhoa
+tatoeba                   = jamon
+shiru                     = jana
+shirumono                 = jana jinish
+ikeru                     = jaowa
+itte                      = jaowa/ bolbo / bolo
+tokoro                    = jayga
+tokode                    = jaygaye
+tarinai mono              = je jinish nei (insufficient)
+nozoku                    = jhanka (to peek)
+jinsei                    = jibone
+mono                      = jinish
+koto                      = jinish/byapar
+henji                     = jobab
+moshi                     = jodi
+moshikashite              = jodi hoy to/hote pare ki
+mizu                      = jol
+node                      = jonne / bole
+nanode                    = jonne / bole
 matomeru                  = jorokora
-mato                      = target
-
-noru                      = chora
-noru ka?                  = chorbe ki? / cholbe ki?
-
-mitome                    = kubul
-nori                      = antha/mar
-zei                       = sob (group of people)
-erabi                     = bacho (choose/pick)
-sabini                    = morche
-
+kenmei                    = jorse
+fukuzatsu                 = jotil
+narubeku                  = jotota sombhob/jodi sombhob
+kutsu toka                = juto gulo
+nama                      = kacha (natural)
+yoru                      = kache eshe jaowa
+shouri                    = kachi
+maeni                     = kalke
+kuro                      = kalo
+naku                      = kanna
+doushite                  = kano/ki karone/ki bhabe/ki kore
+wake                      = karon/hetu
+dare                      = ke
+ni                        = ke/te
+kau                       = kena
+kae                       = kena
+kedo                      = keredo
+dareka                    = keu
+hima                      = khali/khali somoe
+taberu                    = khaowa
+tabe sasete               = khaowabe
+shoku                     = khaowar
+shokudo                   = khaowar ghor
+tabete iru toki           = khaowar somoe
+karakai                   = khapano/thatta
+warui                     = kharap
+tabenakereba              = khele
+tabetai                   = khetechai
+tabete                    = kheye
+akeru                     = khola
+kanben                    = khoma
+abunai                    = khotornak
+chou                      = khub
+yohodo                    = khub
 tabesugimashita           = khub beshi kheye feleche (negative)
 takusan tabemashita       = khub kheyeche (postive)
-shisugiru                 = beshi kora
-shisugiru koto            = shisugi
-
-mou tatemasen             = ar darate parche na
-
-tatoeba                   = jamon
-
-nasasugimasu              = ek dom nai
 nagasugimasu              = khub lomba
-
-nagai                     = door
-
-naga                      = lomba
-mijika                    = choto/khato
-semai                     = choto/abodho (cramped)
-hiroi                     = boro/proshosto (spacious)
-nasa                      = nai
-
-yoru                      = kache eshe jaowa
-
-subeki                    = korte hobe
+meccha                    = khub/onek
+doshtanda?                = ki holo
+nani shite no             = ki holo
+donna                     = ki rokom
+nantoka                   = kichu
+nanimonai                 = kichu na
+nandemonai                = kichu na
+kaeru                     = kinte parebe/pare (not used for permission)
+daga                      = kintu
+demo                      = kintu
+shikashi                  = kintu
+dakedo                    = kintu
+ikutsuka                  = koekta
+iro iro?                  = kokhono kokhono
+sukunai                   = kom (adjective)
+heikin                    = kom beshi (average)
+dochira                   = kon dike
+donna toki                = kon somoe/kokhon
+nandakanda                = kono bhabe
+nanikano                  = kono karone
+nantokanaru/nantokanantoka= konobhabe
+dore                      = konta
+yaru                      = kora
 subeki koto               = korar jinish
-okusu na koto             = bhoyer byapar
-
-naraku                    = narak (https://www.youtube.com/watch?v
-
-kanarazu                  = sorboda
-
-omachi                    = rice used in sake production
-ohiru                     = lunch
-gohan                     = rice/food
-okashi                    = misti (confectionary)
-okashii                   = obak/ashchorjo
-kuzen                     = obak (on coincidence)
-
-dostano                   = ki holo(?)
-
-
-kansei                    = sesh
-kekkyoku                  = seshe
-saigo                     = sesh
-saisho                    = shuru
-maki                      = pora?
-igo                       = tar por
-
-tokoro                    = jayga
-tokorode                  = by the way (formal) / Jeta bolchilam
-tokode                    = jaygaye
-chinamini                 = by the way (informal) / jai hok
-sawaide                   = holla korcho
-
-tsukurou                  = thik kora
-
-bu                        = department
-
-fuku                      = jama
-nozomu                    = ichha
-mezurashii                = utbhot
-erabu                     = choose
-kangae                    = bhabna
-kangaeru                  = bhabbo
-
-iki                       = snash (breath)
-
-dotarakotara              = ei oi
-masaka                    = hotei pare na
-
-mattaku                   = ek dom
-tashikani                 = ek dom thik
-uma                       = ghora
-
-medatsu                   = conspicuous
-arienai                   = ashombhob
-
-ookii                     = big (adjective)
-ookiku                    = big (adverb)
-
-satou                     = chini
-
-nibai                     = dugun
-
-mokuteki                  = uddesho
-
-iro                       = rong
-kiiro                     = holudh
+shite imas                = kore ache
+subeki                    = korte hobe
+kotoba                    = kotha
+hanashi                   = kothabarta
+dochi                     = kothae
+dokonimo                  = kothau na
+ikutsu                    = koto gulo
+doredake                  = koto obdi / kotota
+dono kurai                = koto ta/koto khon
+kininari                  = koutoholi/chintito
+mitome                    = kubul
+kisama                    = kutta!
+kimochi                   = laga
+hatte                     = lagano
+kanji iru                 = lage
 akai                      = lal
-ao                        = shobuj/nil
-
-kamawanai                 = jae ashe na
-
-mendokusai                = biroktikor
-jama                      = birokto (interfere)
-
+yatsu                     = lok
+hito                      = lok/byakti (gender neutral)
+naga                      = lomba
+ohiru                     = lunch
+hakari                    = maap
+make                      = makeru
+imi                       = mane
+atama                     = matha
+furikaeru                 = matha ghorano (turn head around, over the shoulder)
+omoide                    = memories
+joshi                     = meye
+okashi                    = misti (confectionary)
+kibun                     = mon
+sabini                    = morche
+kigasuru                  = more hoy
+mitai                     = moton
+niru                      = moton
+-rashi                    = moton
+kao                       = mukh (face)
+kuchi                     = mukh (mouth)
+dori                      = mutabik
+iie                       = na
+ikenai mono               = na cholar jinish
+nakareba                  = na hole
+denai                     = na hole (is not)
+kamoshiremasen            = na hote pare
+nakatara                  = na thakle
+denakattara               = na thakle
+okinakutemo ii desu       = na utle o thik ache
+nai                       = nai
+nasa                      = nai
+hana                      = nak
+toru                      = neowa
+jibunde                   = nije
+kiyaku                    = niom
+ugoki                     = nora
+idou                      = nora
+hanadzi                   = nosebleed
 hage                      = nyara/takla
-
-
-noni                      = tobuo/holeo/ta holeo
-
+kanata                    = o pare
+sore kurai                = o rokom
+kuzen                     = obak (on coincidence)
+okashii                   = obak/ashchorjo
+kuse                      = obbhash
+nareru                    = obbhash hoye jaye
+kuse ni                   = obbhash-e
+made                      = obdi
+mochiron                  = oboshoii
+otakai                    = ohonkari
+ano/sono hito wa          = oi lok ta
+ano toki                  = oi somoe
+asoko                     = oita
+nakayoku                  = on good terms (bhalo bondhu)
+takusan                   = onek
+ooi                       = onek (adjective)
+sasiburi                  = onek din
+mukashi                   = onek din age/agekar
+zutto                     = onek knon
+ikutsumo                  = onekta
+kanari                    = onekta
+ippai                     = onekta/bhora
+bubun                     = ongsho
+betsuno no koto           = onno kichu
+yasumu                    = onuposhthith (verb)
+tobu                      = ora
+hanbun                    = ordhek
+wanai                     = osojho/otulonio
+are                       = ota
+soko/asoko                = ota/okhane
+sorehodo                  = otota
+good night                = oyasuminasai
+nigeru                    = palano
+sodate                    = palon kora
+ukeru                     = paona
+tonari                    = pashe
+hara                      = pet
+onaka                     = pet/khide
+ana                       = phuto
+suku                      = pochondo kora (verb)
+ochiru                    = pora (fall down)
+taore                     = pora (fall down)
+kaburu                    = pora (hat)
+yomu                      = pora (read)
+kakeru                    = pora (wear blanket/glasses)
+suru                      = pora (wear tie)
+kakenagara                = pora kaleen
+kiru                      = pora/chera (wear upper body)
+hameru                    = pora/dhokano
+furi                      = pora/nama (rainfall/descend)
+haku                      = pora/sada (wear lower body)
+sueni                     = pore
+oite iru                  = pore ache/rakha ache (kept on)
+ato                       = pore/pechone
+kazoku                    = poribar
+tsugou                    = poristhiti
+kitara                    = porle/ashle
+umeru                     = pota
+tsuyoi                    = potent
+oshii                     = praye/hotashajonok
+kurai                     = praye/ondhokar
+yakusoku                  = promise
+kotobajichi               = promise
+ichiban saisoni           = prothom
+mazu                      = prothom
 ichinichijuu              = puro din
 isshou                    = puro jibon
-kenmei                    = jorse
 isshoukenmei              = puro jore
-
-kekka                     = fol (result)
-seika                     = fol
-
-kazoku                    = poribar
-
-ni                        = ke/te
-
-yuzuru                    = diye deowa
-
-oshiete                   = bolo
-
-https://www.learn-japanese-adventure.com/
-
-nani shite no             = ki holo
-
-yotte                     = tai?
-
-komakai                   = choto byapar/kom byapar/kom kotha
-
-karite                    = dhar (borrower)
-
-heikin                    = kom beshi (average)
-
-kakete mite               = chesta kore dakho
-
-soko                      = Ek dom tolae (bottom)
-
-damasu                    = thokano (verb)
-
-nakanaka                  = besh bhalo
-
-mokkai                    = abar
-mata                      = abar
-
-shuufuku                  = thik (repair)
-
-Kankeinai                 = unrelated
-
-ato de                    = tar por
-
-bareru                    = beriye jache (leak the secret)
-
-
+ikari                     = ragh
+oku                       = rakha
 michi                     = rashta
-
-nareru                    = obbhash hoye jaye
-
-wakarinikui               = bojha mushkil
-wakariyasui               = bojha soja
-
-nomisugiru                = beshi kheyefelechi
-
-arukinagara               = hatte hatte/hatar somoe
-
-motsu                     = dhore
-
-sumu                      = thaki (inhabit)
-
-shuuchuu                  = dyan
-
-dashi                     = des? (informal)
-nashi                     = without
-
-otoko rashi kara          = chele haowar jonno (because you are a man)
-
-docchimo                  = dutoi
-
-nokoku                    = ek jaygaye thaka
-
-tabe sasete               = khaowabe
-
-nerumaini                 = ghumabar age/somoe
-neteru                    = shule/ghumale
-
-tabetai                   = khetechai
-hoshi                     = chai (want)
-
-sore kurai                = o rokom
-
-kuro                      = kalo
+mich                      = rasta
+ban                       = rat
+omachi                    = rice used in sake production
+gohan                     = rice/food
+katachi                   = rokom
+iro                       = rong
 shiro                     = sada
-
-shoujiki                  = sorol lok
-
-henji                     = jobab
-
-nozoku                    = jhanka (to peek)
-
-mushiro                   = tar jaygaye
-
-kininari                  = koutoholi/chintito
-
-kimaru                    = thik kora (to decide)
-
-kihon                     = basics
-
-takumashi                 = bold
-
-kashikiri                 = engaging?
-
-kochi ni mo               = ekhaneo
-
+roku                      = satisfactory
+sono toki                 = sei somoe
+sonnan                    = serokom byapar
+kansei                    = sesh
+saigo                     = sesh
+kekkyoku                  = seshe
+so you                    = seta
+isso no koto              = setar che bhalo
+isso                      = setar jaygaye
+yabai                     = shangatik
+kanojo                    = she (feminine)
+kare                      = she (masculine)
+owari                     = shesh
+shisugiru koto            = shisugi
+ao                        = shobuj/nil
+shimau                    = shomapto kora/ bondho kora
+muka                      = shorbonash
+kazu hiku                 = shordi laga
+yasui                     = shoshta (adjective)
+yasuku                    = shosta (adverb)
+yasu                      = shosta (verb)
 hosou                     = shukano
-
-good night                = oyasuminasai
-
-tsudzukeru                = chalao (continue)
-
-furikaeru                 = matha ghorano (turn head around, over the shoulder)
-
-tanomi                    = sometimes?
-
-tokoro de                 = bole?
-
-mushi                     = disregard
-
-
-moshi                     = jodi
+neteru                    = shule/ghumale
+hajime                    = shuru
+saisho                    = shuru
+tsuikai                   = smaran
+iki                       = snash (breath)
+zei                       = sob (group of people)
+dokomo                    = sob jaygaye
+awasete                   = sob miliye
+itsumo                    = sob somoe
+kesa                      = sokal
+jikan                     = somoe/ghonta
+kiku                      = sona/jigesh kora
+yuube                     = sondha
+kazu                      = sonkha
+nozoi                     = sorano
+kanarazu                  = sorboda
+shoujiki                  = sorol lok
+sumimasen                 = sorry
+gomenasai                 = sorry (informal)
+moshiwake arimasen        = sorry (very formal)
+honma                     = sotti
+shika                     = sudhu
+takaga                    = sudhu
+bakkari                   = sudhu
+kirei                     = sundor
+taiyou                    = surjo
+bimi                      = susadhu
+oyeshii                   = susadhu
+soreto                    = ta chara
+katsu                     = ta charao/jeet
+soretomo                  = ta na hole
+ku                        = tai
+tai o na                  = tai na
+kana                      = tai na/hoy na/bujhi
+amarini                   = taihen
+kane                      = taka
+kanemochi                 = taka ala
+mushiro                   = tar jaygaye
+igo                       = tar por
+ato de                    = tar por
+issou                     = tar theke-o bhalo
+soremo                    = tar upor
+sassa                     = taratari
+hayaku                    = taratari
+isoide                    = taratari kore
+soresore                  = taratari koro
+mato                      = target
+de                        = te
+sumu                      = thaki (inhabit)
+dattara                   = thakle
+yamu                      = thama
+yameru                    = thama
+tomeru                    = thamano
+samui                     = thanda (bad)
+suzushii                  = thanda (good)
+joudan                    = thatta/mojak
+yori                      = theke
+kara                      = theke / jonne / bole
+shuufuku                  = thik (repair)
+tsukurou                  = thik kora
+kimaru                    = thik kora (to decide)
+damasu                    = thokano (verb)
+kaban                     = thola
+noni                      = tobuo/holeo/ta holeo
+sagero                    = tola/pora (hang)
+kuchibeta                 = totla
+junbi                     = toyri
+omae                      = tui
+kimi                      = tumi
+hazu                      = uchit
+takai                     = uchu / dami
+mokuteki                  = uddesho
+Kankeinai                 = unrelated
+jouzu                     = ustad
+mezurashii                = utbhot
+kotae                     = uttor (answer)
+Taberareta                = was eaten
+nani                      = what
+itsu                      = when
+doko                      = where
+dono                      = which
+naze                      = why
+nashi                     = without
+okinakereba ikemasen      = you have to get up
+okinakereba narimasen     = you have to get up
+http://www.languagesgulper.com/eng/Bengali.html
+https://en.wikipedia.org/wiki/Japanese_verb_conjugation
 https://japanese.stackexchange.com/a/557/41336
-
-nakareba                  = na hole
-
-kore youri                = ekhon theke?
-
-meccha                    = khub/onek
-
+https://www.learn-japanese-adventure.com/
+permissiveness(tara > nara > to)

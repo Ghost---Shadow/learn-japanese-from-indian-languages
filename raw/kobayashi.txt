@@ -1,416 +1,415 @@
-manzoku      = tripti (satisfaction)
-oroka        = bolte hole/boka
-saikin       = aajkal (recently)
-tanonde      = chaowa (to request)
-taoshita     = chora (to throw)
-shoshite     = chaliye (to manage)
-igai         = bade/chara
-hamateru     = ghat
-shikkari     = shokto kore (tightly)
-osoroshi     = bhoyonkor (terrible)
-renraku      = jogajog (make contact)
-shokai       = prothom bar
-amae         = nirbhorota
-keiyaku      = chukti (agreement)
-hazure       = sesh
-bubun        = ongsho (part)
-kekkyouku    = shesh porjonto (after all)
-kakawatte    = to be influenced
-kenkai       = mot (point of view)
-girigiri     = ektur jonno
-tsumari      = bolte hole
-gokujo       = first class
-mitomeru     = chena
-kekkou       = chomotkar
-mezurashi    = utbhot
-sekkaku      = kosto kore
-tamani       = kokhono kokhono
-shiraberu    = khoj (investigation)
-kotoshi      = ei bochor
-akirame      = mene jaowa (acceptance)
-amakuchi     = mishti (sweet flavour)
-seikatsu     = jibon/din kal (livelihood)
-nozomu       = ichha
-meiwaku      = birokto kora
-fuushigi     = bango (sarcasm)
-kondo        = ebar
-homerarete   = proshonsha kore
-ittai        = hotath kore
-kuni         = desh
-heiki        = ostro
-basho        = jayega
-kanashi      = dukkhito
-dono         = Mr.
-chijou       = matir upore
-kamawanai    = jaye ashe na
-kitsui       = sokto
-anse         = hoy
-jitsu        = actually
-tetsudau     = help
-tetsu        = gyani
-nishite      = holeo
-koshi        = peet?
-tougou       = integration?
-sakanayasan  = maach ala
-sakaijoshiki = common sense
-majiwakune   = charming and cursed
-sore ni      = ta chara
-donna        = kemon
-nigite       = dhore?
-kowasanai    = bhengo na?
 futsu        = ?
 noryoku      = ?
-
-seibutsu
-samei
-sekkiyaku
-kisousura
-katou
-motarasu
-anshin
-shinchou
-kanari
-shifuku
-tarinai
-shotengai
-kakono
-kagenshiro
-nigiteru
-harabanai
-taburakashita
-takuranderu
-mazari
-jiisai
-higasai
-shinsheki
-omobuki
-gukai
-renshu
-ongai
-saisai
-saboretu
-seiyaku
-tanomou
-ayamachi
-gokinjou
-kaiyou
-seikaku
-otonashi
-kangeishite
-noroi
-tansha
-wakai
-komarasete
-dokusarun
-komon
-haijou
-settei
-sekai
-seichou
-youshanai
-tamaru
-medateru
-wakaresete
-wazurawashi
-keshito
-choroi
-chokuchoku
-kettou
-senchou
-chokusaren
-anken
-jotai
-horobase
-kigashita
-shojiki
-otenami
-kokai
-mage
-shigyo
-betadane
-buubun
-seifuku
-konnichi
-gokei
-sasuga
-chouno
-saijou
-gozen
-furumai
-ubayaku
-gokontoku
-tsumawasete
-keshiki
-umai
-bunrui
-hiroku
-kinsei
-sowasowa
-tadashikute
-sakinin
-hattari
-shokan
-tsutsumatsu
-ataenai
-komaru
-hikareru
-kubishimete
-shinshen
-kokofutsu
-dangyou
-butsubutsu
-shikki
-gentei
-ansou
-shousetsu
-nazamuta
-chousei
-yoppodu
-shoppai
-kiyado
-uroku
-kesitari
-okimade
-ohire
-jinoutono
-kinkeo
-hokokushite
-katei
-akei
-gaiyaku
-kedaraku
-harikite
-hikakatte
-joshiki
-kachikan
-hidemashi
-engo
-tsutsume
-mikkane
-kirikiri
-zensaku
-shiteki
-deshite
-saigo
-shoujiki
-saikaku
-genkyou
-ketchaku
-wazawaza
-kenkasuru
-nagekawashi
-tai tou
-kenkashita
-hansouku
-katabuchi
-doukaku
-katajikenai
-kobatta
-tondou
-undoukai
-wagamama
-somosomo
-rikai
-katte
-itazura
-iwarete
-youshou
-monkou
-hodo
-nayanderu
-kosori
-saiyaku
-osoku
-choushite
-ikubeki
-kimeru
-taishita
-sankuni
-hobosho
-kakaran
-koumou
-osorubeshi
-shoutengai
-keiroyou
-kanshou
-mimamotte
-nurui
-mitomenai
-sechigarai
-juurai
-tekai
-jiji
-imashigata
-fukubiki
-kigoro
-jikka
-mikka
-honkaktene
-shinzen
-hunamori
-osoroi
-omamori
-daikichi
-akeimashita
-shougatsu
-osaetanda
-yuuhan
-zekryoku
-shinraku
-kyokigu
-sasiwote
-kodaiko
-toriaezu
-masa
-joshita
-saiyou
-koshite
-sonkei
-nokotte
-jiujitsu
-huubin
-donnamou
-chuumonda
-kotowari
-hatase
-kokujo
-kosei
-taisetsu
-tsunagatte
-kininatte
-kekkai
-kogeki
-nagara
-awasete
-moramora
-ayasi
-agetoru
+kowasanai    = bhengo na?
+nigite       = dhore?
+tougou       = integration?
+koshi        = peet?
+dono         = Mr.
+saikin       = aajkal (recently)
+jitsu        = actually
+igai         = bade/chara
+fuushigi     = bango (sarcasm)
+osoroshi     = bhoyonkor (terrible)
+meiwaku      = birokto kora
+tsumari      = bolte hole
+oroka        = bolte hole/boka
+shoshite     = chaliye (to manage)
+tanonde      = chaowa (to request)
+majiwakune   = charming and cursed
+mitomeru     = chena
+kekkou       = chomotkar
+taoshita     = chora (to throw)
+keiyaku      = chukti (agreement)
+sakaijoshiki = common sense
+kuni         = desh
+kanashi      = dukkhito
+kondo        = ebar
+kotoshi      = ei bochor
+girigiri     = ektur jonno
+gokujo       = first class
+hamateru     = ghat
+tetsu        = gyani
+tetsudau     = help
+nishite      = holeo
+ittai        = hotath kore
+anse         = hoy
+nozomu       = ichha
+kamawanai    = jaye ashe na
+basho        = jayega
+seikatsu     = jibon/din kal (livelihood)
+renraku      = jogajog (make contact)
+donna        = kemon
+shiraberu    = khoj (investigation)
+tamani       = kokhono kokhono
+sekkaku      = kosto kore
+sakanayasan  = maach ala
+chijou       = matir upore
+akirame      = mene jaowa (acceptance)
+amakuchi     = mishti (sweet flavour)
+kenkai       = mot (point of view)
+amae         = nirbhorota
+bubun        = ongsho (part)
+heiki        = ostro
+homerarete   = proshonsha kore
+shokai       = prothom bar
+hazure       = sesh
+kekkyouku    = shesh porjonto (after all)
+shikkari     = shokto kore (tightly)
+kitsui       = sokto
+sore ni      = ta chara
+kakawatte    = to be influenced
+manzoku      = tripti (satisfaction)
+mezurashi    = utbhot
 abaretarinai
-midashite
-tsuzoku
-ishiki
-kizuna
-kaishoku
-gomakashite
-umetari
-dokka
-okijoushiteru
-arawase
-tegara
-yukou
-isaka
-wakaishitai
-butskenai
-kashita
-kowasuna
-negai
-gimudatte
-jodai
-uragiri
+agetoru
 aisatsu
-fukusu
-kangei
-yurushite
-denwa
-jitte
-soshitara
-okagishitai
-kansha
-shoubu
-narande
-saki
-zurui
-kaji
-gyaku
-seichu
-umerai
-erai
-okotto
-shoubou
-yokei
+akei
+akeimashita
+anken
+anshin
+ansou
+arawase
+ataenai
 atari
-tamaniwa
-shizen
-yoku
-igami
-bunka
-shojin
-jakten
-okure
-oskare
-shippai
-miju
-shenobi
-kiukeu
-kizukai
-kirarete
-okomari
-hobo
-gishiki
-joken
-gokkou
-kininatta
-idonde
-kamanai
-sotozura
-tozen
-rakshou
-fujimiyo
-okome
-kimateru
-jinshen
-kehin
-konkai
-kininaru
-ninshou
-shisei
-juunin
-zaksen
-senreki
-takamareba
-kyofuki
-nozonde
-gakousei
-teido
-shoshimas
-erenakute
-nikai
-kochira
-kikkake
+awasete
+ayamachi
+ayasi
 azumattara
-kengou
-kiba
-mikagiri
-yurai
-haruka
-nosekai
-kanka
-jiuuni
-henken
-boshoushita
-nobitate
-odoroita
 bakugumi
-riyo
-kibun
-koudou
-nagare
-kesan
-shinrai
-tenshon
-mukou
-ryokai
-mikomo
-iuwake
-zawazawa
-yorokonde
-kaoshite
-jokyowa
-konomama
-hokori
-negau
-igokuchi
+betadane
+boshoushita
+bunka
+bunrui
+butskenai
+butsubutsu
+buubun
+chokuchoku
+chokusaren
+choroi
+chouno
+chousei
+choushite
+chuumonda
+daikichi
+dangyou
+denwa
+deshite
+dokka
+dokusarun
+donnamou
+doukaku
+engo
+erai
+erenakute
+fujimiyo
+fukubiki
+fukusu
+furumai
 fuuzei
-shinran
+gaiyaku
+gakousei
+genkyou
+gentei
+gimudatte
+gishiki
+gokei
+gokinjou
+gokkou
+gokontoku
+gomakashite
+gozen
+gukai
+gyaku
+haijou
+hansouku
+harabanai
+harikite
+haruka
+hatase
+hattari
+henken
+hidemashi
+higasai
+hikakatte
+hikareru
+hiroku
+hobo
+hobosho
+hodo
+hokokushite
+hokori
+honkaktene
+horobase
+hunamori
+huubin
+idonde
+igami
+igokuchi
+ikubeki
+imashigata
+isaka
+ishiki
+itazura
+iuwake
+iwarete
+jakten
+jiisai
+jiji
+jikka
+jinoutono
+jinshen
+jitte
+jiujitsu
+jiuuni
+jodai
+joken
+jokyowa
+joshiki
+joshita
+jotai
+juunin
+juurai
+kachikan
+kagenshiro
+kaishoku
+kaiyou
+kaji
+kakaran
+kakono
+kamanai
+kanari
+kangei
+kangeishite
+kanka
+kansha
+kanshou
+kaoshite
+kashita
+katabuchi
+katajikenai
+katei
+katou
+katte
+kedaraku
+kehin
+keiroyou
+kekkai
+kengou
+kenkashita
+kenkasuru
+kesan
+keshiki
+keshito
+kesitari
+ketchaku
+kettou
+kiba
+kibun
+kigashita
+kigoro
+kikkake
+kimateru
+kimeru
+kininaru
+kininatta
+kininatte
+kinkeo
+kinsei
+kirarete
+kirikiri
+kisousura
+kiukeu
+kiyado
+kizukai
+kizuna
+kobatta
+kochira
+kodaiko
+kogeki
+kokai
+kokofutsu
+kokujo
+komarasete
+komaru
+komon
+konkai
+konnichi
+konomama
+kosei
+koshite
+kosori
+kotowari
+koudou
+koumou
+kowasuna
+kubishimete
+kyofuki
+kyokigu
+mage
+masa
+mazari
+medateru
+midashite
+miju
+mikagiri
+mikka
+mikkane
+mikomo
+mimamotte
+mitomenai
+monkou
+moramora
 moriyagatte
+motarasu
+mukou
+nagara
+nagare
+nagekawashi
+narande
+nayanderu
+nazamuta
+negai
+negau
+nigiteru
+nikai
+ninshou
+nobitate
+nokotte
+noroi
+nosekai
+nozonde
+nurui
+odoroita
+ohire
+okagishitai
+okijoushiteru
+okimade
+okomari
+okome
+okotto
+okure
+omamori
+omobuki
+ongai
+osaetanda
+oskare
+osoku
+osoroi
+osorubeshi
+otenami
+otonashi
+rakshou
+renshu
+rikai
+riyo
+ryokai
+saboretu
+saigo
+saijou
+saikaku
+saisai
+saiyaku
+saiyou
+saki
+sakinin
+samei
+sankuni
+sasiwote
+sasuga
+sechigarai
+seibutsu
+seichou
+seichu
+seifuku
+seikaku
+seiyaku
+sekai
+sekkiyaku
+senchou
+senreki
+settei
+shenobi
+shifuku
+shigyo
+shikki
+shinchou
 shinpan
+shinrai
+shinraku
+shinran
+shinsheki
+shinshen
+shinzen
+shippai
+shisei
+shiteki
+shizen
+shojiki
+shojin
+shokan
+shoppai
+shoshimas
+shotengai
+shoubou
+shoubu
+shougatsu
+shoujiki
+shousetsu
+shoutengai
+somosomo
+sonkei
+soshitara
+sotozura
+sowasowa
+taburakashita
+tadashikute
+tai tou
+taisetsu
+taishita
+takamareba
+takuranderu
+tamaniwa
+tamaru
+tanomou
+tansha
+tarinai
+tegara
+teido
+tekai
+tenshon
+tondou
+toriaezu
+tozen
+tsumawasete
+tsunagatte
+tsutsumatsu
+tsutsume
+tsuzoku
+ubayaku
+umai
+umerai
+umetari
+undoukai
+uragiri
+uroku
+wagamama
+wakai
+wakaishitai
+wakaresete
+wazawaza
+wazurawashi
+yokei
+yoku
+yoppodu
+yorokonde
+youshanai
+youshou
+yukou
+yurai
+yurushite
+yuuhan
+zaksen
+zawazawa
+zekryoku
+zensaku
+zurui

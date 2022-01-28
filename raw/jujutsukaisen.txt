@@ -1,57 +1,55 @@
+kyomi   = ?
+okaken  = ?
+dodemo  = dutoi?
 saki    = ager
+tsumari = bolte hole/ta holo
+jibutsu = byapar
+mochi   = dhorle
 maji    = seriously
 sokode  = ta hole
-tsumari = bolte hole/ta holo
-mochi   = dhorle
-jibutsu = byapar
-
-dodemo  = dutoi?
-okaken  = ?
-kyomi   = ?
-
-tantou
-hitokushite
-yukata
-tokkyo
-hibutsu
-karappo
-taichou
-shoshiki
-seiseidodo
-shitaide
-osoraku
-kehai
-shiborene
-yakkai
-undo
-zensei
-kekkou
-kyouki
-keizai
-hango
-ataka
-kuki
-youtori
-mayatte
-moyee
-kakomarete
-osewani
-mesumesu
-geyin
-kokai
-minamoto
-kiken
-toreda
-konkai
 aikawarazu
+ataka
 bibiteru
-tanki
-kiyashine
-nowa
 era
-subeki
-sentakshi
-ishiki
-kanari
-mashite
+geyin
+hango
 heru
+hibutsu
+hitokushite
+ishiki
+kakomarete
+kanari
+karappo
+kehai
+keizai
+kekkou
+kiken
+kiyashine
+kokai
+konkai
+kuki
+kyouki
+mashite
+mayatte
+mesumesu
+minamoto
+moyee
+nowa
+osewani
+osoraku
+seiseidodo
+sentakshi
+shiborene
+shitaide
+shoshiki
+subeki
+taichou
+tanki
+tantou
+tokkyo
+toreda
+undo
+yakkai
+youtori
+yukata
+zensei

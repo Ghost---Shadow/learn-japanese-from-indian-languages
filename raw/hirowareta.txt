@@ -1,83 +1,82 @@
-hirou     = tola/othano
-hojuu     = replenishment
-odoru     = lafano
-taoru     = more pora
-kouka     = karjokorita (efficacy)
-jinsei    = jibon
-odoroki   = aashchorjo
-jijou     = poristhiti
-sofubo    = dadu dida
-tokorode  = ghotonakrome (incidentally/by the way)
-atarimai  = nishanaye
-erai      = durdonto (great)
-tsukuru   = banano
-kizoku    = niom
-shintaku  = oracle
-seikaku   = byaktityo (personality)
-tadashii  = thik
-tadashi   = ta holeo
-shibaraku = kichu khoner jonno
-shitagau  = manya (obey)
-kusuri    = oshudh (medicine)
-katakoto  = totlano
-yahari    = etao
-shosuru   = paro (to deal with)
-nagara    = kaleen (while)
-kanari    = onekta (considerably)
-keiyaku   = contract
-korehodo  = etota/etogulo
 taisetsu  = dorkari (treasure?)
+odoroki   = aashchorjo
+tsukuru   = banano
+seikaku   = byaktityo (personality)
+keiyaku   = contract
+sofubo    = dadu dida
+erai      = durdonto (great)
+yahari    = etao
+korehodo  = etota/etogulo
+tokorode  = ghotonakrome (incidentally/by the way)
+jinsei    = jibon
+nagara    = kaleen (while)
+kouka     = karjokorita (efficacy)
+shibaraku = kichu khoner jonno
+odoru     = lafano
+shitagau  = manya (obey)
+taoru     = more pora
+kizoku    = niom
+atarimai  = nishanaye
 yogoreru  = nongra hoye jaowa
-
-wake yotte
-esani
-tainai
-kyori
-kataimono
-shinkashita
-haiyai
-keshite
-tamani
-odayaki
-kaihuki
-misoi
-kari
-wadaidai
+kanari    = onekta (considerably)
+shintaku  = oracle
+kusuri    = oshudh (medicine)
+shosuru   = paro (to deal with)
+jijou     = poristhiti
+hojuu     = replenishment
+tadashi   = ta holeo
+tadashii  = thik
+hirou     = tola/othano
+katakoto  = totlano
+awasatta
 douzo
-menmei
-tsukatte
-koushaku
-kashikomaranai
-keikai
-kochira kara
+esani
 fuksuno
-hantai
-zannen
-soitsa
-jouketsu
-taiori
-munegai
-moskoshi
-oshitoite
-meza
+haerioni
+haiyai
 haiyajini
-utta
+hantai
 hisoga
-torimi
-shoujikini
-setsu
+hokanu
 ikashite
+jouho
+jouketsu
+kaihuki
+kari
+kashikomaranai
+kataimono
+keikai
+keshite
+kimeru
+kochira kara
+koushaku
+kyori
+menmei
+meza
+misoi
+moskoshi
+motenashi
+munegai
 nagareru
 nomerikomi
-motenashi
-haerioni
-shikoshou
-awasatta
 obiesasite
-tsumoi
-jouho
-toriaezu
-senjitsu
+odayaki
+oshitoite
 seban
-hokanu
-kimeru
+senjitsu
+setsu
+shikoshou
+shinkashita
+shoujikini
+soitsa
+tainai
+taiori
+tamani
+toriaezu
+torimi
+tsukatte
+tsumoi
+utta
+wadaidai
+wake yotte
+zannen

@@ -1,257 +1,256 @@
-naka naka       = ?
-sankasteru      =
-sanjuppun       =
+astamo          =
+atoba           =
+bokkeku         =
+danjou          =
+hodemashi       =
+hokkan          =
+hotondo         =
+hukka           =
+ittaikasuranda  =
+jan jan         =
+kakshi          =
+karewaina       =
+kawaskoto       =
+kedari          =
+kekofuri        =
 kimeri          =
 kineri          =
-yokoreba        =
-atoba           =
-astamo          =
-hodemashi       =
-yasasoda        =
-saitemo         =
-roguhen         =
-sette koto de   =
-ero ero         = ei rokom?
 kyokufuri       =
-ochademo        =
-obori           =
-kekofuri        =
-hukka           =
-danjou          =
-soksen          =
-kakshi          =
-kawaskoto       =
-ittaikasuranda  =
-madoshoto       =
-hokkan          =
-maibarai        =
-kedari          =
-noruware        =
-misasagu shiai  =
-hotondo         =
 laibaro         =
+madoshoto       =
+maibarai        =
+misasagu shiai  =
+noruware        =
+obori           =
+ochademo        =
+roguhen         =
+saitemo         =
+sanjuppun       =
+sankasteru      =
+sette koto de   =
 shuchuste       =
-karewaina       =
-jan jan         =
-bokkeku         =
-
-shikata         = upae
-harau           = pay
+soksen          =
+yasasoda        =
+yokoreba        =
+naka naka       = ?
+doy you koto da = e ki hoche?
+ero ero         = ei rokom?
+sora            = aakash
+yotei dori      = according to plan
+saikin          = aj kal (recently)
+wakarewakare    = alada alada
+henzou          = alteration
+masumasu        = aro aro (increasingly/decreasingly)
 mite no tori    = as you can see
-renraku         = to contact
-kochuu          = coward
-totte           = nao
-tamau           = deowa
-tatoeba         = jamon
-kyodai          = boro
+dandan          = ashte ashte
+ashi            = assistant
+kougeki         = attack
+kimeru          = bacha (choose)
+uchi            = bari
+dete koi        = beriye ay
+yorushiku       = bhalo kore
+taiju           = big tree
 akiaki          = birokto
+shoshin         = bishwas
+mazu            = bodhoye
+jukkai          = bolar hole
+kyodai          = boro
+bunshi          = branch
+soshi           = byaghat (obstruction)
+tsuite          = byapare
+yarareru        = byatha paowa
+taiseki         = capacity
+kiotskete       = careful
+tanomu          = chaowa
+kage            = chaya
+kinisuru        = chinta kora (overthink)
+yonkai          = choturtho (4th)
+renzoku         = continuation
+kochuu          = coward
+sasou           = daka (invite)
+kimete          = decider
+tamau           = deowa
+hairu           = dhoka
+daku            = dhora
+dainikai        = ditio (2nd)
+hitotsugai      = du jon
+nibai           = dubar (twice)
+achira          = ei dike
+nebai           = ei somoe
+sada            = ek dom
+ichigeki        = ek gha (one hit)
+kondo           = ekhon
+mamonaku        = ekhoni (soon)
+genji           = ekon
+sokode          = ekon theke
+kaihino         = evasion
+taosu           = fela
+hatsumo         = first of the season
+kiri            = fog
+sasaru          = gantho (pierce)
+mawaru          = ghora (spin)
+bosho           = graveyard
+hoken           = guarantee
 kamo            = hoe to
+kamoshiren      = hoe to
+nanbyaku        = hundreds
+tatoeba         = jamon
+kikai           = jontro
+harikiru        = josh (high spirits)
+ippai           = jotheshto
 hiroi           = khali
+shokuji         = khaowar
 shibaraku       = kichu khon
 kikan           = kichu khon (interval)
-kakure          = lukano
-sasaru          = gantho (pierce)
-sasou           = daka (invite)
-yorushiku       = bhalo kore
-haite           = pora
-kimeru          = bacha (choose)
-kimete          = decider
-kinisuru        = chinta kora (overthink)
+shikashi        = kintu
 kame            = kochhop (tortoise)
-wadai           = topic
+heru            = koma
+yaru            = kora
+sekkaku         = kosto kore
+doredake        = kotota
+suresure        = laga laga (shaving close)
+kakure          = lukano
+jinkai          = manusher duniya
+goshujinsama    = master
+tsukai          = mission
+kitarobukuro    = moton sickness
+totte           = nao
+akenai          = never get bored
+shogeru         = nirash
+kanawanai       = no match for
+rokuni          = not well
+hodo            = obdi (extent)
+ano toki        = oi somoe
+saisuku         = on the occation
+shonin sugi     = onek jon
+kanari          = onek ta
+sasuga          = onujay mutabik (as one would expect)
+tobu            = ora
+toberu          = ora
+sonzai          = ostitwa (existence)
+agaru           = otha
+kasei           = paltano (transformation)
+harau           = pay
+haite           = pora
+saishimochi     = poribarala
+ikigaru         = pretentious
+tenkai          = progress
+hanzoku         = rebel
+tosu            = risk
+hozon           = save
+saisho          = shuru
+juumok          = sob chok
+sakusen         = strategy
+kakuma          = surrounded
+hippari         = tana
+damasu          = thokano
 pinto           = tightly
 shikkari        = tightly
-saisuku         = on the occation
-uchi            = bari
-kanawanai       = no match for
-shikashi        = kintu
-ue              = upor
-mamonaku        = ekhoni (soon)
-yonkai          = choturtho (4th)
-dainikai        = ditio (2nd)
-shonin sugi     = onek jon
-sokode          = ekon theke
-saisho          = shuru
-saikin          = aj kal (recently)
-sekkaku         = kosto kore
-otakara         = treasure
-shoshin         = bishwas
-ashi            = assistant
-genji           = ekon
-kodawaru        = to fuss over
-kamoshiren      = hoe to
-dandan          = ashte ashte
-yarareru        = byatha paowa
-kage            = chaya
-masumasu        = aro aro (increasingly/decreasingly)
-nanbyaku        = hundreds
-bosho           = graveyard
-jukkai          = bolar hole
-agaru           = otha
-soshi           = byaghat (obstruction)
-nibai           = dubar (twice)
-harikiru        = josh (high spirits)
-sonzai          = ostitwa (existence)
-goshujinsama    = master
-yaru            = kora
-taiseki         = capacity
-ichigeki        = ek gha (one hit)
-kaihino         = evasion
-suresure        = laga laga (shaving close)
-heru            = koma
-tsukai          = mission
-hozon           = save
-ikigaru         = pretentious
-daku            = dhora
-hatsumo         = first of the season
-akenai          = never get bored
-hairu           = dhoka
-sora            = aakash
-tobu            = ora
-rokuni          = not well
-renzoku         = continuation
-saishimochi     = poribarala
-doy you koto da = e ki hoche?
-taosu           = fela
-mazu            = bodhoye
-doredake        = kotota
-tosu            = risk
-juumok          = sob chok
-hippari         = tana
-wakarewakare    = alada alada
-achira          = ei dike
-mawaru          = ghora (spin)
-kitarobukuro    = moton sickness
-ano toki        = oi somoe
-nebai           = ei somoe
-kondo           = ekhon
-shokuji         = khaowar
-sakusen         = strategy
-tsuite          = byapare
-sasuga          = onujay mutabik (as one would expect)
-kasei           = paltano (transformation)
-mikata          = viewpoint
-kikai           = jontro
-jinkai          = manusher duniya
 awateru         = to become confused
-kiri            = fog
-tenkai          = progress
-taiju           = big tree
-hoken           = guarantee
-kanari          = onek ta
-yotei dori      = according to plan
-henzou          = alteration
-tanomu          = chaowa
-kiotskete       = careful
-kakuma          = surrounded
-dete koi        = beriye ay
-bunshi          = branch
-sada            = ek dom
+renraku         = to contact
+kodawaru        = to fuss over
+wadai           = topic
 higeki          = tragedy
-hodo            = obdi (extent)
-hanzoku         = rebel
-hitotsugai      = du jon
-kougeki         = attack
-ippai           = jotheshto
-toberu          = ora
-damasu          = thokano
-shogeru         = nirash
-odoro
-kanza
-waku waku
-shiteki
-mekaka
-senrokyu
-zokyo
-kiyai
-hisuou
-daiko
-tariru
-pittari
-teisatsu
-sodan
-sudou
-johou
-miske
-shinshesta
-keccaku
-tsuri
-atarenakunai
-choka sakusen
-koshan
-banbanzai
-seisuru
-hokoni
-jishin
-shoki
-hereba
-shabitte
-toriaezu
-hikkiri
-tokuni
-kakuji
-taiyokai
-taihen
-abareta
-okkan
-tanomoshii
-okorareru
-oshikashete
-obuototte
-sakini
-yatsukeandukara
-iwaretemireba
-kembutso
-tekshiu
-shindeou
-tappuri
-ente
-katasete
-nokotte
-yarasenai
-kinodoku
-hannin
-kitsuit
-hasai
-daitai
-sanson
-yasabutte
-osotto
-konai
-tonde
-koma
-uasani
-kikuue
-mariwanai
-osareteru
-muttai
-taironado
-rinkato
-haze
-taore
-yarareta
-tonda
-meru
-watasanai
-kakaru
-juunbi
-namerarete
-bakemasen
-aragai
-harare
-nita
-kagiranai
-subayakte
-osaikondete
-zenryokme
-seiken
-kitu
-bakari
+otakara         = treasure
+shikata         = upae
+ue              = upor
+mikata          = viewpoint
 abakarete
-shikamo
-kyoashikana
-daikibo
+abareta
+aragai
+atarenakunai
+bakari
+bakemasen
+banbanzai
 bankai
-kaiku
-yorokoba
+choka sakusen
+daikibo
+daiko
+daitai
+ente
+hannin
+harare
+hasai
+haze
+hereba
+hikkiri
+hisuou
+hokoni
+iwaretemireba
 izonashkana
+jishin
+johou
+juunbi
+kagiranai
+kaiku
+kakaru
+kakuji
+kanza
+katasete
+keccaku
+kembutso
+kikuue
+kinodoku
+kitsuit
+kitu
+kiyai
+koma
+konai
+koshan
+kyoashikana
+mariwanai
+mekaka
+meru
+miske
+muttai
+namerarete
+nita
+nokotte
+obuototte
+odoro
+okkan
+okorareru
+osaikondete
+osareteru
+oshikashete
+osotto
+pittari
+rinkato
+sakini
+sanson
+seiken
+seisuru
+senrokyu
+shabitte
+shikamo
+shindeou
+shinshesta
+shiteki
+shoki
+sodan
+subayakte
+sudou
+taihen
+taironado
+taiyokai
+tanomoshii
+taore
+tappuri
+tariru
+teisatsu
+tekshiu
+tokuni
+tonda
+tonde
+toriaezu
+tsuri
+uasani
+waku waku
+watasanai
+yarareta
+yarasenai
+yasabutte
+yatsukeandukara
+yorokoba
+zenryokme
+zokyo

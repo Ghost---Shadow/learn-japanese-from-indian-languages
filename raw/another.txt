@@ -1,224 +1,222 @@
-maini          = holeo
-jikoru         = durghotona
-nante          = ki bhabe
-furi           = ashubidha
-kurush         = bhoga
-kinisuru       = chinta kora
-kita           = north/asha (come)
-taisaku        = countermeasure
-douzu          = doya kore
-zawazawa       = noisy
-isuru          = arogya (heal)
-itsumonokoto   = sob somoer moto
-uchi           = bhitor
-maneku         = daka
-saken          = chechano
-musai          = nongra
-bijutsu        = art
-dokoka         = kothau
-anshin         = shanti
-fushigi        = ashchorjo
-todoke         = delivery
-bukatsu        = extracurricular activities
-kekkou         = chomotkar
-utsuru         = shonkramok(contagious)
-mukashibanashi = legend
-ikiru          = bacha (live)
-soba           = pashe
-kondo          = ebar/ekhon
-hanshin        = ordhek
-rei            = obhash (habit)
-ato            = pore/pechone
-sate           = jai hok (well then)
-wakeari        = circumstances
-kininaru       = chinta kora
-otagai         = eke oporer
-obieru         = bhoe paowa
-kiou           = uttejito
-ma ne          = hoy to
-tsukaru        = chobano
-setsumei       = bojhano (explain)
-soushiki       = shradhya (funeral)
-shirabe        = jachai
-yurushi        = khoma (forgiveness)
-ue             = upor
-nigai          = teto
-suaru          = bosha
-saiyaku        = calamity
-fuuin          = seal
-fuini          = hotath
-mikake         = notice
-irashai        = welcome
-
+gantan         = ?
 daihiyo        = behalf?
+kioskite       = chinta?
 izka           = ek din?
 sa             = jani na?
-kioskite       = chinta?
-anohi          = sei din?
 shoganai       = kichu korar nai?
-gantan         =
-
-rakshi
-rijigi
-juyoune
-nadereto
-tainishita
-sannen
-daihou
-hikko
-matteru
-kansha
-kinakuni
-kime
-shudan
-yomi
-nakayuku
-masumasu
-kanben
-fuaan
-shinai
-anoshi
-renshou
-refujin
-ayamaru
-majime
-maze
-fuuan
-mazui
-konoko
-hairanai
-susumitai
-mubou
-daiji
-saikin
-kikishitai
-ketai
-yoshimi
-gozonjini
-hikakteki
-amari
-shikkou
-rikai
-miteru
-moshikastara
-shita
-kakushiteru
-nadetenai
-yokunai
-tsuiturarete
-sakahin
-totte
-jekodatte
-monosugoi
-shinjainai
-shinitakunakatta
-hakarai
-kinenshashi
-heiten
-tokoro
-ninen
-kinjou
-modoku
-muda
-kuro
-motte
-sasugani
-enriyoshinai
-uchiwa
-muri
-itsugoro
-wasa
-shinkoku
-raishun
-hitsure
-soroi
-kotau
-ipprare
-ammari
-neuwin
-senshou
-jikou
-jitsu
-hidoku
-jishin
-yoshe
-mietenai
-futsuni
-futatsu
-hakken
-narubeku
-guzen
-tamatama
-sainuin
-anna
-fueni
-kakujitsu
-irubeki
-misenai
-hakare
-tsumari
-nigate
-kanousei
-guezen
-kenkai
-wazawaza
-jigou
-sawaritikunai
-yada
-norikoenaru
-jikoto
-fushin
-okujon
-kamai
-youroushi
-tanomigoto
-akirame
-gijin
-kizui
-toshikomotteru
-tanjun
-hitsumo
-mitomemas
-ichime
-fueru
-shetsumo
-jinjou
-soshitara
-yurei
-mibake
-kyoko
-maneki
-are kore
-taisho
-omajinai
-teisatsu
-kimari
-kakkou
-habukete
-nagameru
-jijou
-daitai
-genshou
-mushi
-anzen
+anohi          = sei din?
+isuru          = arogya (heal)
+bijutsu        = art
+fushigi        = ashchorjo
+furi           = ashubidha
+ikiru          = bacha (live)
+uchi           = bhitor
+obieru         = bhoe paowa
+kurush         = bhoga
+setsumei       = bojhano (explain)
+suaru          = bosha
+saiyaku        = calamity
+saken          = chechano
+kinisuru       = chinta kora
+kininaru       = chinta kora
+tsukaru        = chobano
+kekkou         = chomotkar
+wakeari        = circumstances
+taisaku        = countermeasure
+maneku         = daka
+todoke         = delivery
+douzu          = doya kore
+jikoru         = durghotona
+kondo          = ebar/ekhon
+otagai         = eke oporer
+bukatsu        = extracurricular activities
+maini          = holeo
+fuini          = hotath
+ma ne          = hoy to
+shirabe        = jachai
+sate           = jai hok (well then)
+yurushi        = khoma (forgiveness)
+nante          = ki bhabe
+dokoka         = kothau
+mukashibanashi = legend
+zawazawa       = noisy
+musai          = nongra
+kita           = north/asha (come)
+mikake         = notice
+rei            = obhash (habit)
+hanshin        = ordhek
+soba           = pashe
+ato            = pore/pechone
+fuuin          = seal
+anshin         = shanti
+utsuru         = shonkramok(contagious)
+soushiki       = shradhya (funeral)
+itsumonokoto   = sob somoer moto
+nigai          = teto
+ue             = upor
+kiou           = uttejito
+irashai        = welcome
 akatta
-kyofu
-noroi
-okoru
-jyokiyo
-kekka
-jikakteki
+akirame
+amari
+ammari
+anna
+anoshi
+anzen
 arata
-gashiku
-odoroku
-hakkiri
-igai
-shibaraku
-mukatshiku
-ittemireba
-rikkou
-yurusanai
-sekkaku
-shikoshi
-shojikin
+are kore
+ayamaru
 bakari
+daihou
+daiji
+daitai
+enriyoshinai
+fuaan
+fueni
+fueru
+fushin
+futatsu
+futsuni
+fuuan
+gashiku
+genshou
+gijin
+gozonjini
+guezen
+guzen
+habukete
+hairanai
+hakarai
+hakare
+hakken
+hakkiri
+heiten
+hidoku
+hikakteki
+hikko
+hitsumo
+hitsure
+ichime
+igai
+ipprare
+irubeki
+itsugoro
+ittemireba
+jekodatte
+jigou
+jijou
+jikakteki
+jikoto
+jikou
+jinjou
+jishin
+jitsu
+juyoune
+jyokiyo
+kakkou
+kakujitsu
+kakushiteru
+kamai
+kanben
+kanousei
+kansha
+kekka
+kenkai
+ketai
+kikishitai
+kimari
+kime
+kinakuni
+kinenshashi
+kinjou
+kizui
+konoko
+kotau
+kuro
+kyofu
+kyoko
+majime
+maneki
+masumasu
+matteru
+maze
+mazui
+mibake
+mietenai
+misenai
+miteru
+mitomemas
+modoku
+monosugoi
+moshikastara
+motte
+mubou
+muda
+mukatshiku
+muri
+mushi
+nadereto
+nadetenai
+nagameru
+nakayuku
+narubeku
+neuwin
+nigate
+ninen
+norikoenaru
+noroi
+odoroku
+okoru
+okujon
+omajinai
+raishun
+rakshi
+refujin
+renshou
+rijigi
+rikai
+rikkou
+saikin
+sainuin
+sakahin
+sannen
+sasugani
+sawaritikunai
+sekkaku
+senshou
+shetsumo
+shibaraku
+shikkou
+shikoshi
+shinai
+shinitakunakatta
+shinjainai
+shinkoku
+shita
+shojikin
+shudan
+soroi
+soshitara
+susumitai
+tainishita
+taisho
+tamatama
+tanjun
+tanomigoto
+teisatsu
+tokoro
+toshikomotteru
+totte
+tsuiturarete
+tsumari
+uchiwa
+wasa
+wazawaza
+yada
+yokunai
+yomi
+yoshe
+yoshimi
+youroushi
+yurei
+yurusanai

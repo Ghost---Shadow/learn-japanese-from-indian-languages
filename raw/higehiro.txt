@@ -1,166 +1,164 @@
-okage            = jonno (thanks to)
-kekkyoku         = sesh porjonto
-sekkaku          = kosto kore
-yokei            = onek
-kotae            = jobab
-totsuzen         = hotath
-otagai           = eke oporer
-kuse             = obbhash
-nanoni           = holeo
-itsuka           = ek bar
-tada             = soja
-doitsumokoitsumo = sobai
-sorenari         = jore nari
-bibi             = choto
-saikin           = aj kal
-totte            = neowa
-geiin            = karon (cause)
-zenzen           = ek dom na
-zutto            = sarakhon (continiously)
-girigiri         = ektur jonno
-
 sentaksu         = ?
 deyai            = berono?
-
-sasotte
-himitsu
-koshite
-dekai
-osamaru
-watterutte
-ojisan
-negai
-gattou
-osottari
-gudai
-yuuiakoshita
-tomoni
-yokuyoku
-shaku
-motomiyo
-tannin
-umaku
-koitsaku
-taigai
-yasui
-doujou
-kondo
-hyakumen
-furareta
-sugoku
-tokubetsu
-tanjun
-summannai
-tekitoni
-seiyou
-nega
-kyojyo
-shiburi
-kakushita
-shikkari
-sugasuga
-nogashite
-kokorade
-muriyari
-shittoshi
-tanin
-erumono
-setsume
-seikatsu
-nagarite
-kakushigoto
-moromoro
-zukkari
-wazawaza
-tobihanetai
-tsumari
-kiri
-nigate
-juujuu
-koban
-erai
-otomari
-settai
-okirimi
-nanigini
-zora
-tmare
-seippai
-henji
-shinadashi
-keishiki
-shinjou
-detta
-naeta
-juuken
-wakai
-tamashi
-bubun
-maniyai
-kewashi
+saikin           = aj kal
+bibi             = choto
+itsuka           = ek bar
+zenzen           = ek dom na
+otagai           = eke oporer
+girigiri         = ektur jonno
+nanoni           = holeo
+totsuzen         = hotath
+kotae            = jobab
+okage            = jonno (thanks to)
+sorenari         = jore nari
+geiin            = karon (cause)
+sekkaku          = kosto kore
+totte            = neowa
+kuse             = obbhash
+yokei            = onek
+zutto            = sarakhon (continiously)
+kekkyoku         = sesh porjonto
+doitsumokoitsumo = sobai
+tada             = soja
 agai
-kekkou
-arubeki
-bukimi
-henshin
-kachikan
-kizukatteru
-yusen
-renraku
-kokan
-tokoro
-tanto
-nante tatte
-moriagari
-enryo
-tokechai
-kininaru
-beki
-jotai
-osoraku
-kate
-ogesa
-rojou
-gimon
-shomonai
-kuashikua
-gozonsi
-josei
-umimashita
-akashita
-aitsumo
-hodondo
-meiwaku
-kakugo
 aida
-tamaniwa
-motomeru
-kugiri
-kiukei
-odoroi
-genjitsu
-deyatte
-mukedashita
-keshin
-kokoni
-nacha
-shomen
-jisei
-nattoku
-deaita
-tozen
-juubun
-tenkai
-fuuri
-wakuwaku
-hikou
-fuueni
+aitsumo
+akashita
+arubeki
+beki
+bubun
+bukimi
 dashite
-kiteru
-kiken
+deaita
+dekai
+detta
+deyatte
+doujou
+enryo
+erai
+erumono
+furareta
+fuueni
+fuuri
+gattou
+genjitsu
+gimon
+gozonsi
+gudai
+henji
+henshin
+hikou
+himitsu
+hodondo
+hyakumen
 ipparu
-okujou
+jisei
+josei
+jotai
+juubun
+juujuu
+juuken
+kachikan
+kakugo
+kakushigoto
+kakushita
+kate
+keishiki
+kekkou
+keshin
+kewashi
+kiken
+kininaru
+kiri
+kiteru
+kiukei
+kizukatteru
+koban
+koitsaku
+kokan
+kokoni
+kokorade
+kondo
+koshite
+kuashikua
+kugiri
+kyojyo
+maniyai
+meiwaku
+moriagari
+moromoro
+motomeru
+motomiyo
 mukatte
-yakuwari
-reshikin
+mukedashita
+muriyari
+nacha
+naeta
+nagarite
+nanigini
+nante tatte
+nattoku
+nega
+negai
+nigate
+nogashite
+odoroi
+ogesa
+ojisan
+okirimi
+okujou
+osamaru
 osewa
+osoraku
+osottari
+otomari
+renraku
+reshikin
+rojou
+sasotte
+seikatsu
+seippai
+seiyou
+setsume
+settai
+shaku
+shiburi
+shikkari
+shinadashi
+shinjou
+shittoshi
+shomen
+shomonai
+sugasuga
+sugoku
+summannai
+taigai
+tamaniwa
+tamashi
+tanin
+tanjun
+tannin
+tanto
+tekitoni
+tenkai
+tmare
+tobihanetai
+tokechai
+tokoro
+tokubetsu
+tomoni
+tozen
+tsumari
+umaku
+umimashita
+wakai
+wakuwaku
+watterutte
+wazawaza
+yakuwari
+yasui
+yokuyoku
+yusen
+yuuiakoshita
+zora
+zukkari

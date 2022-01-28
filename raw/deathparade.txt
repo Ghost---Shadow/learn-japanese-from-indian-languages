@@ -1,131 +1,129 @@
-kekkou             = khub bhalo
-hitotsu            = prothom
-futatsu            = ditiyo
-mitsu              = treetiyo
-koitsua            = ei lokta
-tanjun             = soja
-shousha            = winner
-kakeru             = pora (coat)
-inochi             = jibon
-domo               = ami (respectful)/tui
-nantonaku          = kono bhabhe
-damatte            = chup thaka
-kashikomarimashita = nishchoyee
-kinishinai         = chinta koro na
-kyaku              = guest
-sono mama          = e bhabhe
-kyoku              = kanda (crying)
-tsugi              = pore (next)
-saite              = chera/outcome?
-kyofu              = taka paowa
-konkai             = ei bar
-ikaga              = ki bhabhe
-shibai             = natok
-kawarazu           = bodlano
-kiri               = sesh
-mesurashii         = utbhot
-ban                = bar
-daigaku            = college
-sate               = ta hole
-kochira            = ei dike
-sentaku            = bacha (choose)
-sassato            = taratari
-heiki              = ashtra
-hanasu             = chere dao
-miyou              = point of view
-annafuuni          = oi bhabhe
-bakkari            = shudhu
-anosa              = bolchilam je
-dochira            = kothae
-nandodemo          = jotobar
-shumi              = shokh (hobby)
-taihen             = khub
-kakushigoto        = gopon (secret)
-mukau              = dike chola
-kagiri             = sheema (limit)
-keiji              = goenda (detective)
-binbou             = doridro
-soredewa           = she jonne
-jinsei             = jibon
-kanjou             = bhabna (feelings)
-
-hoya hoya          = ?
-jyokyo             = obostha?
-okotai             = jobab?
-bango              = tv show?
-zuru zuru          = nicher dike?
 dozo               =
-kiyouku            =
 ittadake           =
-
-youkoso
-aratame
-saksoku
-irashai
-shinkyo
-gose
-toten
-kinafureteru
-deguchi
+kiyouku            =
+hoya hoya          = ?
+saite              = chera/outcome?
+okotai             = jobab?
+zuru zuru          = nicher dike?
+jyokyo             = obostha?
+bango              = tv show?
+domo               = ami (respectful)/tui
+heiki              = ashtra
+sentaku            = bacha (choose)
+ban                = bar
+kanjou             = bhabna (feelings)
+kawarazu           = bodlano
+anosa              = bolchilam je
+hanasu             = chere dao
+kinishinai         = chinta koro na
+damatte            = chup thaka
+daigaku            = college
+mukau              = dike chola
+futatsu            = ditiyo
+binbou             = doridro
+sono mama          = e bhabhe
+konkai             = ei bar
+kochira            = ei dike
+koitsua            = ei lokta
+keiji              = goenda (detective)
+kakushigoto        = gopon (secret)
+kyaku              = guest
+inochi             = jibon
+jinsei             = jibon
+nandodemo          = jotobar
+kyoku              = kanda (crying)
+taihen             = khub
+kekkou             = khub bhalo
+ikaga              = ki bhabhe
+nantonaku          = kono bhabhe
+dochira            = kothae
+shibai             = natok
+kashikomarimashita = nishchoyee
+annafuuni          = oi bhabhe
+miyou              = point of view
+kakeru             = pora (coat)
+tsugi              = pore (next)
+hitotsu            = prothom
+kiri               = sesh
+soredewa           = she jonne
+kagiri             = sheema (limit)
+shumi              = shokh (hobby)
+bakkari            = shudhu
+tanjun             = soja
+sate               = ta hole
+kyofu              = taka paowa
+sassato            = taratari
+mitsu              = treetiyo
+mesurashii         = utbhot
+shousha            = winner
 amari
-shitai
-tensu
-rendo
+aratame
+banashi
+daijini
+deguchi
+fukumude
+fukushi
+gekin
+genjou
+gose
+gosetsume
+hakasate
+hikkoshi
+hitochi
+ikiru
+irashai
+itami
+ittai
+jikoshi
+kambasu
+kanarazu
+ketsu
+kikae
+kinafureteru
+kinchou
+koarete
+kyorokshimashou
+maegi
+majime
+migoto
 moshimono
+mukagesama
+muriyari
+nashi
+nashkashi
+nattoku
 nogotare
 okotae
-banashi
-saikei
-maegi
-genjou
-seishin
-hakasate
-nattoku
-fukumude
-itami
-jikoshi
-muriyari
-kanarazu
-majime
-shikkaku
-soshite
-ittai
-youkereba
-kyorokshimashou
-taoshita
-kinchou
-hikkoshi
-zuibun
-ugasano
-nashkashi
-ukote
-ketsu
-migoto
-yukseini
-tekage
-waza
-nashi
-mukagesama
-taishite
-tokugi
-shonkei
-shonchou
-hitochi
-kambasu
-saiyaku
-tamani
-kikae
-gosetsume
-sakki
-sukoshi
-zutsu
-daijini
 osoware
-fukushi
-shojikin
-gekin
+rendo
+saikei
+saiyaku
+sakki
+saksoku
 sanka
+seishin
+shikkaku
+shinkyo
+shitai
+shojikin
+shonchou
+shonkei
+soshite
+sukoshi
+taishite
+tamani
 tamashii
+taoshita
+tekage
+tensu
+tokugi
+toten
+ugasano
+ukote
+waza
 yoku
-ikiru
-koarete
+youkereba
+youkoso
+yukseini
+zuibun
+zutsu

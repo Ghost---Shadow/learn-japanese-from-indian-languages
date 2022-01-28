@@ -1,259 +1,257 @@
+aiyatsu       =
+butai         =
+yana          =
+ensho         = agoon?
+kie           = boi?
+omedeto       = congrats?
+kora          = dekha?
+kando         = disown?
+kokodoko      = eta kothae?
+koiyakshe     = fiance?
+doyatte       = ki kore?
+tada          = kintu?
+natskukashite = nostalgic?
+bushi         = safe?
 ochisuite     = seshe?
 tsumitai      = thakte chao?
-kora          = dekha?
-kie           = boi?
-bushi         = safe?
-yana          =
-doyatte       = ki kore?
-kokodoko      = eta kothae?
-butai         =
-koiyakshe     = fiance?
 shoganai      = upae nai?
-kando         = disown?
-omedeto       = congrats?
-aiyatsu       =
-natskukashite = nostalgic?
-ensho         = agoon?
-tada          = kintu?
-
-zutto         = onek/shara[khon]
-kinchou       = chinta (nervous)
-kiou          = josh (aroused)
+sakini        = ager
+amari         = baki
+yuukan        = beer (heroic)
+taisatsu      = bhari
+ketsu         = bichar
+kiken         = bipod
+tokubetsu     = bishesh
 jama          = byaghat
-tsumari       = mane
-imi           = mane
-gaman/kaman   = doirjo
-hadashi       = khali pa
-yaru          = kora
-juubun        = jotheshto
-yokubou       = ichha
-nozomi        = ichha
-kagiri        = seema
 tsuite        = byapare
-dorekurai     = kotota
+dansei        = chele (male)
+kinchou       = chinta (nervous)
+otegami       = chithi
+osoi          = deri
+gaman/kaman   = doirjo
 mattaku       = ek dom
 zehi          = ek dom
-kigu          = jontro
+keshite       = ek dom na
+sasuga        = ek-i [jinish]/onujaee mutabik
+shibaraku     = ekhonkar jonne/kichuknoner jonne
+sabishii      = ekla/ekaki (lonely)
+todome        = finishing blow
+koe           = golar aowaj (voice)
 ushinau       = harano
 hagureru      = harano
 maigoninaru   = harano
-dokoniiru     = kothaye ache
-ketsu         = bichar
-kinoko        = mushroom
-shibaraku     = ekhonkar jonne/kichuknoner jonne
-sasuga        = ek-i [jinish]/onujaee mutabik
-sagaru        = pechao
-nakanaka      = koshto kore (not readily)
-komaru        = koshto kore
-kiken         = bipod
-otegami       = chithi
-osoi          = deri
-amari         = baki
-kurayami      = ondhokar
-hatake        = khet
-dansei        = chele (male)
-yuukan        = beer (heroic)
-soba          = pashe
-damasu        = thokano
-engi          = natok
-kinou         = kalke (yesterday)
-haru          = spring
-gishiki       = ritual
-hannin        = oporadhi
-soshite       = tar por
-keshite       = ek dom na
-shiko         = sob jaygaye
-shikoshirae   = prostuti
-sakini        = ager
-nerau         = tag kora (aim)
-yakara        = party
-juujitshu     = puropuri/ek dom
-koushaku      = prince
-kazoku        = poribar
-todome        = finishing blow
-yuru          = jhakano
-koe           = golar aowaj (voice)
 egao          = hashi
-tokubetsu     = bishesh
-afureru       = upchano
+yokubou       = ichha
+nozomi        = ichha
 shittomo      = jelousy
-samasu        = otha (awake)
-taisatsu      = bhari
+yuru          = jhakano
+kigu          = jontro
+kiou          = josh (aroused)
+juubun        = jotheshto
+kinou         = kalke (yesterday)
+hadashi       = khali pa
+hatake        = khet
+yaru          = kora
+komaru        = koshto kore
+nakanaka      = koshto kore (not readily)
+dokoniiru     = kothaye ache
+dorekurai     = kotota
+tsumari       = mane
+imi           = mane
+kinoko        = mushroom
+engi          = natok
 kieru         = odrisho howa
-sabishii      = ekla/ekaki (lonely)
-
-ochaste
-sasuwarete
-nigiyakade
+kurayami      = ondhokar
+zutto         = onek/shara[khon]
+hannin        = oporadhi
+samasu        = otha (awake)
+yakara        = party
+soba          = pashe
+sagaru        = pechao
+kazoku        = poribar
+koushaku      = prince
+shikoshirae   = prostuti
+juujitshu     = puropuri/ek dom
+gishiki       = ritual
+kagiri        = seema
+shiko         = sob jaygaye
+haru          = spring
+nerau         = tag kora (aim)
+soshite       = tar por
+damasu        = thokano
+afureru       = upchano
+akarukei
+akirame
+akuju
+akuwaku
+areba
+aremokoremo
+awari
+awasate
+bakari
+bishoku
+bujokshinai
+chibiru
+chikara
+chikokushite
+chobashi
+daimaho
+daitai
+danskai
+danzai
+deni
+detaranu
+do sureba
+dobokete
+donata
+donnani
+dougo
+douka
+fukkaku
+fukuzan
+fure
+game
+gensai
+girigiri
+goyakusha
+gudai
+hagasarerai
+hakshaku
+hanarate
+hanaste
+heibun
+higaste
+hijein
+hikisuzuki
+hirumo
+hishita
+hitou
+hitsure
+hokani
+horikumunda
+hoton
+houku
+igochogi
+ikage
+irashai
+iwarete
+izen
+jijitsu
 jippun
-royga
+jouhou
+kabatte
+kagami
+kakaete
+kakkou
+kakshin
+kakuni
+kamawanai
 kanarazu
+kanzou
+kasatete
+kasho
+kataiototte
+katazukete
+kawarashi
+kazukazu
+kekkou
+kekkuni
+kenrou
+keshki
+kimosuru
+kizoto
+kizukanai
+kodaimochi
+kodo
+koiyaku
+konoi
+koshite
+kourekshuku
+koyakusha
+maborostora
+mabushi
+maini
+manan
+mari
+mashou
+mayetteru
+menokatani
+mibuinda
+michibikari
+migake
+mitzukare
+more
+mukan
+mushiron
+musubareta
+nagara
+negai
+netami
+netaware
+nigiyakade
+norikittazu
+ochaste
+oite
+okake
+okurimono
+omochi
+oriori
+oshabiri
+osokunatte
+osorioi
+otodoke
+otoroshi
+otoskoto
 otte
+owaisuru
+oyakunitakede
+reijotachi
+royga
+sareteiru
+sasiagemas
+sasuwarete
+shamasta
+shinyusha
+shippai
+shirabete
+shouko
+shousho
+shuukaksai
+skinkari
+soujiki
+sugasugashi
+surai
+susunde
+tanjon
+tanjun
+tegakari
+tenokonda
+tetsudai
+tobi
+tojikomerare
+tokorode
+tokorotokoro
+tondo
+toppa
+toranakte
+toshikumete
 totsuzein
 toukuzi
-konoi
-kawarashi
-toranakte
-hikisuzuki
-yudan
-fukuzan
-daimaho
-shinyusha
-horikumunda
-manan
-susunde
-hanarate
-more
-zurui
-osorioi
-fure
-toppa
-yukatsu
-tokorotokoro
-yokumi
-tokorode
-hanaste
-koshite
-do sureba
-sasiagemas
-chobashi
-yoroshi
-skinkari
-michibikari
-higaste
-oyakunitakede
-kekkuni
-omochi
-tetsudai
-mabushi
-kodaimochi
-kakkou
-chibiru
-maborostora
-hakshaku
-udeni
-toshikumete
-surai
-otodoke
-aremokoremo
-tondo
-tojikomerare
-tsuremeshimas
-kasho
-yuwake
-keshki
-irashai
-houku
-okake
-izen
-koiyaku
-kagami
-soujiki
-yomou
-kizukanai
-awari
-sareteiru
-gudai
-oshabiri
-danskai
 tseki
-mayetteru
-hokani
-oriori
-heibun
-maini
-kekkou
-akarukei
-dougo
-kamawanai
-hitsure
-shousho
-okurimono
-kakshin
-shuukaksai
-kazukazu
-akuju
-danzai
-kourekshuku
-dobokete
-yagaresute
-detaranu
-bujokshinai
-tanjun
-tanjon
-tenokonda
-kimosuru
-kabatte
-donata
-areba
-mushiron
-reijotachi
-menokatani
-kizoto
-norikittazu
-hirumo
-fukkaku
-bakari
-douka
-tegakari
-mitzukare
-jouhou
-shouko
-kakuni
-jijitsu
-awasate
-kakaete
-hitou
-hijein
-mari
-otoroshi
-kodo
-netami
-mukan
-iwarete
-yumare
-nagara
-donnani
-chikara
-akuwaku
-kasatete
-netaware
-yurushimas
-hagasarerai
-girigiri
-chikokushite
-gensai
-shirabete
-otoskoto
-oite
-katazukete
-kanzou
-igochogi
-mibuinda
-akirame
-tobi
-deni
-yobi
-hoton
-osokunatte
-ugoi
-daitai
+tsuremeshimas
 ubau
-game
-shamasta
-zuzushi
-kataiototte
-shippai
-negai
+udeni
+ugoi
+yagaresute
+yobi
+yokumi
+yomou
+yoroshi
+yudan
+yukatsu
+yumare
+yurushimas
+yuwake
 zannen
-owaisuru
-ikage
-mashou
-hishita
-sugasugashi
-musubareta
-migake
-kenrou
-koyakusha
-bishoku
-goyakusha
+zurui
+zuzushi

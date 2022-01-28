@@ -1,141 +1,139 @@
-negai        = ichha
-kinisuru     = chinta kora
-maji         = sotti
-juubun       = jothesto
-mote         = popular
-ayamari      = bhul (mistake)
-chikagoro    = aajkal
-torewaradu   = trapped
-sabishii     = ekla (lonely)
-erai         = oshadharon (excellent)
-nantonaku    = kono bhabe
-ka           = ma
-sekkaku      = kosto kore
-yappari      = etao
-
+kakken       = ?
+agate jo dai = bhitore esho?
 dodatte      = dutoi?
 dodemo       = dutoi?
+kokoni       = ekhane?
+osenko       = incense?
+oyatte       = kosto kore?
 manreku      = shokti?
 jobutsu      = sorgo? (heaven)
-osenko       = incense?
 hiteshinai   = wont deny?
-kakken       =
-kokoni       = ekhane?
-oyatte       = kosto kore?
-agate jo dai = bhitore esho?
-
-tanomare
-kawachimatta
-kinichinai
-bippai
-genkaku
-ittamonai
-nasake
-yamakoto
-cho
-hewa
-ayamaru
-atasendashe
-waza waza
-ima goro
-omatta
-meiko
-tskuenai
-annafueeni
-ryoshin
-surenaija
-seichoshite
-himatsu
-kenzou
-koyomi
-shikatanaku
-ganchou
+chikagoro    = aajkal
+ayamari      = bhul (mistake)
+kinisuru     = chinta kora
+sabishii     = ekla (lonely)
+yappari      = etao
+negai        = ichha
+juubun       = jothesto
+nantonaku    = kono bhabe
+sekkaku      = kosto kore
+ka           = ma
+erai         = oshadharon (excellent)
+mote         = popular
+maji         = sotti
+torewaradu   = trapped
 aibo
-kimaranai
-geru
-yasai
-natsukashi
-ochinaru
-okage
-higate
-sorenishitemo
-raku
-torinoko
-tanomu
-migake
-uragiri
-kenmei
-enko
-kawatte
-shirode
-bibi
-igai
-mewaku
-kakou
-boshuto
-taido
-tateni
-bakka
-hoga
-yokunai
-tekido
-sakubun
-omimai
-zorozoro
-omotto
-yasunde
-okonai
-kinou
-kegasuru
-hokosei
-atto
-honnin
-issun
-iwanakatta
-obisarete
-katte
-kakani
-iketa
-honki
-kanpa
-yosh
-mesu
-meiboni
-tenjou
-gaten
-chuichui
-kininaru
-hashimoto
-pikapika
-gendu
-uzakete
-obidashimatte
-hantai
+annafueeni
+atasendashe
 attekuda
-mikatashite
-neku
-kanaeru
-doibou
-suggoku
+atto
+ayamaru
+bakka
+bibi
+bippai
+boshuto
+cho
+chuichui
 daitai
-totte
-nozonderu
+doibou
+enko
+ganchou
+gaten
+gendu
+genkaku
+geru
+hantai
+hashimoto
 hetatsu
-yashaku
-oshinatta
-kanawanei
-shimitare
+hewa
+higate
+himatsu
+hoga
+hokosei
+honki
+honnin
+igai
+iketa
+ima goro
+issun
+ittamonai
+iwanakatta
 joubutsu
+kakani
 kakoni
+kakou
+kanaeru
+kanawanei
+kanpa
+katte
+kawachimatta
+kawatte
+kegasuru
+kekkoyu
+kenmei
+kenzou
+kimagure
+kimaranai
+kinichinai
+kininaru
+kinou
 kodayatte
 kowareta
-mizukashiru
-shouwaru
-odoroku
-kimagure
-sousaku
-kekkoyu
-yowamushi
-tanomi
-sasuga
+koyomi
 mayou
+meiboni
+meiko
+mesu
+mewaku
+migake
+mikatashite
+mizukashiru
+nasake
+natsukashi
+neku
+nozonderu
+obidashimatte
+obisarete
+ochinaru
+odoroku
+okage
+okonai
+omatta
+omimai
+omotto
+oshinatta
+pikapika
+raku
+ryoshin
+sakubun
+sasuga
+seichoshite
+shikatanaku
+shimitare
+shirode
+shouwaru
+sorenishitemo
+sousaku
+suggoku
+surenaija
+taido
+tanomare
+tanomi
+tanomu
+tateni
+tekido
+tenjou
+torinoko
+totte
+tskuenai
+uragiri
+uzakete
+waza waza
+yamakoto
+yasai
+yashaku
+yasunde
+yokunai
+yosh
+yowamushi
+zorozoro

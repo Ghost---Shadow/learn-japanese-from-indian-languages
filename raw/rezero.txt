@@ -1,247 +1,245 @@
-daiji      = joruri
-ijiwaru    = nishthur
-mikata     = pashe darano
-dattara    = ta hole
-fuuin      = seal
+kioshkite  =
+kufu       =
+kuhu       =
+soshite    =
+hitsurete  = ?
+kanarasu   = ?
+osoto      = baire?
+sorakoto   = lie?
+rashi      = moto?
+toiju      = tree?
+yukkuri    = ashte
+jishin     = atyabishash (self confidence)
+amari      = baki
+nandemo    = bar bar
 kekkai     = barrier
-shimai     = sesh
+tokubetsu  = bishesh
+katare     = bola
+sodatsu    = boro kora (raise a child)
+horeru     = captivated
+kagi       = chabi
+kyoku      = chorom (extremity)
+damaru     = chup kora/thaka
+kurete     = donor
+kondo      = ekhon
+bosho      = graveyard
+koso       = hobeyee
+negai      = ichha
+nozomu     = ichha kora
+negau      = ichha kora
+daiji      = joruri
+mucha      = juktiheen
+soba       = kache
+mitsukeru  = khoja/khuje paowa
+ho         = kodom
+doujou     = kripa (pity)
+kitto      = nishchoyee
+ijiwaru    = nishthur
+kiyoku     = nobel
+sonnafuuni = o rokom bhabe
+odoroi     = obak
+ketsu      = obhab
+sokomade   = oi obdi
+takusan    = onek
+kosu       = par kora
+mikata     = pashe darano
 kako       = past/age
+taore      = pora (fall)
+ato        = pore/pechone/bakita/aro/age
+kazoku     = poribar
+umaru      = pota (burried)
+senjin     = purbopurush
+tetsu      = sage
+yueni      = se jonne
+fuuin      = seal
+shimai     = sesh
+fuumi      = shad
 bakari     = shudhu
 bakkari    = shudhu
-amari      = baki
-sodatsu    = boro kora (raise a child)
-senjin     = purbopurush
-taore      = pora (fall)
-kitto      = nishchoyee
-koso       = hobeyee
-kondo      = ekhon
 karasu     = shukiye jaowa
-mitsukeru  = khoja/khuje paowa
-kazoku     = poribar
-yukkuri    = ashte
-kiyoku     = nobel
-soba       = kache
-katare     = bola
-tokubetsu  = bishesh
-horeru     = captivated
-kurete     = donor
-yueni      = se jonne
 mitomeru   = sikar kora (recognize)
-kyoku      = chorom (extremity)
-mucha      = juktiheen
-umaru      = pota (burried)
-fuumi      = shad
-nozomu     = ichha kora
-ho         = kodom
-odoroi     = obak
-kagi       = chabi
-nandemo    = bar bar
-sokomade   = oi obdi
-ato        = pore/pechone/bakita/aro/age
-jishin     = atyabishash (self confidence)
-bosho      = graveyard
-takusan    = onek
-negau      = ichha kora
-damaru     = chup kora/thaka
-kosu       = par kora
-tetsu      = sage
-sonnafuuni = o rokom bhabe
-negai      = ichha
-ketsu      = obhab
-doujou     = kripa (pity)
-
-kuhu       =
-kufu       =
-kioshkite  =
-soshite    =
-toiju      = tree?
-osoto      = baire?
-rashi      = moto?
-kanarasu   = ?
-hitsurete  = ?
-sorakoto   = lie?
-
-tinzeru
-ikari
-yoru
+dattara    = ta hole
+agatta
+aikawarazu
+akeru
+amakashi
+ammari
+anmari
+araware
+asahaka
+atari
+bashou
+bisere
+bukai
+chousei
+choushiri
+danko
+dochino
+dokshomo
+dondake
+fukaku
+fukuseitai
+furumae
+fushaki
+fuyou
+giman
+gohon
+gokoyou
+goshite
+gyaku
+hantan
+haratte
+hatanja
+hatteru
+hekotarete
+hibiku
+hohoey
+honrai
+hyakunen
+ichiban
 iikata
+ikage
+ikari
+ippa
+ishikite
+itazura
+iwanakte
+jidai
+jikken
+jitsu
+jogen
+jokyo
+joshini
+kagyakshumi
+kakaru
+kakawari
+kakeni
+kakshun
+kakuyaku
+kakuzu
+kame
+kanshen
+kashite
+katazukete
+kate
+katsu
+katte
+kei
+keiyaku
+kenryo
+kibou
+kibun
+kikonja
+kimasu
+kimeru
+kinou
+kobuchi
+koeru
+kofuku
+kojin
+koku
+kongo
 kore
 kori
-mae
-odetano
-sankashitano
-kei
-ippa
-kojin
-usure
-tegakari
-ishikite
-keiyaku
-ichiban
-sewa
-kakawari
-youboi
-tanshou
-yami
-katsu
-nigite
-atari
-moji
-kakshun
-kimeru
-unga
-taishou
-tanomane
-ammari
-haratte
-mizetemo
-shojikin
-kate
-yokero
-shippashiru
-muko
-kongo
-kakuzu
-okake
-anmari
-hatteru
-asahaka
-fuyou
-chousei
-shiren
-setsume
-shobun
-shirendomo
-yowakiru
-tenki
-sumanai
-zurei
-oseba
-honrai
-bukai
-iwanakte
-hyakunen
-sasageru
-nagasarete
-fukaku
-uragiri
-tenpin
-bisere
-sere
-kikonja
+kosho
+kotae
 kowari
-yurushimas
+kuchi
+kudai
+kuwashuku
+kyoriyo
+mae
+magai
+mata
+mawatta
+meiji
+mekujira
+mikasu
+miseru
+mizetemo
+moji
+moromoro
+moshimasen
+moshukuji
+motanin
+mudate
+muko
+nagasarete
+nairu
+nakimushi
+negadase
+nigate
+nigite
 nishomou
-route
-fukuseitai
-bashou
-umae
-furumae
-sochira
+nokoru
+nozomi
+obokoteto
+odayaka
+odetano
+okake
+okuri
+omochi
+omodori
+ongai
+osakari
+oseba
+osewari
+otachini
 otonadenai
 otosureta
-obokoteto
-katazukete
-yoroshkeru
-choushiri
-youjou
-kame
-jikken
-jidai
-motanin
-hohoey
-odayaka
-hatanja
-kakuyaku
-agatta
-gohon
-uranaki
-kenryo
-osakari
-moshimasen
-gokoyou
-kimasu
-kibou
-shinku
-danko
-mudate
-hibiku
-sugoku
-moromoro
-kagyakshumi
-kobuchi
-omochi
-udare
-goshite
-shiganai
-kofuku
-zenko
-dochino
-kakaru
-itazura
-mekujira
-joshini
-dokshomo
-kanshen
 oyakuni
-tatemasen
-ongai
-soko
-kinou
-jogen
-nairu
-shibomu
-kibun
-nigate
-aikawarazu
-osewari
-sugeki
-kosho
-yashikini
-senroku
-dondake
-gyaku
-katte
-shikata
-otachini
-nokoru
-nakimushi
-hantan
-kudai
-sasiagete
-tskurare
-kotae
-moshukuji
-jokyo
-shikuji
-okuri
-koeru
-mikasu
-kashite
-hekotarete
-koku
-amakashi
-kyoriyo
-kuchi
-giman
-mata
-tote
-negadase
-akeru
-jitsu
-shomen
-miseru
-yakshanamono
-omodori
-kakeni
-nozomi
-kuwashuku
-ikage
-meiji
-ubai
-touzen
-fushaki
-araware
-mawatta
-magai
+route
 saikai
+sankashitano
+sasageru
+sasiagete
+senroku
+sere
+setsume
+sewa
+shibomu
+shiganai
+shikata
+shikuji
+shinku
+shippashiru
+shiren
+shirendomo
+shobun
+shojikin
+shomen
+sochira
+soko
+sugeki
+sugoku
+sumanai
+taishou
+tanomane
+tanshou
+tatemasen
+tegakari
+tenki
+tenpin
+tinzeru
+tote
+touzen
+tskurare
+ubai
+udare
+umae
+unga
+uragiri
+uranaki
+usure
+yakshanamono
+yami
+yashikini
+yokero
+yoroshkeru
+yoru
+youboi
+youjou
+yowakiru
+yurushimas
+zenko
+zurei

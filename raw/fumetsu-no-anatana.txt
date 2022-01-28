@@ -1,35 +1,35 @@
-sugata = rokom
-kiou   = orb?
 kokei  = moss?
-henka
-nageiru
-kansha
-sugoshita
-yagate
+kiou   = orb?
+sugata = rokom
 araware
-shikara
-kakotukushita
-fukai
-nikagetse
-otonashi
-saishou
-mukou
-kydou
-kyoryo
-saranaru
-kakukeshite
-osara
-kiki
 dasenai
+dasou
+fukai
+fukato
+heikin
+henka
+henshin
+higai
 jikken
-omocha
 jikkou
 kaibutsu
-fukato
-dasou
-higai
+kakotukushita
+kakukeshite
+kansha
 kikai
-henshin
-heikin
-kyodai
+kiki
 kiseki
+kydou
+kyodai
+kyoryo
+mukou
+nageiru
+nikagetse
+omocha
+osara
+otonashi
+saishou
+saranaru
+shikara
+sugoshita
+yagate

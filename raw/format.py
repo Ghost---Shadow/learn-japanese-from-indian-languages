@@ -21,11 +21,49 @@ def _format_file(s):
     return s
 
 
+def _sort(s):
+    lines = s.split("\n")
+
+    result = []
+    for line in lines:
+        if len(line.strip()) == 0:
+            continue
+        if "=" in line:
+            result.append(line.split("="))
+        else:
+            result.append([line])
+
+    def _extract_key(arr):
+        if len(arr) == 2:
+            if "?" in arr[1]:
+                if len(arr[1].strip()) > 1:
+                    return "2" + arr[1]
+                else:
+                    return "1" + arr[0]
+            if len(arr[1].strip()) == 0:
+                return "0" + arr[0]
+            return "3" + arr[1]
+
+        return "4" + arr[0]
+
+    def _mapper(arr):
+        if len(arr) == 2:
+            return "=".join(arr)
+        return arr[0]
+
+    # result = sorted(result, _extract_key)
+    result.sort(key=_extract_key)
+    result = list(map(_mapper, result))
+
+    return "\n".join(result) + "\n"
+
+
 def format_file(path):
     s = ""
     with open(path, "r", encoding="utf8") as f:
         s = f.read()
 
+    s = _sort(s)
     s = _format_file(s)
 
     with open(path, "w", encoding="utf8") as f:
