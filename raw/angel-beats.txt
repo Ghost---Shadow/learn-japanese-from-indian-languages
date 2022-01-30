@@ -1,14 +1,52 @@
-moriagaru = climax
-megasameta
-youkoso
-niutai
-youkosoniutai
-butai
-jinjin
-jikoshtaka
-henji
+asahakanari = agobheer
+moriagaru   = climax
+ageru       = debo
+kanousei    = sombhabona
 arawareta
-jinsei
 buji
-tenjou
+buki
+bunshin
+butai
+fugai
+ginsei
+hatan
+henji
+ishi
+isogi
+jikaku
+jikoshtaka
+jinjin
+jinryokushite
+jinsei
+kaiwasete
+kakemochi
+kakeru
+kasei
+kibou
+kigasuru
+kimata
+kitto
+komaru
+kousou
+kyorukushite
+megasameta
+michibiki
+munou
+musubutte
+nishite
+nishitemo
+niutai
+okushiterunda
+sasuga
+seikatsu
 seishin
+senaka
+serifu
+soto
+sugoshite
+tairio
+tenjou
+touzen
+youdou
+youkoso
+youkosoniutai

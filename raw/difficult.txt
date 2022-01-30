@@ -19,6 +19,7 @@ tsuite     = byapare
 mitomeru   = chena
 kinisuru   = chinta kora
 kekkou     = chomotkar
+moriagaru  = climax
 keiyaku    = contract
 sasou      = daka (invite)
 shiteki    = dekhano (pointing out)
