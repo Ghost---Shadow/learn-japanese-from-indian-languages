@@ -1,41 +1,60 @@
-fuudan    = ?
-shiyai    = ?
-shokshini = ?
-hantou    = transparent?
-kougeki   = akromon (attack)
-ansatsu   = assasination
-jishin    = atma bishash
-okobore   = baki (leftover)
-taihan    = beshirbhag
-jikkou    = chalon
-kikai     = chance
-igai      = chara
-kekkou    = chomotkar
-konkai    = ekhon
-tannin    = in charge
-jinsei    = jibon
-kaibutsu  = jontu (monster)
-yoisugi   = khub bhalo
-girigiri  = kichuta
-tegowai   = kotheen
-kakudan   = lokhkhoneeyo
-niju      = oshuk
-seiseki   = phol (result)
-keitai    = rokom
-anzen     = safely
-keshiki   = scenery
-fudan     = shadharonoto
-kanarazu  = shobshomaer moto
-sogeki    = shooting
-seitou    = thikthak (proper)
-yatsu     = lok
+choksetsu      = ?
+fuudan         = ?
+shiyai         = ?
+shokshini      = ?
+hantou         = transparent?
+kougeki        = akromon (attack)
+ansatsu        = assasination
+jishin         = atma bishash
+okobore        = baki (leftover)
+taihan         = beshirbhag
+kiken          = bipod
+bakari         = byas
+jikkou         = chalon
+kikai          = chance
+igai           = chara
+kekkou         = chomotkar
+renshi         = chorcha
+zurui          = chotur
+enryo          = didha
+tozen          = ekghemi
+konkai         = ekhon
+yuudan         = guru shidhanto (manly decision)
+tannin         = in charge
+jinsei         = jibon
+kaibutsu       = jontu (monster)
+yoisugi        = khub bhalo
+girigiri       = kichuta
+tegowai        = kotheen
+yatsu          = lok
+kakudan        = lokhkhoneeyo
+hitsatsu       = nishchitota (certainity)
+kanarazukimaru = nishchoi
+shihai         = niyontron
+niju           = oshuk
+kekka          = phol
+seiseki        = phol (result)
+keitai         = rokom
+anzen          = safely
+keshiki        = scenery
+fudan          = shadharonoto
+kanarazu       = shobshomaer moto
+sogeki         = shooting
+mazu           = sobar age
+kanousei       = sombhabona
+seitou         = thikthak (proper)
+adame
+agare
 aiyujiki
+akamu
 akashi
 akira
+akokarete
 akubeki
 amakatta
 amakumi
 ammari
+anki
 ansasu
 ashita
 asumo
@@ -45,27 +64,32 @@ atai
 ataikoto
 awasete
 ayatsuratte
-bakari
 batsugun
 benri
+bibito
 binbou
 binwan
+bogyo
 boken
+bujio
 bunmen
 bunpai
 bunpu
 buskare
 buunji
+chaksushi
 chibuhabusai
 chichimeru
 chiki
 chikiu
 chiman
 chioshiri
-choksetsu
+chokkou
 chokusen
 chousei
 choushou
+chouten
+daibou
 daibu
 daiji
 dainashi
@@ -75,15 +99,16 @@ dansei
 danshi
 dekai
 dekigoto
+dekitonatte
 densai
 dokou
 dondake
+donto
 douji
 douzo
 eiso
 enjo
 enkei
-enryo
 erabu
 fukideri
 fukirasi
@@ -92,17 +117,23 @@ fukusatsu
 fusaken
 fusameteru
 fushigi
+fusonda
 futsume
 futsuu
 fuueini
 fuushizen
+gacchiri
 gaikoku
 gakshiyushi
+gakuden
+gasosei
+genjitsu
 genkai
 genzai
 gijitsu
 giriwanai
 gokaku
+gokukurai
 gotai
 gouriteki
 gowanshinyo
@@ -114,6 +145,7 @@ habagi
 hadenakoto
 haigoni
 haiteru
+hakken
 hakkiri
 hampoku
 handan
@@ -121,6 +153,7 @@ hanin
 hanka
 hankou
 hannon
+hansoku
 hanzai
 haran
 haratatsu
@@ -130,28 +163,39 @@ heiki
 heikin
 heiwa
 hensou
+heta
 hidai
 higai
 hijou
 hikaeru
 hikai
+hikari
+hikka
 himanai
 hirai
 hiriyasume
+hirogatta
+hiroyatte
 hisaku
+hishinin
+hitohada
 hodo
 hokan
 hokane
+hokotte
 honkyosha
 honryo
 honsou
 horobase
 hoshou
 hotondo
+howaitowai
 huushin
+igawanki
 ikaru
 ikashite
 ikisei
+inami
 ippari
 ishi
 ishiki
@@ -162,16 +206,24 @@ iwasete
 izure
 jakchen
 jakten
+janpou
+jenshin
 jijai
 jijou
 jiken
 jikoshinko
 jimei
 jimejime
+jitsu
+jitsui
+jogen
+joken
+jokshen
 jooshi
 joshi
 jou
 jouken
+joutou
 judaksarenai
 jugeio
 juudai
@@ -181,26 +233,38 @@ juzou
 jyokyo
 kabatta
 kabette
+kachikata
+kagayaki
 kagiri
+kaibutsukekkou
 kaifou
 kaisen
 kaishi
+kakateru
 kaken
 kakete
 kakka
 kakonai
 kakugoshte
+kakuhoshite
 kakunen
 kakuri
+kakushite
+kakutan
 kamai
 kanari
 kanben
+kanbetsu
 kangei
+kanja
 kanji
 kanjin
 kankou
+kanpai
 kansasu
+kansha
 kanshi
+kanzen
 katagaki
 katagiki
 kataku
@@ -213,17 +277,24 @@ katte
 kautte
 kawaita
 kawase
+kawashi
 keikin
 keisan
 keiyaka
 kekkyoku
 kenkau
+kenshan
+keshite
+keshotai
+kiben
 kibishikete
 kibishiku
 kibou
+kigashite
 kigatatte
 kiginashi
-kiken
+kigu
+kihon
 kiki
 kimatte
 kininarai
@@ -232,17 +303,22 @@ kininatte
 kinjou
 kinori
 kinou
+kitai
 kiyai
 kizui
 kizutskudamo
 kobushite
+kochira
 koimasen
 kokoshi
 kokugoryoku
 komaru
+konchou
 konoyoko
+korekoso
 korobosu
 korogasare
+kotai
 koteiho
 koukaki
 koukou
@@ -251,8 +327,12 @@ kousuku
 koutei
 kubi
 kudaranei
+kugata
+kukaku
+kuragari
 kuseni
 kuteibutai
+kuufu
 kyofu
 kyojou
 kyoshoshite
@@ -260,38 +340,47 @@ maga
 maine
 makiko
 makokoro
+maku
+manabi
 mane
 maniyatta
+marude
 matomete
 mawaro
 mayoi
-mazu
 medasununi
 meiji
+meikaku
 meishou
 meisou
 meiwaku
+mekashini
 meyate
 mezurashite
 mibukunai
 midokoro
 migai
 migake
+migaki
 migiyaka
 mijuku
 mikai
 mikasuki
 mikusasen
 mimura
+minamino
 minashi
 minishikete
 mirehodo
+mitore
+monotari
 monowakari
 moriagari
 mugou
 mukareta
 munashi
 musubitshi
+muuchu
 muushin
 muzumuza
 naganaga
@@ -300,6 +389,8 @@ narihade
 nebaneba
 nejifuseru
 nerai
+nerateru
+nerohun
 netagiri
 nimbu
 ninki
@@ -311,12 +402,22 @@ niugen
 niwari
 nobasu
 nobiru
+noshashu
 nozonde
 oban
+obitadashi
 odai
+oikomekatta
+ojike
 okashikure
+okatta
+okisuki
+okoran
 okorashi
+omake
 omiagekuri
+onagenai
+osoroshi
 osoroskiju
 otarashi
 otonashite
@@ -329,70 +430,99 @@ raishu
 ranbou
 rashushite
 rekitoshite
-renshi
 rikai
 rippa
+risou
 saibou
+saichou
 saidai
 saijou
 saikai
+saikei
+saikin
 saikowa
 sainou
+sainoumijuku
 saisei
 saisou
+saiten
+saksen
+sakten
+sakutaa
 sanzan
 sarawareta
 sasau
+saseruga
 sebamete
 seibutsu
 seichi
 seijeikishite
+seikaku
 seikei
 seikon
 seikou
+seimitsu
 seishin
+sekkaku
 senfuku
 senjitsu
 serif
 seshita
 setsumeshite
+setsunai
+shabeki
 shaberu
+shageki
 shigeki
-shihai
 shikata
 shikudai
 shimatta
 shinjitsu
 shinjou
+shinkei
 shinpashita
+shinsha
 shirabeta
 shirasarete
 shiroi
 shiteru
+shiuchiu
 shiyori
 shobai
 shokai
 shokin
+shokseu
+shokshai
 shoksuku
+shoubou
+shouchu
 shougaki
 shougeki
 shouhai
 shoujiki
+shoujikioyago
+shouri
 shoutei
 shugakiryoko
 shugaku
 sokode
+sougou
 subashi
+sujou
 sukkari
 suukage
+tachimachi
 tadashiku
 taihei
 taikai
 taiketsu
 tainai
+taireo
 taiseki
 taishou
 takemono
+tappuri
+tegou
 teihen
 teirishite
 temou
@@ -403,7 +533,9 @@ tenshou
 tetsuki
 tobikiri
 tobiyure
+todokase
 todomaru
+tokihanasare
 tokkari
 tokugawa
 tokuyeba
@@ -411,12 +543,18 @@ torikomare
 toshigoro
 touji
 toujou
+touzen
+tozan
 tsumori
+ubaitori
 uchija
+uchite
+uekara
 ugoi
 ukagai
 ukemochi
 umaku
+unmae
 uragiri
 ushinawarete
 utskuku
@@ -426,19 +564,26 @@ wazawaza
 yabei
 yabou
 yaiba
+yaji
 yakiama
 yarukiga
 yashinau
+yashinaushintei
 yatsura
+yoborete
+yodo
+yokuzo
 yorikata
 yoshi
+yotei
 yurai
 yurusarenai
-yuudan
+yuunen
 yuutori
+zankoku
 zeiin
 zekkou
+zenkoku
 zentai
 zokuhen
 zuibuun
-zurui
