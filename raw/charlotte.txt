@@ -1,0 +1,132 @@
+kagaksha = ?
+noryuku  = ?
+tannin   = (being in charge)
+katari   = boktitia
+nensha   = careful and thorough
+kekkou   = chomotkar
+jikken   = experiment
+shobun   = fele deowa
+jouhou   = khobor
+nidoto   = never again
+seikaku  = personality
+jigou    = porer byapar
+kanousei = sombhabona
+makoto   = sotti
+aburarezo
+aetsu
+aitsu
+akerare
+amari
+anji
+aru
+binbou
+boryuku
+daijin
+dasai
+dekai
+enryo
+erai
+fudandori
+fukai
+fukansen
+fukari
+fukashi
+futsui
+futsumi
+fuuaa
+fuuanda
+fuushigi
+gakunen
+gimon
+gobi
+gobusa
+gutai
+haiyatte
+hakuri
+haru
+henken
+henshaku
+hikuna
+hokani
+honjitsu
+ittemimas
+jaban
+jikensei
+jiman
+jinsei
+joda
+jokyo
+jouseki
+kaibou
+kakichi
+kakshi
+kakuhoshite
+kakujitsu
+kanben
+kanou
+katsu
+kechaku
+kensha
+kiken
+kimenai
+kininaru
+kitto
+kofun
+komatta
+kongo
+konkai
+konomi
+koshite
+koukatsu
+kurikaisu
+kusheni
+kyobio
+kyodai
+manshou
+manzoro
+megumarete
+migushinae
+moratte
+moyasena
+mugou
+mukou
+muriari
+nikutai
+nobanashi
+odoshitameni
+okurei
+omatase
+oniai
+oshaberi
+oshira
+otonakushite
+owarete
+oyagosan
+renchou
+renchu
+sakinin
+sashin
+seidai
+seiseki
+sensoku
+shichi
+shinrai
+shiteki
+shiterunda
+shoshan
+suisei
+susume
+taihen
+tekinin
+tenrokshi
+tetsugaksha
+tewakeshite
+tojukomare
+toksyu
+tsusukete
+ukakugurai
+uranogo
+yagakete
+yatsura
+yousou
+yuwei

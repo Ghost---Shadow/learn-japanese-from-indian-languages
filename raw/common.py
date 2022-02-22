@@ -47,7 +47,7 @@ def driver():
     dir_name = sys.argv[1] if len(sys.argv) >= 2 else "./raw/"
     words = []
     for file_name in os.listdir(dir_name):
-        if file_name.endswith(".py"):
+        if not file_name.endswith(".txt"):
             continue
         path = dir_name + file_name
         print(path)

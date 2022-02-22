@@ -45,7 +45,7 @@ def move_dups(dups, file_name):
 def driver():
     dir_name = sys.argv[1] if len(sys.argv) >= 2 else "./raw/"
     for file_name in os.listdir(dir_name):
-        if file_name.endswith(".py"):
+        if not file_name.endswith(".txt"):
             continue
         full_path = dir_name + file_name
         print(full_path)
