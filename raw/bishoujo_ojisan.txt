@@ -1,15 +1,22 @@
 tomoku    = ?
-sonnanja  = e bhabe?
 arubeki   = adorsho
+meiwaku   = alo
 kanjou    = bhabna (emotion)
 tozen     = biroktikor (boring)
+nayami    = chinta
 shokan    = chithi
+kekkou    = chomotkar
 tobira    = dorja
+sonnanja  = e bhabe
 konkai    = ei bar
 kenzoku   = family
+tokoro    = jaega
 shonin    = jonogon
 toki doki = k-khono k-khono
+homeru    = proshonsha
+shikkari  = shokto kore (tightly)
 zeiin     = sobai
+jijitsu   = sotti
 izkata    = tokhon theke
 agekata
 akiramete
@@ -22,47 +29,74 @@ baida
 baika
 bakari
 bakkari
+bansankai
 benri
+bibiru
 bibou
 bikou
 bisabisa
+bokoboko
 bukabukai
 bukoro
 bunna
 chikai
+choushou
+dankai
+dekiin
 denshou
+donna
 doredake
+doryoku
 doujou
+dounarimasen
+enjou
 enryo
 erasou
 fuafua
+fueru
+fuueni
 fuumei
+fuuyou
 gachina
 ganbou
+genzai
+gezai
 gimon
 gokai
+gokibun
 goko
 gokon
+gokuro
+gowai
+gozonji
+gutai
 gyakuni
 hanareru
 handan
 hantai
+harada
 hashai
 hatsudou
 heikin
 hekigan
+hekonde
 heta
 hette
 hibiki
+hiden
+higai
 hikari
 hitotso
 hogoshimashou
+hoka
+hokane
 hokou
 hoku
 homete
 horekoto
 hyojo
 ikadekeni
+ikaga
 ikagen
 ikemendou
 ikiranai
@@ -78,7 +112,7 @@ iwanai
 izka
 jigou
 jiiuna
-jijitsu
+jikken
 jimini
 jimon
 jingu
@@ -87,12 +121,16 @@ jokyo
 josei
 josen
 joshi
+joshini
 joshoku
+jouhou
 joushou
 kaeshi
 kagi
 kagiri
 kaifuku
+kaijou
+kaikesete
 kaise
 kajini
 kakatte
@@ -102,16 +140,20 @@ kanae
 kanashi
 kanbu
 kandei
+kanou
 kasou
 katagatsu
 kega
+kegareru
 kekkon
-kekkou
 kenjitsi
 kenka
+kentou
 kenzen
 keshiki
+kibishi
 kibun
+kichhou
 kigashinai
 kikamono
 kikan
@@ -122,27 +164,36 @@ kikken
 kinisen
 kinpatsu
 kishori
+kiushoko
 kizui
 kodai
+koitsu
 koiyakusha
+kojirate
+kokei
 kokoatari
 kokomade
 komara
+komateru
 kondo
+konomi
 konton
 korare
 kosei
 koshou
 kouka
+koutou
 kuanai
 kyoroku
 mazu
+mazui
 medatsun
-meiwaku
+mezurashi
 mihari
 mijibi
 miniohodo
 miryo
+mitami
 mitereyo
 modoro
 moetoru
@@ -150,36 +201,55 @@ motomei
 muimi
 mushi
 nagari
+nagusamete
 nasa
+nayanderu
 negai
+nidoto
 nigate
 nijuunen
 nishimete
 nizka
 nogana
 noryoku
+nozomu
 okichatta
 okimashou
+okini
 okoska
 okurechatta
+omatase
 onbini
 osamani
 osewani
 osokoraku
 otagai
 otoshi
+oweso
+oyakumi
 oyobi
+pekopeko
 reisei
+rensha
 roshushimat
 ryoko
 sagare
+sagashi
+saishu
 sakai
 sakegushi
 sakki
+sappari
+sasete
+sasuga
+sasugani
 satei
 sawagashi
+seibutsu
 seiheki
+seishou
 sekinin
+sekkin
 shaberi
 sheshin
 shiga
@@ -188,11 +258,18 @@ shinchiu
 shinchou
 shinkou
 shinnou
+shintaku
 shinto
+shippai
 shitateru
 shiuraku
+shobonai
+shokansha
+shokanshitao
+shokuji
 shoujou
 sokoni
+somosomo
 soroi
 subeki
 tabikaketa
@@ -202,11 +279,11 @@ tanpaku
 tashou
 tatou
 tegai
+tenkai
 tenshun
 terekakshi
 tettai
 tobatsu
-tokoro
 tokuni
 toshite
 totte
@@ -214,6 +291,7 @@ tsatsu
 tsuite
 tsukunai
 uketakunai
+umaku
 unagasu
 urumu
 waga mama
@@ -224,10 +302,15 @@ yagara
 yakamashi
 yakousei
 yawarakai
+yokuno
+yoroshiku
 yosha
 youjou
 yugamu
+yurusare
 yurusu
+yuudan
 yuukai
 yuuyeni
 zenra
+zurui
