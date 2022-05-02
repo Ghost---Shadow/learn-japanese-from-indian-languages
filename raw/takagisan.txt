@@ -1,0 +1,102 @@
+rashi        = moton?
+tsumari      = bolte hole
+yoroshi      = cholbe (all right)
+kekkou       = chomotkar
+shoubu       = har-jeet
+tonikaku     = jai hok
+tatoeba      = jemon
+katta        = jeta
+tamani       = khono khono
+nigakki      = semester
+tanjun       = soja
+dattara      = ta hole
+sorenisitemo = taholeo
+dozo         = thik ache (go ahead)
+akete
+akurioku
+amai
+amma
+asui
+ateraru
+atta
+atto
+burasakareru
+dandan
+datte
+erai
+futsui
+fuuan
+gire
+hatsure
+hazure
+hazuru
+henkou
+hibiki
+hima
+hirigiri
+hitewa
+honban
+honnin
+isogi
+jakten
+jishi
+josen
+kabuto
+kashite
+katte
+kekkyoku
+kensha
+kikaru
+kimari
+kinchou
+kinou
+kitai
+kitsui
+koe
+kokanshite
+kuyashi
+masui
+mazui
+megasameta
+mezurashi
+motte
+muda
+munashi
+nagaktemo
+nerai
+niakete
+nigiri
+niyatteru
+ohaiko
+okotte
+okuro
+osoroshi
+osumai
+sakki
+senryaku
+shingakki
+shippai
+shiraberu
+shokai
+shoshitara
+shouko
+soba
+soshitara
+suboshi
+subuseru
+taishite
+tari
+tebura
+tenkou
+tobashita
+toshita
+tsumanai
+undou
+uraimashi
+yamari
+yarui
+yoji
+yokei
+yometazo
+yuuhi
+zutto
