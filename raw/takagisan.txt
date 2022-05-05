@@ -1,60 +1,109 @@
-rashi        = moton?
 tsumari      = bolte hole
 yoroshi      = cholbe (all right)
 kekkou       = chomotkar
-shoubu       = har-jeet
+kashite      = dhar (lend)
+keshiki      = drishya (scenery)
+shoubu       = har-jeet/khela
 tonikaku     = jai hok
+doushiokana  = jani na
 tatoeba      = jemon
 katta        = jeta
 tamani       = khono khono
+sakki        = kichu khon age
+rashi        = moton
+bunkasai     = school festival
 nigakki      = semester
 tanjun       = soja
+datte        = ta charao (after all)
 dattara      = ta hole
 sorenisitemo = taholeo
+kinchou      = tension
+nokotte      = thaka (to remain)
+nokotteru    = thaka (to remain)
 dozo         = thik ache (go ahead)
 akete
+akewashite
 akurioku
-amai
+amari
 amma
+aoi
+araware
 asui
 ateraru
 atta
 atto
+awasete
+azkutte
+bakkari
+bareru
+batsu
 burasakareru
+dacha
 dandan
-datte
+dashimono
+doukashita
+egumi
 erai
 futsui
 fuuan
+fuutsu
 gire
+gokuraku
+gozun
+gyakuni
+haiteku
+hasai
 hatsure
 hazure
 hazuru
 henkou
 hibiki
+higai
 hima
 hirigiri
 hitewa
+hokago
 honban
 honnin
+ippa
+irareru
+ishi
+ishou
 isogi
+itteta
 jakten
 jishi
+jokyo
 josen
+jugatsu
+juubun
 kabuto
-kashite
+kakushin
+kansen
+karaage
+karaagekisa
+kateru
 katte
+kawazai
+keisan
 kekkyoku
 kensha
+kibun
 kikaru
 kimari
-kinchou
 kinou
+kinousei
 kitai
 kitsui
+kodawaru
 koe
 kokanshite
+koso
+kotowaza
+koyonowa
+kuse
 kuyashi
+kyakte
 masui
 mazui
 megasameta
@@ -63,40 +112,90 @@ motte
 muda
 munashi
 nagaktemo
+nariyamanai
 nerai
+netabarette
 niakete
 nigiri
 niyatteru
+nukenuke
+ochinakute
 ohaiko
 okotte
 okuro
+omochitai
+omotte
+osakinin
+osokatta
 osoroshi
 osumai
-sakki
+osumeshite
+otonarete
+otori
+owaresetai
+ryoku
+sarawarete
+sarerotte
+sasakutte
+sashitai
+sasotte
+sasuga
+sefukadashi
+sekai
 senryaku
+sensou
+serifu
+shanshin
+shiboretazo
 shingakki
 shippai
 shiraberu
+shobun
 shokai
+shokshiu
+shonkin
+shoshin
 shoshitara
+shougatsu
 shouko
+shouri
 soba
+soreyori
+soshio
 soshitara
 suboshi
 subuseru
+suisogu
+surushi
 taishite
+tamannai
+tanomureta
 tari
 tebura
 tenkou
+tenshou
+teshite
 tobashita
+tokute
+tomari
+toriaezu
 toshita
 tsumanai
+uasake
+ume
 undou
 uraimashi
+yakugi
 yamari
+yappa
 yarui
+yasashi
+yatta
 yoji
 yokei
 yometazo
+yorimichi
+yottei
+yusameshe
+yuudan
 yuuhi
-zutto
