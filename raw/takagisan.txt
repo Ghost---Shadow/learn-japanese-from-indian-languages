@@ -1,9 +1,11 @@
+nokotta      = baki
 tsumari      = bolte hole
 yoroshi      = cholbe (all right)
 kekkou       = chomotkar
 kashite      = dhar (lend)
 keshiki      = drishya (scenery)
 shoubu       = har-jeet/khela
+tedzukuri    = hate banano
 tonikaku     = jai hok
 doushiokana  = jani na
 tatoeba      = jemon
@@ -30,17 +32,21 @@ aoi
 araware
 asui
 ateraru
+ato
 atta
-atto
 awasete
 azkutte
 bakkari
+barebare
 bareru
+bareteru
 batsu
+buchi
 burasakareru
 dacha
 dandan
 dashimono
+dorodoro
 doukashita
 egumi
 erai
@@ -52,6 +58,7 @@ gokuraku
 gozun
 gyakuni
 haiteku
+harebare
 hasai
 hatsure
 hazure
@@ -60,6 +67,7 @@ henkou
 hibiki
 higai
 hima
+hiramiki
 hirigiri
 hitewa
 hokago
@@ -79,6 +87,7 @@ jugatsu
 juubun
 kabuto
 kakushin
+kanarazu
 kansen
 karaage
 karaagekisa
@@ -88,6 +97,8 @@ kawazai
 keisan
 kekkyoku
 kensha
+kesa
+ketabakou
 kibun
 kikaru
 kimari
@@ -98,17 +109,22 @@ kitsui
 kodawaru
 koe
 kokanshite
+kokohaku
+konoattara
 koso
 kotowaza
 koyonowa
 kuse
 kuyashi
 kyakte
+madou
+mare
 masui
 mazui
 megasameta
 mezurashi
 motte
+moyamoya
 muda
 munashi
 nagaktemo
@@ -116,8 +132,10 @@ nariyamanai
 nerai
 netabarette
 niakete
+nigatsu
 nigiri
 niyatteru
+norikoete
 nukenuke
 ochinakute
 ohaiko
@@ -130,6 +148,7 @@ osokatta
 osoroshi
 osumai
 osumeshite
+otagai
 otonarete
 otori
 owaresetai
@@ -142,11 +161,14 @@ sasotte
 sasuga
 sefukadashi
 sekai
+sekkaku
 senryaku
 sensou
 serifu
 shanshin
 shiboretazo
+shikkaetera
+shikudai
 shingakki
 shippai
 shiraberu
@@ -166,6 +188,7 @@ soshitara
 suboshi
 subuseru
 suisogu
+sumanai
 surushi
 taishite
 tamannai
@@ -180,11 +203,14 @@ tokute
 tomari
 toriaezu
 toshita
-tsumanai
 uasake
+uketotte
+uki
+umaku
 ume
 undou
 uraimashi
+yada
 yakugi
 yamari
 yappa
@@ -196,6 +222,7 @@ yokei
 yometazo
 yorimichi
 yottei
+yujou
 yusameshe
 yuudan
 yuuhi
