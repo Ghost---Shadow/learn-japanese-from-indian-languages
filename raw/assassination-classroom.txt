@@ -1,3 +1,4 @@
+akokarete      = ?
 choksetsu      = ?
 fuudan         = ?
 kechaku        = ?
@@ -12,6 +13,7 @@ ansatsu        = assasination
 jishin         = atma bishash
 nokori         = baki
 okobore        = baki (leftover)
+gutai          = bastob
 taihan         = beshirbhag
 shinryo        = bhebe chinte
 osoroshi       = bhoyonkor
@@ -28,11 +30,13 @@ renshi         = chorcha
 zurui          = chotur
 atai           = dam
 shinsha        = deep apology
+aitai          = dekte chai
 enryo          = didha
 jintoku        = doyasheelota (benevolence)
 tenden         = ekekta
 tozen          = ekghemi
 konkai         = ekhon
+tadachini      = ekhoni
 binbou         = goreeb
 yuudan         = guru shidhanto (manly decision)
 haiboku        = haar
@@ -80,6 +84,7 @@ kanarazu       = shobshomaer moto
 shikkari       = shokto kore
 pittari        = shokto kore (tightly)
 sogeki         = shooting
+zenryoku       = sob sokti diye
 daiichi        = sobar age
 mazu           = sobar age
 shoujiki       = soja suji
@@ -94,6 +99,7 @@ nerai          = tag (aim)
 ikimen         = tene namano
 choushou       = thatta (ridicule)
 seitou         = thikthak (proper)
+yaiba          = toroal
 hantou         = transparent substance
 jogen          = upodesh (advice)
 kanryo         = uposonghar
@@ -105,7 +111,6 @@ aiyujiki
 akamu
 akashi
 akira
-akokarete
 akubeki
 amakatta
 amakeshite
@@ -115,6 +120,7 @@ anki
 annojo
 ansasu
 arakase
+aratamete
 ashita
 asumo
 asunde
@@ -138,8 +144,10 @@ bukano
 bunmen
 bunpai
 bunpu
+bunrei
 buskare
 button
+buubun
 buunji
 chaksushi
 chibuhabusai
@@ -171,10 +179,12 @@ dekigoto
 dekitonatte
 denchou
 densai
+deyatta
 dokou
 dondake
 dondon
 donto
+dorehodo
 douji
 douzo
 einreyo
@@ -226,7 +236,6 @@ gowanshinyo
 gumi
 guregure
 gurushi
-gutai
 gyakuniyeba
 gyokai
 habagi
@@ -245,7 +254,9 @@ hanin
 hanka
 hankou
 hannon
+hanpana
 hansoku
+hantai
 haran
 haratatsu
 haru
@@ -256,6 +267,7 @@ heiwa
 heizen
 hensou
 heta
+hetare
 hibi
 hidai
 higai
@@ -327,6 +339,7 @@ janpou
 jashin
 jeein
 jenshin
+jiishin
 jijai
 jiken
 jikiu
@@ -388,6 +401,7 @@ kamai
 kanban
 kanben
 kanbetsu
+kandou
 kangei
 kanja
 kanji
@@ -395,6 +409,7 @@ kanjin
 kankou
 kanpai
 kansasu
+kansei
 kansha
 kanshi
 kanzen
@@ -421,12 +436,14 @@ keikai
 keikaku
 keikei
 keikin
+keiseki
 keiyaiyu
 keiyaka
 keken
 kekkyoku
 kenji
 kenkashita
+kenkatsu
 kenkau
 kenshan
 keppaku
@@ -447,6 +464,7 @@ kiginashi
 kigu
 kihon
 kiki
+kimeru
 kimetaka
 kimirashi
 kinen
@@ -465,6 +483,7 @@ kobushite
 kochira
 kodawari
 koimasen
+kokai
 kokoshi
 kokugoryoku
 komaru
@@ -502,6 +521,7 @@ kyoroku
 kyosha
 kyoshia
 kyoshoshite
+kyozai
 maga
 maine
 maini
@@ -550,6 +570,7 @@ minoi
 mirehodo
 miryoku
 mitore
+mizukara
 monko
 monotari
 monowakari
@@ -617,6 +638,7 @@ omake
 omiagekuri
 omoni
 onagenai
+ongai
 osoneru
 osoroskiju
 otarashi
@@ -660,6 +682,7 @@ samasaseru
 sanchou
 sankai
 sankoku
+sansei
 sanzan
 sarawareta
 sasau
@@ -668,6 +691,7 @@ satsui
 sebamete
 seibutsu
 seichi
+seichoshita
 seifo
 seigaki
 seijeikishite
@@ -711,6 +735,7 @@ shikkasarezu
 shikudai
 shimamino
 shimatta
+shingaku
 shinhannin
 shinjitsu
 shinjou
@@ -776,10 +801,12 @@ takemono
 tanteimono
 tappuri
 tatamatta
+tatanai
 teda
 tegou
 teihen
 teirishite
+teisatsu
 temou
 tenjou
 tenjoubi
@@ -788,6 +815,7 @@ tenkou
 tenkousei
 tenshoku
 tenshou
+tewadeshita
 tobikiri
 tobiyure
 todokase
@@ -823,6 +851,7 @@ ushinawarete
 utagau
 utskuku
 wabai
+wakasa
 waku
 wazato
 wazawaza
@@ -830,7 +859,6 @@ yabei
 yabou
 yabureta
 yahari
-yaiba
 yaji
 yakiama
 yarabete
@@ -859,7 +887,6 @@ zankoku
 zeiin
 zekkou
 zenkoku
-zenryoku
 zentai
 zokuhen
 zokuzoku
