@@ -1,10 +1,20 @@
-henshin = choddobesh
-kansha  = kritogyota
-kekkou  = chomotkar
-kidoku  = chalaki (manuever)
-kishoku = mejaj
-uwaki   = cheater
-toshite = holeo?
+hakirashi = ?
+regai     = ?
+toshite   = holeo?
+kidoku    = chalaki (manuever)
+uwaki     = cheater
+henshin   = choddobesh
+kekkou    = chomotkar
+kokuhaku  = confession
+karui     = halka
+haiboku   = har (defeat)
+heta      = kacha (unskillful)
+kansha    = kritogyota
+kishoku   = mejaj
+kyakkan   = objectivity
+seikaku   = phol
+bunkasai  = school festival
+agai
 akirama
 aruwake
 atarimai
@@ -13,9 +23,14 @@ ayamare
 ayawai
 bakari
 bareteru
+bishun
+bubun
+bunnogurozo
 chosi
+choudou
 chuo
 daisaksen
+dajare
 damatte
 dantei
 enji
@@ -23,67 +38,103 @@ erai
 fugaru
 futsuuni
 fuukiin
-haiboku
+gogoatari
+hajimatta
 hajimeru
 hakeku
 hakushite
 hanemono
+hatten
 henji
 henna koto
+hibi
 hidari
 hidei
+hima
 hirakuto
 hiwashimashita
 hometeru
+honjitsu
+hotte
+houri
+igai
 ikizurai
+imawari
+into
 ippai
+iragawashi
 jicchou
 jijou
 jikakuse
 jiken
 jinsei
 jiude
+jotatsu
 kagonde
 kaifusai
 kaikei
+kaisha
+kaita
+kaiwato
 kakuse
+kakushi
 kakutoku
+kamai masen
+kamaimasen
 kandou
+kangei
 kanjou
+kanousei
 kanzen
-karui
 katagata
 katate
 kekka
+kensatsu
+kenshiosho
+kenshou
 kentou
 keshite
 kiberu
 kikaku
+kikasute
 kiminari
 kimou
 kindan
+kiotshikore
 kittou
+kiwashuka
 kiyaku
 kohanani
+koho
 kokohaku
 kokoro
-kokuhaku
+kokoru
 konatta
 koshoku
 koukou
 kowai
+kyomi
 kyorokukte
 magaro
+matomo
 mayotte
+mayotteru
+medaskara
 mijimo
 mikkai
 mitai
+miwai
 mochiagaru
 mochimaeno
 moji
+mokanai
 monosugoi
 motaseru
+motte
 naranai
+nayami
+nigate
+nishite
 niteru
 noseru
 ogoku
@@ -92,34 +143,63 @@ oonto
 osei
 oshimi
 osoku
+osomashite
+otoshigoro
 otowari
 owase
 owattare
 owatte
-regai
+renshi
 saisha
 samasama
-seikaku
+sarake
+sashikenai
+sasikun
+sasowareta
 seiri
+shanshamendan
+shikkaku
 shimai
 shinkoku
 shippai
+shiteki
 shizen
+shizou
+shogen
+shojiki
+shorai
+shoura
+shouridanzai
+shudan
 sodan
 soredake
+sosogeu
+subeki
+tachiwarui
 takane
 tamasi
+tameshi
+tashikani
 tejishite
+tenshoi
+tenshou
+tobira
+tokkun
 tokoro
+totsuzen
 tozen
+tsunaomi
 tsusumi
 umaku
 uwagi
 yaashashi
 yakudazu
+yamakoto
 yappa
 yasashiku
+yatsu
 yatterekurai
+yogensha
 yoskita
 yuuki
 zankoku
