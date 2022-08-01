@@ -1,19 +1,28 @@
-hakirashi = ?
-regai     = ?
-toshite   = holeo?
-kidoku    = chalaki (manuever)
-uwaki     = cheater
-henshin   = choddobesh
-kekkou    = chomotkar
-kokuhaku  = confession
-karui     = halka
-haiboku   = har (defeat)
-heta      = kacha (unskillful)
-kansha    = kritogyota
-kishoku   = mejaj
-kyakkan   = objectivity
-seikaku   = phol
-bunkasai  = school festival
+hakirashi  = ?
+regai      = ?
+toshite    = holeo?
+osoku      = ashte ashte
+kidoku     = chalaki (manuever)
+uwaki      = cheater
+henshin    = choddobesh
+kekkou     = chomotkar
+renshi     = chorcha
+kokuhaku   = confession
+jishin     = confidence
+umaku      = dokhyo bhabe
+karui      = halka
+haiboku    = har (defeat)
+heta       = kacha (unskillful)
+kamaimasen = kono chinta nai
+kansha     = kritogyota
+kishoku    = mejaj
+kyakkan    = objectivity
+hijou      = oshadharon
+kekka      = phol
+seikaku    = phol
+jinsei     = pran
+bunkasai   = school festival
+kanousei   = sombhoboto
 agai
 akirama
 aruwake
@@ -26,6 +35,7 @@ bareteru
 bishun
 bubun
 bunnogurozo
+chokichoki
 chosi
 choudou
 chuo
@@ -38,6 +48,7 @@ erai
 fugaru
 futsuuni
 fuukiin
+geein
 gogoatari
 hajimatta
 hajimeru
@@ -45,7 +56,6 @@ hakeku
 hakushite
 hanemono
 hatten
-henji
 henna koto
 hibi
 hidari
@@ -58,6 +68,7 @@ honjitsu
 hotte
 houri
 igai
+iikata
 ikizurai
 imawari
 into
@@ -65,47 +76,64 @@ ippai
 iragawashi
 jicchou
 jijou
+jikaku
 jikakuse
 jiken
-jinsei
+jinsen
 jiude
+jodai
+joshiki
 jotatsu
+joudai
 kagonde
 kaifusai
 kaikei
 kaisha
 kaita
 kaiwato
+kakawaru
+kakuri
+kakurute
 kakuse
 kakushi
 kakutoku
 kamai masen
-kamaimasen
+kanari
+kanashi
 kandou
 kangei
 kanjou
-kanousei
+kansei
 kanzen
 katagata
 katate
-kekka
+keiken
 kensatsu
 kenshiosho
 kenshou
 kentou
 keshite
+ketsudan
+ketten
 kiberu
+kigakari
 kikaku
 kikasute
+kimaru
 kiminari
 kimou
+kinau
 kindan
 kiotshikore
 kittou
+kiukei
 kiwashuka
 kiyaku
+kizui
 kohanani
 koho
+kojin
+kokai
 kokohaku
 kokoro
 kokoru
@@ -113,14 +141,21 @@ konatta
 koshoku
 koukou
 kowai
+kyoksetsu
 kyomi
 kyorokukte
+mabugoro
 magaro
+matome
 matomo
 mayotte
 mayotteru
+mazui
 medaskara
+mehacheka
+meiwaku
 mijimo
+mikake
 mikkai
 mitai
 miwai
@@ -129,33 +164,40 @@ mochimaeno
 moji
 mokanai
 monosugoi
+moriagatteru
 motaseru
 motte
+nanigoto
 naranai
 nayami
+nidoto
 nigate
+nikishimo
 nishite
 niteru
 noseru
 ogoku
+okotowari
 okubi
+okurimono
 oonto
 osei
 oshimi
-osoku
 osomashite
 otoshigoro
 otowari
 owase
 owattare
 owatte
-renshi
 saisha
 samasama
+sappari
 sarake
 sashikenai
 sasikun
 sasowareta
+seiko
+seikotai
 seiri
 shanshamendan
 shikkaku
@@ -175,10 +217,14 @@ sodan
 soredake
 sosogeu
 subeki
+sukkuri
 tachiwarui
+taiken
 takane
 tamasi
+tamesarete
 tameshi
+tashika
 tashikani
 tejishite
 tenshoi
@@ -190,17 +236,20 @@ totsuzen
 tozen
 tsunaomi
 tsusumi
-umaku
 uwagi
+wanten
 yaashashi
 yakudazu
+yakumi
 yamakoto
 yappa
 yasashiku
+yashashu
 yatsu
 yatterekurai
 yogensha
 yoskita
 yuuki
 zankoku
+zennin
 zurai
