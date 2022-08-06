@@ -1,22 +1,59 @@
 noreyoku = ?
+ippoi    = ektu ektu
+kakaware = probhabito
+kakugo   = prostuti
 katai    = sokto
+kanousei = sombhabona
 aitsu
+ajikenaku
+akiramete
 awarenai
 chaksekishite
+doryoku
+doujou
+goman
 hohoni
+hottoi
+ikega
 ikimono
-ippoi
 jijai
+kaisheu
+kakureteru
+keisu
+kihon
 kiken
+kimena
+kimeta
+kinishi
+kitai
 kotae
 kunde
 kuregure
+kyoroku
 makisoe
+marenare
 mizukare
+nikai
+nikata
+osarete
 oshoto
+otonashu
 ozorani
+reinoku
+sasaete
 sashida
 sasuga
+shibori
+shiniki
+shiwawase
 taiji
+taori
+tokusase
 toyourrashi
 wazato
+yobikata
+yogata
+yokotata
+youjochi
+yousou
+yuudan
