@@ -1,0 +1,32 @@
+jiishin        = confidence?
+joushou        = barti (increasing)
+toki ga kureba = somoe ashle
+aratte
+chiseru
+gekusen
+gendai
+genzai
+gokkei
+gunshi
+ikinaru
+iksawa
+kakushin
+kanashi
+kashinpo
+metsubou
+meyu
+michinakaba
+mitabi
+moriyagaru
+mushiba
+naku
+nirabi
+oshinai
+semeku
+shiboritai
+taoshite
+teisatsu
+todoketai
+tozen
+utahime
+yukkuri
