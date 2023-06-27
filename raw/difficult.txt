@@ -73,6 +73,7 @@ kansha     = kritogyota
 tsumari    = mane
 keshite    = mochha
 totte      = nao
+anzen      = nirapotta
 odoroi     = obak
 kuse       = obbhash
 hodo       = obdi (extent)
