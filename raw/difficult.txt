@@ -121,6 +121,7 @@ dozo       = thik ache (go ahead)
 damasu     = thokano
 renraku    = to contact
 manzoku    = tripti (satisfaction)
+jogen      = upodesh (advice)
 ue         = upor
 kiou       = uttejito
 mikata     = viewpoint

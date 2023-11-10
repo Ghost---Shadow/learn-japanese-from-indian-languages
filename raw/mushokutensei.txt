@@ -1,14 +1,17 @@
-chikshou   = 
-oresarete  = 
 oshoroshi  = bhoyonkor?
 ogoire     = chechano?
 fuke       = drishya?
+dai ichi   = dry land?
 mou        = ekhon?
+kiyuu      = hotath?
 chikiu     = prithibi?
+chikshou   = shit?
 nishitemo  = taholeo?
+jogen      = advice
 gokoku     = afternoon
 mada mada  = aro aro
 fueru      = barano
+oresarete  = bhenge
 ienai      = bolte pari na
 mune       = book
 muku       = chaowa (to face)
@@ -24,6 +27,7 @@ itsuka     = ek din
 hijou      = emergency
 tokoro     = eta
 sorebakari = eto ta
+ase        = ghaam
 maki       = ghasher mat
 mura       = gram
 kama       = hari
@@ -32,7 +36,9 @@ negai      = iccha
 umare      = jonmo
 nakanai    = kadena
 nagara     = kaleen
+jouhou     = khobor
 higai      = khoti
+shibaraku  = kichu khoner jonno
 nagai      = lomba
 -gimi      = moton
 kanka      = obohela
@@ -46,23 +52,51 @@ keredo     = ta holeo
 kiou       = utabla
 agai
 aitoda
+akashite
+banken
+binashi
 bukai
+bunna gutte
+buri
 chikasuita
 chorosoda
 daijou
 doshuka
 dote
+fueeta
+gobun
+guuzen
+gyakunin
+hanareru
+hikini
 hitozoku
+hitshure
 hoki
+hoksuu
 houjun
 irashai
+ittem
+iwarenai
+jikin
+jikka
 jushuisa
 juuomasho
+kaikonde
+kakaru
 kangeitai
+kanousei
+kattei
 keikei
+kekkai
+kenkasuru
 kenshi
 kento
 ketsu
+kibisatte
+kinirarenai
+kitae
+komatta
+konashino
 kyobou
 kyomi
 mabuji
@@ -70,27 +104,54 @@ maneshi
 mazu
 misetshe
 monosugoku
+moroke
+mueshou
+mugaesha
+muragaru
+muzai
+nakunara
+namerare
 nanadankei
 nante
 netamashi
 nikui
+nishiki
 noshite
 ochishike
 ochitai
 odoirete
+okorunda
 omochide
+omowaku
 ore ni datte
 oshinagashi
 osoraku
+otanoshimi
+reikin
+reiku
 riten
+sasuga
 seirei
+setsuo
 shokai
 sodata
+sonkei
+sousaku
 soyo
+tajirareta
+tanonzado
+teggai
+tobasarete
 toriai
+tosarete
+uasaru
+yahari
 yareru koto
 yarinao
+yasui
+yokenga
 yononaka
+yorokobanai
 yuudai
 yuushuu
 zettei
