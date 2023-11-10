@@ -1,6 +1,6 @@
-anzen  = nirapotta
 kegawa = hide?
 sasuga = obak?
+anzen  = nirapotta
 benri
 bokensha
 bunri
