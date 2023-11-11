@@ -1,55 +1,62 @@
-oshoroshi  = bhoyonkor?
-ogoire     = chechano?
-fuke       = drishya?
-dai ichi   = dry land?
-mou        = ekhon?
-kiyuu      = hotath?
-chikiu     = prithibi?
-chikshou   = shit?
-nishitemo  = taholeo?
-jogen      = advice
-gokoku     = afternoon
-mada mada  = aro aro
-fueru      = barano
-oresarete  = bhenge
-ienai      = bolte pari na
-mune       = book
-muku       = chaowa (to face)
-kenshutsu  = detect
-gaman      = dhoirjyo
-taisetsu   = dorkari
-sei        = dosh
-zannen     = dukher byapar (regretable)
-genji      = e jug
-fumidasu   = egono
-ichinen    = ek bochor
-itsuka     = ek din
-hijou      = emergency
-tokoro     = eta
-sorebakari = eto ta
-ase        = ghaam
-maki       = ghasher mat
-mura       = gram
-kama       = hari
-hodo       = holo/obdi/moton/aro
-negai      = iccha
-umare      = jonmo
-nakanai    = kadena
-nagara     = kaleen
-jouhou     = khobor
-higai      = khoti
-shibaraku  = kichu khoner jonno
-nagai      = lomba
--gimi      = moton
-kanka      = obohela
-asoko      = okhane
-kenkei     = police
-kaburu     = pora
-ochitsuita = shanto (composed)
-zutto      = sharakhon
-tada       = shoja
-keredo     = ta holeo
-kiou       = utabla
+-temo          = -joni?
+oshoroshi      = bhoyonkor?
+ogoire         = chechano?
+isogo          = cholo?
+yuuki          = courage?
+fuke           = drishya?
+dai ichi       = dry land?
+mou            = ekhon?
+watari ni fune = godsend?
+kiyuu          = hotath?
+chikiu         = prithibi?
+chikshou       = shit?
+honnin         = sotti golpo?
+nishitemo      = taholeo?
+jogen          = advice
+gokoku         = afternoon
+mada mada      = aro aro
+fueru          = barano
+oresarete      = bhenge
+ienai          = bolte pari na
+mune           = book
+muku           = chaowa (to face)
+kenshutsu      = detect
+gaman          = dhoirjyo
+taisetsu       = dorkari
+sei            = dosh
+zannen         = dukher byapar (regretable)
+genji          = e jug
+fumidasu       = egono
+ichinen        = ek bochor
+itsuka         = ek din
+hijou          = emergency
+tokoro         = eta
+sorebakari     = eto ta
+ase            = ghaam
+maki           = ghasher mat
+mura           = gram
+kama           = hari
+hodo           = holo/obdi/moton/aro
+negai          = iccha
+umare          = jonmo
+nakanai        = kadena
+nagara         = kaleen
+jouhou         = khobor
+higai          = khoti
+shibaraku      = kichu khoner jonno
+nagai          = lomba
+-gimi          = moton
+kanka          = obohela
+asoko          = okhane
+kenkei         = police
+kaburu         = pora
+ochitsuita     = shanto (composed)
+zutto          = sharakhon
+tada           = shoja
+kenshi         = swordsman
+keredo         = ta holeo
+anatagata      = tomra
+kiou           = utabla
 agai
 aitoda
 akashite
@@ -58,13 +65,26 @@ binashi
 bukai
 bunna gutte
 buri
+buubun
 chikasuita
 chorosoda
+choshini
 daijou
+dainyo
 doshuka
 dote
+dozai
+enryo
+erai
 fueeta
+funsei
+futsuu
+fuuan
+fuudan
+fuumei
+fuurou
 gobun
+gogukara
 guuzen
 gyakunin
 hanareru
@@ -74,34 +94,46 @@ hitshure
 hoki
 hoksuu
 houjun
+ijimirare
 irashai
 ittem
 iwarenai
 jikin
 jikka
+jodoi
+jugyo
 jushuisa
 juuomasho
 kaikonde
 kakaru
 kangeitai
 kanousei
+kanpou
+kashikari
 kattei
 keikei
 kekkai
 kenkasuru
-kenshi
 kento
 ketsu
 kibisatte
 kinirarenai
 kitae
+kitto
+kojin
 komatta
 konashino
+kuuashi
+kuuni
 kyobou
 kyomi
 mabuji
+magirose
 maneshi
+masatte
+mashiku
 mazu
+mijukomi
 misetshe
 monosugoku
 moroke
@@ -113,8 +145,10 @@ nakunara
 namerare
 nanadankei
 nante
+nawatte
 netamashi
 nikui
+ninki
 nishiki
 noshite
 ochishike
@@ -127,31 +161,44 @@ ore ni datte
 oshinagashi
 osoraku
 otanoshimi
+rakuna
 reikin
 reiku
 riten
+sanka
 sasuga
 seirei
+seiri
 setsuo
+shippai
 shokai
+shotai
 sodata
 sonkei
 sousaku
 soyo
+sumimashita
 tajirareta
 tanonzado
+tatamarete
 teggai
 tobasarete
+tobidashita
+tokshin
+tomari
 toriai
 tosarete
 uasaru
 yahari
 yareru koto
+yarikata
 yarinao
 yasui
+yasuimono
 yokenga
 yononaka
 yorokobanai
 yuudai
 yuushuu
+zenmei
 zettei
