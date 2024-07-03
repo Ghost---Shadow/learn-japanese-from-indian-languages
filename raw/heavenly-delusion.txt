@@ -1,0 +1,43 @@
+kamaimasen = ashubidhanai
+soto       = baire
+nigate     = baje
+kakateru   = jeta
+suudan     = onek tola (many floors)
+satte      = ta hole
+juuge      = uchu nichu
+aitai
+arasoro
+chimenari
+fuudan
+hatakezuri
+hikata
+hikitotte
+hokano
+ikanderu
+iriguchi
+ishikishite
+issekini
+itsura
+iure
+jiken
+jodai
+kibou
+kikitakatta
+miori
+nokori
+osara
+sakkaku
+sakki
+seibosutsu
+shigen
+shikkaku
+shimeru
+shinbu
+shinken
+shippai
+shizen
+tengoku
+tokira
+toriaizu
+toshite
+tsurare
