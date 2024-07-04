@@ -47,6 +47,7 @@ maki       = ghasher mat
 mawaru     = ghora (spin)
 binbou     = goreeb
 bosho      = graveyard
+hoken      = guarantee
 tetsu      = gyani
 haiboku    = haar
 shojikin   = hate poisa
