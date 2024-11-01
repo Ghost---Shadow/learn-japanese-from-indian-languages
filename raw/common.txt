@@ -510,6 +510,7 @@ chikara       = shokti
 katamatte     = shokto hoye giye
 shikkari      = shokto kore (tightly)
 daitai        = shongkhep
+yononaka      = shongshar
 youjou        = shoreer think rakha
 sappari       = shoshti bodh
 bakari        = shudhu

@@ -1,19 +1,43 @@
-yuukai = kidnapping?
-kuuni  = desh (country)
+kuuni      = desh (country)
+densei     = golpo
+yuukai     = kidnapping
+aikawarazu = sob somoe
+aiyawsure
+awatenai
 benri
+benrii
+douchou
+ensei
+foro
 fuueni
+fuuken
 garanimo
 hairun
+hitsujin
 ijen
+jinki
+kairaremono
 kanashii
 kanousei
+kashikoi
+kazu kazu
 kokuiin
+konkai
 koshikata
+kusei
+machikonde
 meiwaku
 muugen
+renchuu
 sakibure
 shibashiba
+shinja
 shoiin
+shoujiki
 shukkei
+tabusaka
 tokuni
 yatsu
+yononaka
+yoroi
+zakuwakari
