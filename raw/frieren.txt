@@ -1,6 +1,11 @@
-hoken  = guarantee
-dakedo = kintu (sentence end)
-zuibun = obak kore
+bokensha    = adventurer?
+henpin      = feroth?
+kakushitoko = lukano?
+namagusa    = fishy smell
+hoken       = guarantee
+dakedo      = kintu (sentence end)
+zuibun      = obak kore
+tengoku     = sorgo
 amari
 angai
 ankoku
@@ -9,9 +14,11 @@ arumaishi
 ashitematou
 chousou
 daibun
+darashigai
 doredake
 fuero
 futatsu
+goan
 gorokunen
 haitai
 hakunen
@@ -22,7 +29,9 @@ himmel
 hiroatta
 hirobane
 hitotsu
+hosei
 ichinin
+ikko
 jakuna
 jidai
 jintai
@@ -36,11 +45,12 @@ katatoki
 kiminikoshite
 kirabete
 kirei
+komaru
 komori
 madousho
 medachi
 mijikai
-namagusa
+osharete
 rokushin
 sasai
 seitoe
@@ -56,4 +66,5 @@ tanomi
 tsuide
 tsurete
 tsutsuende
+yaro
 zeiyen
