@@ -2,9 +2,11 @@ bokensha    = adventurer?
 henpin      = feroth?
 kakushitoko = lukano?
 sore ni     = ta chara?
+isiki       = wish?
 namagusa    = fishy smell
 hoken       = guarantee
 dakedo      = kintu (sentence end)
+kibun       = mon (mood)
 zuibun      = obak kore
 tengoku     = sorgo
 akogareta
@@ -14,6 +16,8 @@ ankoku
 areba
 arumaishi
 ashitematou
+atsukau
+bachiiri
 buuki
 chinoni
 chousou
@@ -26,23 +30,28 @@ dorida
 fuero
 futatsu
 genkei
+genryo
 goan
 gorokunen
 haitai
 hakayobo
 hakunen
 hanahada
+hasigen
 heywa
 hikina
 hikka
 himmel
+hirako
 hirewa
 hiroatta
 hirobane
 hitotsu
+hokano
 hosei
 hotondo
 ichinin
+ikage
 ikko
 itan
 itokke
@@ -54,6 +63,8 @@ jinsei
 jintai
 junchou
 jusitsini
+juuyoi
+kaimei
 kaishinini
 kakerete
 kakko
@@ -61,25 +72,33 @@ karawari
 kataboboshi
 katatoki
 kechi
+kekkai
 keshite
 kigatsuite
+kihon
 kiken
+kikinikusuru
 kiminikoshite
 kinishiteru
 kirabete
 kirei
+kishiki
 kiuuni
 kokai
 komaru
 komori
+konashite
 kudaranai
 machimare
 madousho
+mebabe
 medachi
 megami
 mijikai
 minoweio
+muugen
 nachinatte
+nogin
 nohorio
 omoidemo
 osharete
@@ -87,12 +106,16 @@ rokushin
 saki
 sasai
 sasani
+segasu
 seitoe
 sensai
 senshii
 sensii
+shakokai
 shikaku
 shinonawa
+shinrai
+shippai
 shiushiu
 shokani
 shukaksai
@@ -108,7 +131,10 @@ tabishitane
 taisetsuna
 tamamono
 tanomi
+tarinai
+tengatsu
 tokoro
+tokushi
 toshi
 tsawareta
 tsuide
@@ -118,6 +144,7 @@ tsuregi
 tsurete
 tsusume
 tsutsuende
+umaku
 yaro
 yatsuni
 zeiyen
