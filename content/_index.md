@@ -10,48 +10,72 @@ images: []
 
 ## Motivation
 
-There are two main sentence structures for most of the widely spoken languages in the world. They are [subject-object-verb](https://en.wikipedia.org/wiki/Subject%E2%80%93object%E2%80%93verb) and [subject-verb-object](https://en.wikipedia.org/wiki/Subject%E2%80%93verb%E2%80%93object).
+Most widely spoken languages in the world follow one of two main sentence structures: [subject-object-verb](https://en.wikipedia.org/wiki/Subject%E2%80%93object%E2%80%93verb) (SOV) or [subject-verb-object](https://en.wikipedia.org/wiki/Subject%E2%80%93verb%E2%80%93object) (SVO).
 
-Japanese and most Indian languages follow the `subject-object-verb` arrangement while English follows the `subject-verb-object` arrangement. This means that learning Japanese from any `subject-object-verb` language is markedly simpler than learning from English or any other `subject-verb-object` language. United States Government classifies Japanese as a [Category 5](https://langfocus.com/language-features/what-is-the-easiest-language-to-learn-for-english-speakers/) language. i.e. one of the hardest to learn languages if you only know English.
+Japanese and most Indian languages follow the SOV arrangement, while English follows the SVO arrangement. This similarity makes learning Japanese significantly easier for speakers of Indian languages compared to learning from English or other SVO languages. The United States Government classifies Japanese as a [Category 5](https://langfocus.com/language-features/what-is-the-easiest-language-to-learn-for-english-speakers/) language—one of the most difficult languages to learn for English speakers.
 
-When our brain parses language, it implicitly tries to predit the next word. If the distribution of incoming words is similar to a distribution of a language that is already familiar to the learner then a significant amount of the knowledge can be reused.
+When our brain processes language, it implicitly tries to predict the next word. If the pattern of incoming words is similar to a language already familiar to the learner, a significant amount of existing knowledge can be reused.
 
-Here we shall see that not only the sentence structure is similar, but also many other literary vehicles carry over nicely from Japanese to other Indian languages and vice versa.
+As we'll explore, not only is the sentence structure similar between Japanese and Indian languages, but many other linguistic features transfer well between them.
 
-The purpose of this website is to help people watch [Japanese animation](https://en.wikipedia.org/wiki/Anime) without subtitles. It is not designed to be a supplement for a formal education.
+**Purpose:** This website is designed to help people watch [Japanese animation](https://en.wikipedia.org/wiki/Anime) without subtitles. It is not intended as a supplement to formal education.
 
-This is a living document and will be updated periodically.
+*This is a living document and will be updated periodically.*
 
-## How to learn Japanese?
+## How to Learn Japanese?
 
-In this guide, we shall draw parallels between Japanese and Indian languages and show equivalency in terms of word choice, sentence structure and manner of speaking.
+This guide draws parallels between Japanese and Indian languages, showing equivalencies in word choice, sentence structure, and manner of speaking.
 
-After the gramatical patterns have been acustomed to, all that remains is learning the equivalent words. We recommend installing a [dictionary](https://play.google.com/store/apps/details?id=jp.takoboto) on your smartphone and maintain a journal of the words learnt.
+Once you've become accustomed to the grammatical patterns, what remains is learning the equivalent vocabulary. We recommend installing a [dictionary app](https://play.google.com/store/apps/details?id=jp.takoboto) on your smartphone and maintaining a journal of words you've learned. The [Learn Japanese Adventure](https://www.learn-japanese-adventure.com/japanese-lessons.html) website was also heavily used in creating this guide.
 
-While reading this guide would prove invaluable for the process of assimilating the Japanese language, it is by no means a substitute for practice. We encourage the reader to watch anime **without subtitles**, as otherwise the brain focuses on the text and completely ignores the sounds. Here is an youtube video which further elaborates on this.
+While reading this guide will prove invaluable for assimilating the Japanese language, it is by no means a substitute for practice. We strongly encourage you to watch anime **without subtitles**—when subtitles are present, the brain focuses on the text and completely ignores the audio. [Here is a YouTube video](URL_NEEDED) that further elaborates on this approach.
+
+**Key recommendations:**
+- Use a smartphone dictionary for quick lookups
+- Keep a vocabulary journal
+- Watch anime without subtitles from the beginning
+- Focus on listening rather than reading
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/J_EQDtpYSNM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-## Where should I start?
+## Where Should I Start?
 
-Any anime which is slow placed is a good place to start as characters in action packed anime speak too quickly. Here is an youtube video which elaborates on this.
+Any anime with a slower pace is a good place to start, as characters in action-packed anime speak too quickly for beginners. This YouTube video elaborates on choosing appropriate anime for language learning:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/YbcceTdyoQs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Here are some recommendations of good starter anime where the characters speak *relatively* slowly.
+Here are some recommended starter anime where characters speak *relatively* slowly:
 
-* [Karakai Jouzu no Takagi-san](https://myanimelist.net/anime/35860/Karakai_Jouzu_no_Takagi-san)
-* [Nichijou](https://myanimelist.net/anime/10165/Nichijou)
-* [Sen to Chihiro no Kamikakushi](https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi)
-* [Kimi no Na wa](https://myanimelist.net/anime/32281/Kimi_no_Na_wa)
-* [Tenki no Ko](https://myanimelist.net/anime/38826/Tenki_no_Ko)
-* [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan)
-* [Koe no Katachi](https://myanimelist.net/anime/28851/Koe_no_Katachi)
+**Slice of Life & Drama:**
+* [Karakai Jouzu no Takagi-san](https://myanimelist.net/anime/35860/Karakai_Jouzu_no_Takagi-san) - School comedy with clear dialogue
+* [Himouto! Umaru-chan](https://myanimelist.net/anime/28825/Himouto_Umaru-chan) - Daily life comedy
 
-## Contributors wanted
+**Movies (Great for beginners):**
+* [Sen to Chihiro no Kamikakushi](https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi) - Spirited Away
+* [Kimi no Na wa](https://myanimelist.net/anime/32281/Kimi_no_Na_wa) - Your Name
+* [Tenki no Ko](https://myanimelist.net/anime/38826/Tenki_no_Ko) - Weathering with You
+* [Koe no Katachi](https://myanimelist.net/anime/28851/Koe_no_Katachi) - A Silent Voice
 
-The plan is to support most, if not, all major Indian languages. For that we need volunteers who can add their languages and input.
+**Comedy (Note: Can be fast-paced but worth it):**
+* [Nichijou](https://myanimelist.net/anime/10165/Nichijou) - Absurd daily life comedy
 
-We also need proofreaders to validate all translations and training material.
+**Pro tip:** Start with movies as they often have clearer pronunciation and more standard Japanese compared to TV series.
 
-The site is powered by [Hugo](https://gohugo.io/) and the code is open sourced on [github](https://github.com/Ghost---Shadow/learn-japanese-from-indian-languages).
+## Contributors Wanted
+
+Our goal is to support most, if not all, major Indian languages. To achieve this, we need volunteers who can contribute content in their native languages.
+
+**We're looking for:**
+- **Language contributors:** Native speakers who can add translations and examples in their languages
+- **Proofreaders:** Experts who can validate translations and training materials for accuracy
+- **Content creators:** People who can help expand lessons and explanations
+
+**How to contribute:**
+The site is powered by [Hugo](https://gohugo.io/) and the code is open source on [GitHub](https://github.com/Ghost---Shadow/learn-japanese-from-indian-languages). You can contribute by:
+- Submitting pull requests with new content
+- Reporting issues or suggesting improvements
+- Helping with translations and language-specific examples
+
+Whether you're fluent in Japanese, an expert in Indian languages, or simply passionate about language learning, your contribution can help make Japanese more accessible to millions of Indian language speakers.
+
+**Get involved:** Check out our [GitHub repository](https://github.com/Ghost---Shadow/learn-japanese-from-indian-languages) to get started!
