@@ -25,4 +25,4 @@ Words are punctuated with special words called particles. These decide the inter
 
 So far we have represented Japanese text with English characters. This representation is called [Romaji](https://en.wikipedia.org/wiki/Romanization_of_Japanese).
 
-Japanese has three character sets. [Hiragana](https://en.wikipedia.org/wiki/Hiragana), [Katakana](https://en.wikipedia.org/wiki/Katakana) and [Kanji](https://en.wikipedia.org/wiki/Kanji). Hiragana is the most common character set used to represent Japanese words. Katakana is usually used to represent borrowed English words and Kanji literally means borrowed from Chinese. All Kanji characters are Chinese characters.
+Japanese has three character sets: [Hiragana](https://en.wikipedia.org/wiki/Hiragana), [Katakana](https://en.wikipedia.org/wiki/Katakana) and [Kanji](https://en.wikipedia.org/wiki/Kanji). Hiragana is the most common character set used to represent Japanese words. Katakana is usually used to represent borrowed words (not just from English, but from various foreign languages). Kanji literally means "Chinese characters" - these are logographic characters borrowed and adapted from Chinese writing.
