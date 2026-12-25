@@ -3,7 +3,7 @@ title: "wa and ga"
 description: "Understanding the difference between wa and ga particles"
 lead: "Master the most confusing particles in Japanese"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2020-10-06T08:49:31+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
@@ -11,6 +11,11 @@ menu:
     parent: "particles"
 weight: 202
 toc: true
+sources:
+  - slug: "japanese-particles-wa-ga"
+    title: "Particles wa and ga"
+  - slug: "japanese-particle-ga"
+    title: "Particle ga for introductions"
 ---
 
 ## The Core Difference
@@ -28,14 +33,14 @@ Think of `wa` as saying "Speaking of..." and `ga` as highlighting "THIS is the o
 
 <pre class="word-highlighter">
 English:  #1{This} #2{cat} #3{is} #4{cute}
-Japanese: #1{Kono} #2{neko} #3{wa} #4{kawaii} #5{desu}
-Hindi:    #1{Ye} #2{billi} #4{pyari} #5{hai}
-Bengali:  #1{Ei} #2{beral} #3{ta} #4{sundor}
+Japanese: #1{Kono} #2{neko} #5{wa} #4{kawaii} #3{desu}
+Hindi:    #1{Ye} #2{billi} #4{pyari} #3{hai}
+Bengali:  #1{Ei} #2{beral}#5{-ta} #4{sundor}
 </pre>
 
 <pre class="word-highlighter">
 English:  #1{Cats} #2{are} #3{cute}
-Japanese: #1{Neko} #2{wa} #3{kawaii} #4{desu}
+Japanese: #1{Neko} #4{wa} #3{kawaii} #2{desu}
 Hindi:    #1{Billiyan} #3{pyari} #2{hoti hain}
 Bengali:  #1{Beral} #3{sundor} #2{hoy}
 </pre>
@@ -45,9 +50,9 @@ Bengali:  #1{Beral} #3{sundor} #2{hoy}
 Use `wa` when you're introducing a topic or making a general statement about something:
 
 <pre class="word-highlighter">
-English:  #1{I} #2{am} #3{a student}
-Japanese: #1{Watashi} #2{wa} #3{gakusei} #4{desu}
-Hindi:    #1{Main} #3{chhaatra} #4{hun}
+English:  #1{I} #2{am} a #3{student}
+Japanese: #1{Watashi} #5{wa} #3{gakusei} #2{desu}
+Hindi:    #1{Main} #3{chhaatra} #2{hoon}
 Bengali:  #1{Ami} #3{chhaatro}
 </pre>
 
@@ -69,10 +74,12 @@ Bengali:  #1{Ke} #2{esechhe}? - #3{Ravi} #4{esechhe}
 The same sentence can use either `wa` or `ga` with different meanings:
 
 <pre class="word-highlighter">
-Topic:    #1{Ravi} #2{wa} #3{kimashita} (Speaking of Ravi, he came)
-Subject:  #1{Ravi} #2{ga} #3{kimashita} (It was Ravi who came)
-Hindi:    #1{Ravi} #3{aaya} (context determines meaning)
-Bengali:  #1{Ravi} #3{esechhe} (context determines meaning)
+J (topic):   #1{Ravi} #2{wa} #3{kimashita}      (Speaking of Ravi, he came)
+J (subject): #1{Ravi} #4{ga} #3{kimashita}      (It was Ravi who came)
+H (topic):   #1{Ravi} #2{to} #3{aaya}
+H (subject): #1{Ravi} #4{hi} #3{aaya}
+B (topic):   #1{Ravi} #2{to} #3{esechhe}
+B (subject): #1{Ravi}#4{-i} #3{esechhe}
 </pre>
 
 ## Common Patterns
@@ -83,10 +90,10 @@ Bengali:  #1{Ravi} #3{esechhe} (context determines meaning)
 - **Already mentioned**: Use `wa` for known topics
 
 <pre class="word-highlighter">
-Japanese: #1{Inu} #2{ga} #3{imasu}. #4{Sono} #5{inu} #6{wa} #7{kuroi} #8{desu}.
-English:  #1{There is} #2{a dog}. #3{That} #4{dog} #5{is} #6{black}.
-Hindi:    #1{Ek} #2{kutta} #3{hai}. #4{Vah} #5{kutta} #6{kaala} #7{hai}.
-Bengali:  #1{Ekta} #2{kukur} #3{ache}. #4{Oi} #5{kukur}-ta #6{kalo}.
+Japanese: #1{Inu} ga #2{imasu}. #3{Sono} #4{inu} wa #5{kuroi} #6{desu}.
+English:  #2{There is} a #1{dog}. #3{That} #4{dog} #6{is} #5{black}.
+Hindi:    #1{Ek kutta} #2{hai}. #3{Vah} #4{kutta} #5{kaala} #6{hai}.
+Bengali:  #1{Ekta kukur} #2{ache}. #3{Oi} #4{kukur}-ta #5{kalo}.
 </pre>
 
 ### Questions and Answers
@@ -94,9 +101,18 @@ Bengali:  #1{Ekta} #2{kukur} #3{ache}. #4{Oi} #5{kukur}-ta #6{kalo}.
 Questions often use `ga`, answers can use either:
 
 <pre class="word-highlighter">
-Q: #1{Nani} #2{ga} #3{suki} #4{desu} #5{ka}? (What do you like?)
-A: #1{Ringo} #2{ga} #3{suki} #4{desu} (I like apples - emphasis on apples)
-A: #1{Ringo} #2{wa} #3{suki} #4{desu} (Speaking of apples, I like them)
+J (question): #1{Nani} #2{ga} #3{suki} #4{desu} #5{ka}?
+English:      #1{What} do you #3{like}#5{?}
+Hindi:        Aapko #1{kya} #3{pasand} #4{hai}#5{?}
+Bengali:      Apnar #1{ki} #3{pochhondo}#5{?}
+
+J (answer):   #6{Ringo} #2{ga} #3{suki} #4{desu}       (apples are what I like)
+Hindi:        Mujhe #6{seb} #2{hi} #3{pasand} #4{hai}
+Bengali:      Amar #6{apel}#2{-i} #3{pochhondo}
+
+J (answer):   #6{Ringo} #7{wa} #3{suki} #4{desu}       (as for apples, I like them)
+Hindi:        #6{Seb} #7{to} mujhe #3{pasand} #4{hai}
+Bengali:      #6{Apel} #7{to} amar #3{pochhondo}
 </pre>
 
 ## Memory Tricks for Indian Language Speakers
@@ -128,10 +144,10 @@ Sometimes `ga` appears at the end of sentences, but this is different from the s
 `ga` at the end makes statements softer and less direct, similar to "but..." or "though..." in English:
 
 <pre class="word-highlighter">
-Japanese: #1{Oishii} #2{desu} #3{ga}... (It's delicious, but...)
-English:  #1{It's} #2{delicious}, #3{but}...
-Hindi:    #1{Yah} #2{swadisht} #3{hai}, #4{lekin}...
-Bengali:  #1{Eta} #2{shushadu}, #3{kintu}...
+Japanese: #1{Oishii} #2{desu} #3{ga}...
+English:  #4{It}#2{'s} #1{delicious}, #3{but}...
+Hindi:    #4{Yeh} #1{swadisht} #2{hai}, #3{lekin}...
+Bengali:  #4{Eta} #1{shushadu}, #3{kintu}...
 </pre>
 
 ### Expressing Hesitation or Politeness
@@ -139,10 +155,10 @@ Bengali:  #1{Eta} #2{shushadu}, #3{kintu}...
 It can show you're being humble or hesitant about your opinion:
 
 <pre class="word-highlighter">
-Japanese: #1{Watashi} #2{wa} #3{gakusei} #4{desu} #5{ga}... (I'm a student, but...)
-English:  #1{I'm} #2{a} #3{student}, #4{but}...
-Hindi:    #1{Main} #2{chhaatra} #3{hun}, #4{lekin}...
-Bengali:  #1{Ami} #2{chhaatro}, #3{kintu}...
+Japanese: #1{Watashi} wa #2{gakusei} #3{desu} #4{ga}...
+English:  #1{I}#3{'m} a #2{student}, #4{but}...
+Hindi:    #1{Main} #2{chhaatra} #3{hoon}, #4{lekin}...
+Bengali:  #1{Ami} #2{chhaatro}, #4{kintu}...
 </pre>
 
 This is very common in polite conversation when Japanese speakers want to avoid sounding too assertive.
@@ -152,8 +168,19 @@ This is very common in polite conversation when Japanese speakers want to avoid 
 Don't confuse sentence-final `ga` with the question particle `ka`. While they can sometimes appear in similar positions, they serve completely different functions:
 
 <pre class="word-highlighter">
-Question: #1{Oishii} #2{desu} #3{ka}? (Is it delicious?)
-Softening: #1{Oishii} #2{desu} #3{ga}... (It's delicious, but...)
+Question:  #1{Oishii} #2{desu} #3{ka}?      (Is it delicious?)
+Softening: #1{Oishii} #2{desu} #4{ga}...    (It's delicious, but...)
 </pre>
 
 The particle `ka` will be discussed in a [later chapter](../ka_and_ne/).
+
+### Opening a request
+
+`ga` can also simply lead into the next sentence, with no sense of "but".
+
+<pre class="word-highlighter">
+English:  #1{Excuse me}, I #2{have a question}
+Japanese: #1{Sumimasen} #3{ga}, #2{shitsumon ga arimasu}
+Hindi:    #1{Maaf kijiye}, #2{ek sawaal hai}
+Bengali:  #1{Maaf korben}, #2{ekta proshno achhe}
+</pre>

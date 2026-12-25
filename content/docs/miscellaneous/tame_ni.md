@@ -3,7 +3,7 @@ title: "tame ni"
 description: "Purpose and reason with tame ni, and so that with you ni."
 lead: "For the sake of"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2026-12-26T00:00:00+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
@@ -11,6 +11,9 @@ menu:
     parent: "miscellaneous"
 weight: 404
 toc: true
+sources:
+  - slug: "japanese-grammar-tame"
+    title: "tame: benefit and purpose"
 ---
 
 `tame ni` means "for" or "in order to". It is the Japanese `ke liye` (Hindi) and `jonno` (Bengali). Use it after a verb in dictionary form, or after a noun with `no`.
@@ -18,18 +21,18 @@ toc: true
 ## Purpose
 
 <pre class="word-highlighter">
-English:  I #3{study} #2{in order to} #4{go to} #1{Japan}
+English:  #5{I} #3{study} #2{in order to} #4{go} to #1{Japan}
 Japanese: #1{Nihon} e #4{iku} #2{tame ni} #3{benkyou shimasu}
-Hindi:    Main #1{Japan} #4{jaane} #2{ke liye} #3{padhta hoon}
-Bengali:  Ami #1{Japan} #4{jaowar} #2{jonno} #3{porashona kori}
+Hindi:    #5{Main} #1{Japan} #4{jaane} #2{ke liye} #3{padhta hoon}
+Bengali:  #5{Ami} #1{Japan} #4{jaowar} #2{jonno} #3{porashona kori}
 </pre>
 
 ## For someone
 
 <pre class="word-highlighter">
-English:  #1{This} is #3{for} #2{you}
-Japanese: #1{Kore} wa #2{anata} #3{no tame} desu
-Hindi:    #1{Yeh} #2{aapke} #3{liye} hai
+English:  #1{This} #4{is} #3{for} #2{you}
+Japanese: #1{Kore} wa #2{anata} #3{no tame} #4{desu}
+Hindi:    #1{Yeh} #2{aap}#3{ke liye} #4{hai}
 Bengali:  #1{Eta} #2{apnar} #3{jonno}
 </pre>
 

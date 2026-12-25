@@ -1,4 +1,10 @@
 [[docs]]
+  name = "Basics"
+  weight = 50
+  identifier = "basics"
+  pageRef = "/docs/basics"
+
+[[docs]]
   name = "Keigo"
   weight = 100
   identifier = "keigo"
@@ -15,6 +21,12 @@
   weight = 300
   identifier = "verbs"
   pageRef = "/docs/verbs"
+
+[[docs]]
+  name = "Expressions"
+  weight = 350
+  identifier = "expressions"
+  pageRef = "/docs/expressions"
 
 [[docs]]
   name = "Miscellaneous"

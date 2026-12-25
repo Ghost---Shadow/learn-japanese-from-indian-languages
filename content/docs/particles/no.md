@@ -1,7 +1,7 @@
 ---
 title: "no"
 description: "The possessive and descriptive particle no, and its use at the end of a sentence."
-lead: "Think *of* but backwards"
+lead: "Think <em>of</em> but backwards"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
 draft: false
@@ -11,6 +11,9 @@ menu:
     parent: "particles"
 weight: 201
 toc: true
+sources:
+  - slug: "japanese-nouns-2"
+    title: "Nouns and the particle no"
 ---
 
 ## In mid sentence
@@ -67,6 +70,6 @@ When `no` appears at the end of a sentence, it completely changes function. Inst
 <pre class="word-highlighter">
 English:  You #4{haven't} #3{eaten} #1{yet}, #5{right}? #6{That's why} you're #8{not} feeling #7{energetic}.
 Japanese: #1{Mada} #3{tabe}#4{te nai} #5{no}? #6{Dakara} #7{genki} #8{ja nai} #5{no}.
-Hindi:    #1{Abhi tak} #3{khana nahi} #3{khaya} #5{na}? #6{Isliye} #7{josh} #8{nahi hai}.
+Hindi:    #1{Abhi tak} #3{khana} #4{nahi} #3{khaya} #5{na}? #6{Isliye} #7{josh} #8{nahi hai}.
 Bengali:  #1{Ekhono} #3{khao} #4{ni} #5{to}? #6{Tai} #7{sokti} #8{nei}.
 </pre>

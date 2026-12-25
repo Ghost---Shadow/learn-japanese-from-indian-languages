@@ -11,6 +11,9 @@ menu:
     parent: "particles"
 weight: 200
 toc: true
+sources:
+  - slug: "japanese-particles"
+    title: "Particles"
 ---
 
 ## Why particles

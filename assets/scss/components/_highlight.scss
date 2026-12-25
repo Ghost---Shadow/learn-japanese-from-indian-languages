@@ -1,41 +1,16 @@
-.word-highlighter-1 {
-  color: #03a9f4 !important;
+// One distinct colour per matched word. Keep examples within these eight.
+
+$word-colors-light: #0277bd, #2e7d32, #8e24aa, #d32f2f, #e65100, #6d4c41, #c2185b, #00838f;
+$word-colors-dark: #4fc3f7, #aed581, #ce93d8, #ff8a80, #ffb74d, #bcaaa4, #f48fb1, #4dd0e1;
+
+@each $color in $word-colors-light {
+  .word-highlighter-#{index($word-colors-light, $color)} {
+    color: $color !important;
+  }
 }
 
-.word-highlighter-2 {
-  color: #009688 !important;
-}
-
-.word-highlighter-3 {
-  color: #9c27b0 !important;
-}
-
-.word-highlighter-4 {
-  color: #f44336 !important;
-}
-
-.word-highlighter-5 {
-  color: #3f51b5 !important;
-}
-
-// Dark mode
-
-body.dark .word-highlighter-1 {
-  color: #03a9f4 !important;
-}
-
-body.dark .word-highlighter-2 {
-  color: #8bc34a !important;
-}
-
-body.dark .word-highlighter-3 {
-  color: #ffc107 !important;
-}
-
-body.dark .word-highlighter-4 {
-  color: #f44336 !important;
-}
-
-body.dark .word-highlighter-5 {
-  color: #cddc39 !important;
+@each $color in $word-colors-dark {
+  body.dark .word-highlighter-#{index($word-colors-dark, $color)} {
+    color: $color !important;
+  }
 }

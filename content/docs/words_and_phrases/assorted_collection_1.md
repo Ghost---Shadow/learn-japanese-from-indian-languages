@@ -3,7 +3,7 @@ title: "Assorted collection: Part 1"
 description: "Set phrases and words that are easier to explain through Hindi and Bengali than through English."
 lead: "Words worth knowing"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2026-12-26T00:00:00+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:

@@ -25,3 +25,19 @@ p {
   text-align: justify;
   text-justify: inter-word;
 }
+
+.source-lessons {
+  margin-top: 2.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 0.25rem solid $primary;
+  background: rgba($primary, 0.06);
+
+  p {
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+  }
+
+  ul {
+    margin-bottom: 0;
+  }
+}

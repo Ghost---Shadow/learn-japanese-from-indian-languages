@@ -13,6 +13,7 @@
     <h1>{{ .Title }}</h1>
     <p class="lead">{{ .Params.lead | safeHTML }}</p>
     {{ partial "headline-hash.html" .Content }}
+    {{ partial "source-lessons.html" . }}
     {{ if not .IsHome }}{{ partial "docs-navigation.html" . }}{{ end }}
   </main>
 </div>

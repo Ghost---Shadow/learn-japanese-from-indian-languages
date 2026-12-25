@@ -1,9 +1,9 @@
 ---
 title: "sou and you"
 description: "Saying it seems, it looks like and I heard that with sou desu and you desu."
-lead: "Think *it seems* in English"
+lead: "Think <em>it seems</em> in English"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2020-10-06T08:49:31+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
@@ -11,6 +11,13 @@ menu:
    parent: "particles"
 weight: 207
 toc: true
+sources:
+  - slug: "japanese-expression-sou-desu"
+    title: "sou desu (appearance)"
+  - slug: "japanese-expression-hearsay"
+    title: "sou desu (hearsay)"
+  - slug: "japanese-expression-you-desu"
+    title: "you desu"
 ---
 
 ## sou desu
@@ -25,28 +32,28 @@ toc: true
 | I heard that (hearsay)       | furu sou (plain form)  | samui sou (plain form) | genki da sou (add `da`) |
 
 <pre class="word-highlighter">
-English:  #1{From} #2{now}, it #3{will get} #7{cold}, #5{it seems}
-Japanese: #2{Ima} #1{kara} #7{samu}ku#3{nari} #5{sou desu}
-Hindi:    #2{Ab} #1{se} #7{sardi} #3{hogi}, #5{lagta hai}
-Bengali:  #2{Ekhon} #1{theke} #7{thanda} #3{hobe}, #5{mone hocche}
+English:  #1{From} #2{now}, it #3{will get} #4{cold}, #5{it seems}
+Japanese: #2{Ima} #1{kara} #4{samu}ku #3{nari} #5{sou desu}
+Hindi:    #2{Ab} #1{se} #4{thand} #3{badhegi}, #5{lagta hai}
+Bengali:  #2{Ekhon} #1{theke} #4{thanda} #3{porbe}, #5{mone hocche}
 </pre>
 
 *Context: Looking at dark clouds in the sky and making a prediction based on visual evidence.*
 
 <pre class="word-highlighter">
-English:  #1{That's right, isn't it}
-Japanese: #1{Sou desu ne}
-Hindi:    #1{Haan, sahi hai na}
-Bengali:  #1{Haan, thik tai}
+English:  #1{That's} #2{so}, #3{isn't it}
+Japanese: #1{Sou} #2{desu} #3{ne}
+Hindi:    #1{Aisa} #2{hai} #3{na}
+Bengali:  #1{Tai} #3{na}
 </pre>
 
 *Context: Agreeing with someone. Here `sou` is a different word meaning "so/that way", not the "it seems" ending.*
 
 <pre class="word-highlighter">
-English:  #1{Is that so}?
-Japanese: #1{Sou desu ka}?
-Hindi:    #1{Accha, aisa hai}?
-Bengali:  #1{Tai naki}?
+English:  #2{Is} #1{that so}#3{?}
+Japanese: #1{Sou} #2{desu} #3{ka}?
+Hindi:    #1{Aisa} #2{hai} #3{kya}?
+Bengali:  #1{Tai} #3{naki}?
 </pre>
 
 *Context: Expressing surprise or seeking confirmation about something you just heard.*
@@ -74,3 +81,34 @@ Bengali:      #1{Bristi} #2{hoyechilo}, #3{mone hocche}
 
 **Indian Language Connection**:
 Both forms work similarly to Hindi "lagta hai" and Bengali "mone hocche", but Japanese distinguishes between visual appearance (sou) and logical inference (you). This is similar to how Hindi sometimes uses "dekhke lagta hai" (appears visually) vs "lagta hai" (seems logically).
+
+## Saying where you heard it
+
+Name the source with `ni yoru to` (according to).
+
+<pre class="word-highlighter">
+English:  #2{According to} the #1{news}, it will #3{snow}
+Japanese: #1{Nyuusu} #2{ni yoru to}, #3{yuki ga furu} #4{sou desu}
+Hindi:    #1{Khabar} #2{ke mutabik} #3{barf giregi}
+Bengali:  #1{Khobor} #2{onujayee} #3{borof porbe}
+</pre>
+
+## you na and you ni (like)
+
+`you na` describes a noun and `you ni` describes a verb. Both are `jaisa` in Hindi and `moto` in Bengali.
+
+<pre class="word-highlighter">
+English:  a #3{girl} #2{like} a #1{flower}
+Japanese: #1{hana} no #2{you na} #3{onna no ko}
+Hindi:    #1{phool} #2{jaisi} #3{ladki}
+Bengali:  #1{phuler} #2{moto} #3{meye}
+</pre>
+
+<pre class="word-highlighter">
+English:  #1{He} #4{runs} #3{like} the #2{wind}
+Japanese: #1{Kare} wa #2{kaze} no #3{you ni} #4{hashirimasu}
+Hindi:    #1{Woh} #2{hawa} #3{ki tarah} #4{daudta hai}
+Bengali:  #1{O} #2{haowar} #3{moto} #4{dourai}
+</pre>
+
+`doumo` is often added before `you desu` to mean "it somehow seems": `doumo kaze no you desu` (I seem to have a cold).

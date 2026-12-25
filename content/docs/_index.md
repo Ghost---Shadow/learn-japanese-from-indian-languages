@@ -7,3 +7,8 @@ lastmod: 2020-10-06T08:48:23+00:00
 draft: false
 images: []
 ---
+
+Many topics here follow the basic and intermediate lessons on [Learn Japanese Adventure](https://www.learn-japanese-adventure.com/japanese-lessons.html), a good place to read more. Chapters with a matching lesson link to it. The explanations and examples on this site are our own, told through Hindi and Bengali.
+
+- [Basic Japanese lessons](https://www.learn-japanese-adventure.com/japanese-lessons.html)
+- [Intermediate Japanese lessons](https://www.learn-japanese-adventure.com/learn-japanese-online.html)

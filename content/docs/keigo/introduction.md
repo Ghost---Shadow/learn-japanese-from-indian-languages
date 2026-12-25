@@ -11,6 +11,9 @@ menu:
     parent: "keigo"
 weight: 101
 toc: true
+sources:
+  - slug: "japanese-verbs"
+    title: "Verbs: polite and plain forms"
 ---
 
 ## Introduction
@@ -26,10 +29,10 @@ Hindi and Bengali have three levels of address (`aap`/`tum`/`tu` and `apni`/`tum
 We will dedicate an entire chapter to verbs, but for now we demonstrate with the word `taberu` by converting it into the `masu` form.
 
 <pre class="word-highlighter">
-English:  [you] #1{eat}
-Japanese: [anata wa] #1{tabe}#2{masu}
-Hindi:    [aap] #1{kha}#2{te hain}
-Bengali:  [apni] #1{kha}#2{n}
+English:  [#1{you}] #2{eat}
+Japanese: [#1{anata} wa] #2{tabe}#3{masu}
+Hindi:    [#1{aap}] #2{kha}#3{te hain}
+Bengali:  [#1{apni}] #2{kha}#3{n}
 </pre>
 
 Here is an equivalency matrix for verbs:
@@ -47,10 +50,10 @@ In Japanese, certain suffixes are used after names to show respect. These are an
 Let us take an example:
 
 <pre class="word-highlighter">
-English:  #1{Mr.} #2{Tanaka}, are you #3{ok}?
-Japanese: #2{Tanaka}-#1{san}, #3{daijoubu} #4{desu} #5{ka}?
-Hindi:    #2{Tanaka}-#1{ji}, #3{sab thik} #4{hai} #5{kya}?
-Bengali:  #2{Tanaka}-#1{da}, #3{sob thik} #4{ache} #5{ki}?
+English:  #1{Mr.} #2{Tanaka}, #5{are} you #3{ok}#4{?}
+Japanese: #2{Tanaka}-#1{san}, #3{daijoubu} #5{desu} #4{ka}?
+Hindi:    #2{Tanaka}-#1{ji}, sab #3{theek} #5{hai} #4{kya}?
+Bengali:  #2{Tanaka}-#1{da}, sob #3{thik} #5{ache} #4{ki}?
 </pre>
 
 Here is a table of commonly used suffixes and their equivalents in other languages:
@@ -96,16 +99,16 @@ In Hindi and Bengali, politeness mostly follows the person you are talking **abo
 Let us imagine a scenario where you are asking your senior if he has eaten, while informing him that your junior has already eaten.
 
 <pre class="word-highlighter">
-English:            #1{Senior}, have you #2{eaten}?         #3{Junior} has #4{already} #2{eaten}.
+English:     #1{Senior}, have #6{you} #2{eaten}#5{?}                 #3{Junior} has #4{already} #2{eaten}.
 
-Japanese (correct): #1{Senpai}, #2{tabemashita} ka?         #3{Kouhai} wa #4{mou} #2{tabemashita}.
-Japanese (wrong):   #1{Senpai}, #2{tabemashita} ka?         #3{Kouhai} wa #4{mou} #5{tabeta}.
+J (correct): #1{Senpai}, #2{tabe}#7{mashita} #5{ka}?              #3{Kouhai} wa #4{mou} #2{tabe}#7{mashita}.
+J (wrong):   #1{Senpai}, #2{tabe}#7{mashita} #5{ka}?              #3{Kouhai} wa #4{mou} #2{tabe}#8{ta}.
 
-Hindi (correct):    #1{Bhaiya}, aap ne #2{kha liya} kya?    #3{Chhote} ne #4{pehle hi} #2{kha liya}.
-Hindi (wrong):      #1{Bhaiya}, aap ne #2{kha liya} kya?    #3{Chhote} #5{ji} ne #4{pehle hi} #2{kha liya}.
+H (correct): #1{Bhaiya}, #6{aap} ne #2{kha liya} #5{kya}?        #3{Chhote} ne #4{pehle hi} #2{kha liya}.
+H (wrong):   #1{Bhaiya}, #6{aap} ne #2{kha liya} #5{kya}?        #3{Chhote} #8{ji} ne #4{pehle hi} #2{kha liya}.
 
-Bengali (correct):  #1{Dada}, apni #2{kheyechen} ki?        #3{Bhai} #4{age-i} #2{kheyeche}.
-Bengali (wrong):    #1{Dada}, apni #2{kheyechen} ki?        #3{Bhai} #4{age-i} #5{kheyechen}.
+B (correct): #1{Dada}, #6{apni} #2{kheye}#7{chen} #5{ki}?          #3{Bhai} #4{age-i} #2{kheye}#7{che}.
+B (wrong):   #1{Dada}, #6{apni} #2{kheye}#7{chen} #5{ki}?          #3{Bhai} #4{age-i} #2{kheye}#8{chen}.
 </pre>
 
 Since you are talking to your senior, every Japanese sentence stays in the polite form, even the one about your junior. In Hindi and Bengali you would instead drop the honorific for the junior.

@@ -1,0 +1,10 @@
+{{ with .Params.sources }}
+<aside class="source-lessons">
+  <p>Same topic on Learn Japanese Adventure:</p>
+  <ul>
+    {{- range . }}
+    <li><a href="https://www.learn-japanese-adventure.com/{{ .slug }}.html">{{ .title }}</a></li>
+    {{- end }}
+  </ul>
+</aside>
+{{ end }}

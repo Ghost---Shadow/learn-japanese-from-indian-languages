@@ -3,14 +3,19 @@ title: "Verb conjugation"
 description: "Tense, negation, potential, passive, causative, imperative and volitional forms of Japanese verbs."
 lead: "Different forms of verbs"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2020-10-06T08:49:31+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
   docs:
     parent: "verbs"
-weight: 302
+weight: 303
 toc: true
+sources:
+  - slug: "japanese-verbs-2"
+    title: "Verb forms"
+  - slug: "potential-form"
+    title: "Potential form"
 ---
 
 This page is the summary of the [wikipedia article](https://en.wikipedia.org/wiki/Japanese_verb_conjugation) on the same topic.
@@ -70,11 +75,11 @@ The `-te` form is covered in detail in [its own chapter](../te/).
 The potential is used to express that one has the [ability](https://japanese.stackexchange.com/a/33063/41336) to do something.
 
 <pre class="word-highlighter">
-English(wiki): I #3{can read} #1{Japanese}
-English(alt):  #1{Japanese} #2{is} #3{readable} by me.
-Japanese:      #1{nihongo} #2{ga} #3{yomeru}
-Hindi:         #1{japani} #3{padh sakta hoon}
-Bengali:       #1{japani} #3{porte pari}
+E (wiki): I #3{can} #2{read} #1{Japanese}
+E (alt):  #1{Japanese} is #2{read}#3{able} by me.
+Japanese: #1{Nihongo} ga #2{yom}#3{eru}
+Hindi:    #1{Japani} #2{padh} #3{sakta hoon}
+Bengali:  #1{Japani} #2{porte} #3{pari}
 </pre>
 
 It can also be used to ask for things, e.g. `koohii kaeru?`: "Can (you) buy (some) coffee?"
@@ -84,10 +89,10 @@ It can also be used to ask for things, e.g. `koohii kaeru?`: "Can (you) buy (som
 `-u` becomes `-areru`, and `-ru` becomes `-rareru`.
 
 <pre class="word-highlighter">
-English:  #1{This} #2{TV} #3{was} #7{made by} #4{Toshiba}
-Japanese: #1{kono} #2{terebi} #3{wa} #4{Toshiba} #5{ni yotte} #7{tsukurareta}
-Hindi:    #1{yeh} #2{TV} #4{Toshiba} #5{ke dwara} #7{banaya gaya hai}
-Bengali:  #1{ei} #2{TV} #3{ta} #4{Toshiba}#5{r dara} #7{banano hoyechhilo}
+English:  #1{This} #2{TV} was #3{made} #5{by} #4{Toshiba}
+Japanese: #1{Kono} #2{terebi} wa #4{Toshiba} #5{ni yotte} #3{tsukurareta}
+Hindi:    #1{Yeh} #2{TV} #4{Toshiba} #5{ke dwara} #3{banaya gaya hai}
+Bengali:  #1{Ei} #2{TV}-ta #4{Toshiba}#5{r dara} #3{banano hoyechhilo}
 </pre>
 
 ## Causative
@@ -97,10 +102,10 @@ Bengali:  #1{ei} #2{TV} #3{ta} #4{Toshiba}#5{r dara} #7{banano hoyechhilo}
 This is to inform if someone is letting or making someone do something.
 
 <pre class="word-highlighter">
-English:  (I) #2{make} (him) do #1{homework}
-Japanese: #1{shukudai} o #2{saseru}
-Hindi:    #1{homework} #2{karwaunga}
-Bengali:  #1{porashona} #2{korabo}
+English:  (I) #2{make} (him) #3{do} his #1{homework}
+Japanese: #1{Shukudai} wo #3{sa}#2{seru}
+Hindi:    #1{Homework} #3{kar}#2{waunga}
+Bengali:  #1{Porashona} #3{kor}#2{abo}
 </pre>
 
 <pre class="word-highlighter">
@@ -123,10 +128,10 @@ Bengali(alt): #1{mor}#2{le} #3{mor}#4{uk}
 ## Causative passive
 
 <pre class="word-highlighter">
-English:  (I) #2{was made to} #1{buy} (something)
-Japanese: #1{kawa}#2{serare}#3{ta}
-Hindi:    mujhse #1{kharid}#2{waya} #3{gaya}
-Bengali:  amake diye #1{kin}#2{ono} #3{hoyechhilo}
+English:  (I) #3{was} #2{made to} #1{buy} (something)
+Japanese: #1{Kawa}#2{serare}#3{ta}
+Hindi:    Mujhse #1{kharid}#2{waya} #3{gaya}
+Bengali:  Amake diye #1{kin}#2{ono} #3{hoyechhilo}
 </pre>
 
 ## Conditional
@@ -160,4 +165,22 @@ English:  #2{Let's} #1{eat}
 Japanese: #1{tabe}#2{you}
 Hindi:    #2{chalo} #1{khayein}
 Bengali:  #2{cholo} #1{khai}
+</pre>
+
+## dekiru
+
+`dekiru` (can) can follow a noun, or a verb with `koto ga`.
+
+<pre class="word-highlighter">
+English:  #1{I} #3{can} speak #2{Japanese}
+Japanese: #1{Watashi} wa #2{Nihongo} ga #3{dekimasu}
+Hindi:    #1{Mujhe} #2{Japanese} #3{aati hai}
+Bengali:  #1{Ami} #2{Japanese} #3{pari}
+</pre>
+
+<pre class="word-highlighter">
+English:  #1{I} #3{can} #2{swim}
+Japanese: #1{Watashi} wa #2{oyogu koto} ga #3{dekimasu}
+Hindi:    #1{Main} #2{tair} #3{sakta hoon}
+Bengali:  #1{Ami} #2{saatar katte} #3{pari}
 </pre>

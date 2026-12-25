@@ -3,14 +3,19 @@ title: "naru"
 description: "Saying to become with naru."
 lead: "becoming"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2020-10-06T08:49:31+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
   docs:
     parent: "verbs"
-weight: 306
+weight: 307
 toc: true
+sources:
+  - slug: "you-ni-naru"
+    title: "you ni naru"
+  - slug: "japanese-grammar-make-action"
+    title: "ku shimasu and ni shimasu"
 ---
 
 ## to become
@@ -28,15 +33,46 @@ Bengali:  #1{Thanda} #2{hoye jachhe}
 </pre>
 
 <pre class="word-highlighter">
-English:  I will #2{become} a #1{doctor}
+English:  #3{I} will #2{become} a #1{doctor}
 Japanese: #1{Isha} ni #2{naru}
-Hindi:    Main #1{doctor} #2{banunga}
-Bengali:  Ami #1{daktar} #2{hobo}
+Hindi:    #3{Main} #1{doctor} #2{banunga}
+Bengali:  #3{Ami} #1{daktar} #2{hobo}
 </pre>
 
 <pre class="word-highlighter">
-English:  I have #2{become} #1{well} again
+English:  #3{I} have #2{become} #1{well} #4{again}
 Japanese: #1{Genki} ni #2{natta}
-Hindi:    Main phir se #1{theek} #2{ho gaya}
-Bengali:  Ami abar #1{sustho} #2{hoye gechi}
+Hindi:    #3{Main} #4{phir se} #1{theek} #2{ho gaya}
+Bengali:  #3{Ami} #4{abar} #1{sustho} #2{hoye gechi}
+</pre>
+
+## you ni naru (come to do)
+
+For a change of habit or ability, use a verb followed by `you ni naru`. A potential form is very common here.
+
+<pre class="word-highlighter">
+English:  I have #3{become able to} #2{read} #1{kanji}
+Japanese: #1{Kanji} ga #2{yomeru} #3{you ni narimashita}
+Hindi:    Ab main #1{kanji} #2{padh} #3{paata hoon}
+Bengali:  Ekhon ami #1{kanji} #2{porte} #3{pari}
+</pre>
+
+## ku suru and ni suru (make something so)
+
+`naru` is "becomes"; `suru` is "make it". This is `hona` against `karna`.
+
+<pre class="word-highlighter">
+English:  #2{Please make} the #3{room} #1{warm}
+Japanese: #3{Heya} wo #1{atatakaku} #2{shite kudasai}
+Hindi:    #3{Kamra} #1{garam} #2{kar dijiye}
+Bengali:  #3{Ghor}-ta #1{gorom} #2{kore din}
+</pre>
+
+`ni suru` with a noun also means choosing.
+
+<pre class="word-highlighter">
+English:  #2{I will have} the #1{coffee}
+Japanese: #1{Koohii} #2{ni shimasu}
+Hindi:    Main #1{coffee} #2{loonga}
+Bengali:  Ami #1{coffee} #2{nebo}
 </pre>

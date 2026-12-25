@@ -1,7 +1,7 @@
 ---
 title: "mo and mou"
 description: "Saying also and already with mo and mou, compared with Hindi and Bengali."
-lead: "Think *also* and *already* in English"
+lead: "Think <em>also</em> and <em>already</em> in English"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
 draft: false
@@ -11,6 +11,9 @@ menu:
    parent: "particles"
 weight: 206
 toc: true
+sources:
+  - slug: "japanese-nouns"
+    title: "Nouns and the particle mo"
 ---
 
 ## mo
@@ -18,10 +21,10 @@ toc: true
 The particle **mo** works exactly like "bhi" in Hindi and "o" in Bengali - it means "also" or "too". Just like in Indian languages, it attaches to the word you want to emphasize.
 
 <pre class="word-highlighter">
-English:  Did #1{you} #2{eat}?                 #4{I} have #5{also} #6{eaten}
-Japanese: #1{Anata} wa #2{tabemashita} #3{ka}? #4{Watashi} #5{mo} #6{tabemashita}
-Hindi:    #1{Aap} ne #2{khaya} #3{kya}?        #4{Maine} #5{bhi} #6{khaya}
-Bengali:  #1{Apni} #2{kheyechen} #3{ki}?       #4{Ami}-#5{o} #6{kheyechi}
+English:  #3{Did} #1{you} #2{eat}?                 #4{I} have #5{also} #6{eaten}
+Japanese: #1{Anata} wa #2{tabemashita} #3{ka}?     #4{Watashi} #5{mo} #6{tabemashita}
+Hindi:    #1{Aap} ne #2{khaya} #3{kya}?            #4{Maine} #5{bhi} #6{khaya}
+Bengali:  #1{Apni} #2{kheyechen} #3{ki}?           #4{Ami}-#5{o} #6{kheyechi}
 </pre>
 
 **Key points about mo:**

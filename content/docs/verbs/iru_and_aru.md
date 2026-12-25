@@ -3,14 +3,17 @@ title: "iru and aru"
 description: "iru and aru, the two Japanese verbs for existing, and the noun sonzai."
 lead: "to be"
 date: 2020-10-06T08:49:31+00:00
-lastmod: 2020-10-06T08:49:31+00:00
+lastmod: 2026-12-25T00:00:00+00:00
 draft: false
 images: []
 menu:
   docs:
     parent: "verbs"
-weight: 301
+weight: 302
 toc: true
+sources:
+  - slug: "arimasu-imasu-existence"
+    title: "arimasu and imasu"
 ---
 
 ## to be
@@ -66,8 +69,28 @@ See the [full conjugation of the being verbs](http://www.japaneseverbconjugator.
 `sonzai` on the other hand is a noun meaning `existence`, i.e. `astitva` in Hindi and `ostitto` in Bengali. Add `suru` (to do) to make the verb "to exist". It is used for abstract or philosophical existence and should not be confused with `aru` or `iru`.
 
 <pre class="word-highlighter">
-English:  Do #1{ghosts} #2{exist}?
-Japanese: #1{Yuurei} wa #2{sonzai suru} no?
-Hindi:    Kya #1{bhoot} ka #2{astitva hai}?
-Bengali:  #1{Bhoot}-er #2{ostitto ache} ki?
+English:  #3{Do} #1{ghosts} #2{exist}?
+Japanese: #1{Yuurei} wa #2{sonzai suru} #3{no}?
+Hindi:    #3{Kya} #1{bhoot} ka #2{astitva hai}?
+Bengali:  #1{Bhoot}-er #2{ostitto ache} #3{ki}?
 </pre>
+
+## Saying where something is
+
+Position words are nouns, joined with `no`. The order is the same as in Hindi, `mez ke upar`.
+
+<pre class="word-highlighter">
+English:  The #4{cat} is #3{under} the #1{table}
+Japanese: #4{Neko} wa #1{tsukue} #2{no} #3{shita} ni imasu
+Hindi:    #4{Billi} #1{mez} #2{ke} #3{neeche} hai
+Bengali:  #4{Beral}-ta #1{table}#2{-er} #3{niche}
+</pre>
+
+| Japanese | Meaning      | Japanese | Meaning     |
+| -------- | ------------ | -------- | ----------- |
+| ue       | on, above    | mae      | in front    |
+| shita    | under        | ushiro   | behind      |
+| naka     | inside       | tonari   | next to     |
+| soto     | outside      | aida     | between     |
+
+To ask what or who is there: `tsukue no shita ni nani ga arimasu ka`, `heya ni dare ga imasu ka`. `neko wa doko desu ka` asks where a known thing is.
