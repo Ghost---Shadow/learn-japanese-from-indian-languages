@@ -36,8 +36,8 @@ Bengali:  #1{Ei} #2{beral} #3{ta} #4{sundor}
 <pre class="word-highlighter">
 English:  #1{Cats} #2{are} #3{cute}
 Japanese: #1{Neko} #2{wa} #3{kawaii} #4{desu}
-Hindi:    #1{Billi} #3{pyari} #4{hoti} #5{hain}
-Bengali:  #1{Beral} #3{sundor} #4{hoi}
+Hindi:    #1{Billiyan} #3{pyari} #2{hoti hain}
+Bengali:  #1{Beral} #3{sundor} #2{hoy}
 </pre>
 
 ## When to Use `wa` (Topic Marker)
@@ -59,7 +59,7 @@ Use `ga` when you're identifying who/what specifically is doing something or ans
 
 <pre class="word-highlighter">
 English:  #1{Who} #2{came}? - #3{Ravi} #4{came}
-Japanese: #1{Dare} #2{ga} #3{kimashita} #4{ka}? - #5{Ravi-san} #6{ga} #7{kimashita}
+Japanese: #1{Dare} #5{ga} #2{kimashita} ka? - #3{Ravi}-san #5{ga} #4{kimashita}
 Hindi:    #1{Kaun} #2{aaya}? - #3{Ravi} #4{aaya}
 Bengali:  #1{Ke} #2{esechhe}? - #3{Ravi} #4{esechhe}
 </pre>
@@ -78,6 +78,7 @@ Bengali:  #1{Ravi} #3{esechhe} (context determines meaning)
 ## Common Patterns
 
 ### New Information vs Known Information
+
 - **First mention**: Use `ga` to introduce new information
 - **Already mentioned**: Use `wa` for known topics
 
@@ -85,9 +86,11 @@ Bengali:  #1{Ravi} #3{esechhe} (context determines meaning)
 Japanese: #1{Inu} #2{ga} #3{imasu}. #4{Sono} #5{inu} #6{wa} #7{kuroi} #8{desu}.
 English:  #1{There is} #2{a dog}. #3{That} #4{dog} #5{is} #6{black}.
 Hindi:    #1{Ek} #2{kutta} #3{hai}. #4{Vah} #5{kutta} #6{kaala} #7{hai}.
+Bengali:  #1{Ekta} #2{kukur} #3{ache}. #4{Oi} #5{kukur}-ta #6{kalo}.
 </pre>
 
 ### Questions and Answers
+
 Questions often use `ga`, answers can use either:
 
 <pre class="word-highlighter">
@@ -98,7 +101,7 @@ A: #1{Ringo} #2{wa} #3{suki} #4{desu} (Speaking of apples, I like them)
 
 ## Memory Tricks for Indian Language Speakers
 
-1. **`wa` = vishay/bishoy** (topic): Like saying "bolte gele" in Bengali or "ki baat karen to" in Hindi
+1. **`wa` = vishay/bishoy** (topic): Like saying "bolte gele" in Bengali or "... ki baat karein to" in Hindi
 
 2. **`ga` = karta** (doer): Like the emphasis you put when answering "ke korechhe?" or "kisne kiya?"
 
@@ -106,10 +109,11 @@ A: #1{Ringo} #2{wa} #3{suki} #4{desu} (Speaking of apples, I like them)
 
 ## Fixed Expressions
 
-Some expressions always use `ga`:
-- `Suki desu` (to like) always uses `ga`: `Ringo ga suki desu`
-- `Arimasu/imasu` (to exist) uses `ga`: `Hon ga arimasu`
-- `Dekimasu` (can do) uses `ga`: `Nihongo ga dekimasu`
+Some expressions normally use `ga` (switching to `wa` adds contrast):
+
+- `Suki desu` (to like): `Ringo ga suki desu`
+- `Arimasu/imasu` (to exist): `Hon ga arimasu`
+- `Dekimasu` (can do): `Nihongo ga dekimasu`
 
 Here is a [stackexchange post](https://japanese.stackexchange.com/a/51/41336) which goes into great detail.
 
@@ -120,16 +124,18 @@ A lot of distinction between `wa` and `ga` has to be acquired through practice, 
 Sometimes `ga` appears at the end of sentences, but this is different from the subject-marking `ga` we've discussed above. Sentence-final `ga` adds nuance to your statement:
 
 ### Softening Statements
+
 `ga` at the end makes statements softer and less direct, similar to "but..." or "though..." in English:
 
 <pre class="word-highlighter">
 Japanese: #1{Oishii} #2{desu} #3{ga}... (It's delicious, but...)
 English:  #1{It's} #2{delicious}, #3{but}...
 Hindi:    #1{Yah} #2{swadisht} #3{hai}, #4{lekin}...
-Bengali:  #1{Eta} #2{swadishto}, #3{kintu}...
+Bengali:  #1{Eta} #2{shushadu}, #3{kintu}...
 </pre>
 
 ### Expressing Hesitation or Politeness
+
 It can show you're being humble or hesitant about your opinion:
 
 <pre class="word-highlighter">
@@ -142,6 +148,7 @@ Bengali:  #1{Ami} #2{chhaatro}, #3{kintu}...
 This is very common in polite conversation when Japanese speakers want to avoid sounding too assertive.
 
 ### Not the Same as Question Particle `ka`
+
 Don't confuse sentence-final `ga` with the question particle `ka`. While they can sometimes appear in similar positions, they serve completely different functions:
 
 <pre class="word-highlighter">

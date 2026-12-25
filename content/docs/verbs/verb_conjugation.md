@@ -1,6 +1,6 @@
 ---
 title: "Verb conjugation"
-description: "Verb conjugation description"
+description: "Tense, negation, potential, passive, causative, imperative and volitional forms of Japanese verbs."
 lead: "Different forms of verbs"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -19,49 +19,53 @@ This page is the summary of the [wikipedia article](https://en.wikipedia.org/wik
 
 Japanese has only two tenses, viz. past and non-past. For future tense, we use present tense.
 
-To get the past tense of any verb we add a `-ta` suffix to it. If it is in the keigo form then it becomes `-deshita` or `-mashita`. It is to be noted that the `i` in `-deshita` and `-mashita` are silent.
+To get the past tense of a verb we add a `-ta` suffix to its stem (some stems change sound, e.g. `nomu` → `nonda`, `iku` → `itta`). In the keigo form `-masu` becomes `-mashita`. Note that the `i` in `-mashita` is whispered, so it sounds like `-mashta`.
 
-| Explanation        | English         | Japanese | Hindi (1st person) | Bengali (1st person) |
-|--------------------|-----------------|----------|--------------------|----------------------|
-| Present/Dictionary | eat             | taberu   | khana              | khaowa               |
-| Past               | ate             | tabeta   | khayatha           | kheyechilam          |
-| Future             | will eat        | taberu   | khaunga            | khabo                |
-| Present perfect    | have eaten      | tabeta   | khaya              | khelam               |
-| Past perfect       | had eaten       | tabeta   | TODO               | kheyechilam          |
-| Future perfect     | will have eaten | taberu   | TODO               | kheyethakbo          |
-| Present continuous | eating          | taberu   | kha raha hu        | khachchhi            |
-| Past continuous    | was eating      | tabeta   | kha raha tha       | khachchhilam         |
-| Future continuous  | will be eating  | taberu   | kha raha hounga    | khetethakbo          |
+Ongoing actions use the `te` form followed by `iru`.
+
+| Explanation        | English         | Japanese   | Hindi (1st person) | Bengali (1st person) |
+| ------------------ | --------------- | ---------- | ------------------ | -------------------- |
+| Present/Dictionary | eat             | taberu     | khata hoon         | khai                 |
+| Past               | ate             | tabeta     | khaya              | khelam               |
+| Future             | will eat        | taberu     | khaunga            | khabo                |
+| Present perfect    | have eaten      | tabeta     | kha liya hai       | kheyechi             |
+| Past perfect       | had eaten       | tabete ita | khaya tha          | kheyechhilam         |
+| Future perfect     | will have eaten | tabete iru | kha chuka hounga   | kheye thakbo         |
+| Present continuous | am eating       | tabete iru | kha raha hoon      | khachchhi            |
+| Past continuous    | was eating      | tabete ita | kha raha tha       | khachchhilam         |
+| Future continuous  | will be eating  | tabete iru | kha raha hounga    | khete thakbo         |
 
 ## Negation
 
 For negating a verb, we use `-nai` in non-keigo form and `-masen` in keigo form
 
-| Explanation        | English   | Japanese  | Hindi (2nd person) | Bengali (2nd person) |
-| -------------------| ----------| ----------| -------------------| ---------------------|
-| Non keigo          | eat       | taberu    | khao               | khao                 |
-| Non keigo negative | don't eat | tabenai   | mat khao           | kheona               |
-| Keigo              | eat       | tabemas   | khaiyein           | khan                 |
-| Keigo negative     | don't eat | tabemasen | mat khaiyein       | khabenna             |
+| Explanation        | English      | Japanese  | Hindi (2nd person) | Bengali (2nd person) |
+| ------------------ | ------------ | --------- | ------------------ | -------------------- |
+| Non keigo          | you eat      | taberu    | tum khate ho       | tumi khao            |
+| Non keigo negative | you don't eat | tabenai  | tum nahi khate     | tumi khao na         |
+| Keigo              | you eat      | tabemasu  | aap khate hain     | apni khan            |
+| Keigo negative     | you don't eat | tabemasen | aap nahi khate    | apni khan na         |
 
-## Forming adjectives
+To tell someone not to do something, use `-naide`: `tabenaide` is "don't eat" (`mat khao` / `kheyo na`).
 
-We can convert verbs to adjectives using the `-i` suffix.
+## Verb stems as modifiers
 
-| English         | Japanese  | Hindi             | Bengali       |
-| ----------------| ----------| ----------------  | ------------  |
-| grill/fry       | yaku      | bhuna             | bhaja/shankya |
-| grilled chicken | yaki tori | bhuna huya moorgi | bhaja moorgi  |
+The `masu` stem of a verb can be joined to the front of a noun to describe it.
 
-It is to be noted that there is no particle after an adjective.
+| English         | Japanese | Hindi            | Bengali      |
+| --------------- | -------- | ---------------- | ------------ |
+| to grill/fry    | yaku     | bhunna           | jholsano     |
+| grilled chicken | yakitori | bhuna hua murg   | shekha murgi |
+
+No particle is needed between the stem and the noun.
 
 ## te form
 
-The `-te` form will be covered in detail a dedicated chapter.
+The `-te` form is covered in detail in [its own chapter](../te/).
 
 ## Potential form
 
-`-u` becomes `-eru`.
+`-u` becomes `-eru`, and for verbs ending in `-iru`/`-eru` (like `taberu`) `-ru` becomes `-rareru`. `suru` (to do) becomes `dekiru`.
 
 The potential is used to express that one has the [ability](https://japanese.stackexchange.com/a/33063/41336) to do something.
 
@@ -69,21 +73,21 @@ The potential is used to express that one has the [ability](https://japanese.sta
 English(wiki): I #3{can read} #1{Japanese}
 English(alt):  #1{Japanese} #2{is} #3{readable} by me.
 Japanese:      #1{nihongo} #2{ga} #3{yomeru}
-Hindi:         #1{japani} #3{pad sakta hun}
+Hindi:         #1{japani} #3{padh sakta hoon}
 Bengali:       #1{japani} #3{porte pari}
 </pre>
 
-It can also be used for requests e.g.  `kohi kaeru?: "Can (you) buy (some) coffee?"`
+It can also be used to ask for things, e.g. `koohii kaeru?`: "Can (you) buy (some) coffee?"
 
 ## Passive
 
-`-u` becomes `-areru`
+`-u` becomes `-areru`, and `-ru` becomes `-rareru`.
 
 <pre class="word-highlighter">
 English:  #1{This} #2{TV} #3{was} #7{made by} #4{Toshiba}
 Japanese: #1{kono} #2{terebi} #3{wa} #4{Toshiba} #5{ni yotte} #7{tsukurareta}
-Hindi:    #1{yeh} #2{TV} #4{Toshiba} #5{ke dwara} #7{banaya gaya tha}
-Bengali:  #1{ei} #2{TV} #3{ta} #4{Toshiba}#5{r dara} #7{bananohoyechilo}
+Hindi:    #1{yeh} #2{TV} #4{Toshiba} #5{ke dwara} #7{banaya gaya hai}
+Bengali:  #1{ei} #2{TV} #3{ta} #4{Toshiba}#5{r dara} #7{banano hoyechhilo}
 </pre>
 
 ## Causative
@@ -95,7 +99,7 @@ This is to inform if someone is letting or making someone do something.
 <pre class="word-highlighter">
 English:  (I) #2{make} (him) do #1{homework}
 Japanese: #1{shukudai} o #2{saseru}
-Hindi:    #1{padai-likhai} #2{karaunga}
+Hindi:    #1{homework} #2{karwaunga}
 Bengali:  #1{porashona} #2{korabo}
 </pre>
 
@@ -103,17 +107,17 @@ Bengali:  #1{porashona} #2{korabo}
 English:  #2{Do} #3{not} #2{let} #1{eat}
 Japanese: #1{tabe}#2{sase}#3{nai}
 Hindi:    #1{khane} #3{mat} #2{do}
-Bengali   #1{khete} #2{diyo} #3{na}
+Bengali:  #1{khete} #2{diyo} #3{na}
 </pre>
 
 In Bengali `-k` suffix is also used
 
 <pre class="word-highlighter">
-English:     #2{If} he #1{dies}, he #3{dies}
-Japanese:    #1{shine}#2{ba} #3{shine}#4{saseru}
-Hindi:       #1{mara} #2{to} #3{mar}#4{ne do}
-Bengali      #1{mor}#2{le} #3{mor}#4{te dao}
-Bengali(alt) #1{mor}#2{le} #3{mor}u#4{k}
+English:      #2{If} he #1{dies}, #4{let} him #3{die}
+Japanese:     #1{shin}#2{eba} #3{shin}#4{aseru}
+Hindi:        #1{marta hai} #2{to} #3{mar}#4{ne do}
+Bengali:      #1{mor}#2{le} #3{mor}#4{te dao}
+Bengali(alt): #1{mor}#2{le} #3{mor}#4{uk}
 </pre>
 
 ## Causative passive
@@ -121,8 +125,8 @@ Bengali(alt) #1{mor}#2{le} #3{mor}u#4{k}
 <pre class="word-highlighter">
 English:  (I) #2{was made to} #1{buy} (something)
 Japanese: #1{kawa}#2{serare}#3{ta}
-Hindi:    #1{kharid}#2{waya}#3{tha}
-Bengali:  #1{kin}#2{iye}#3{chilo}
+Hindi:    mujhse #1{kharid}#2{waya} #3{gaya}
+Bengali:  amake diye #1{kin}#2{ono} #3{hoyechhilo}
 </pre>
 
 ## Conditional
@@ -131,7 +135,7 @@ Conditional forms will be discussed in detail in a later chapter
 
 ## Imperative
 
-`-u` is replaced with `-e`
+`-u` is replaced with `-e`, and `-ru` verbs like `taberu` take `-ro`. This is a blunt command; use `-te kudasai` to ask politely.
 
 <pre class="word-highlighter">
 English:  (you) #1{stop}
@@ -142,4 +146,18 @@ Bengali:  #1{tham}#2{o}
 
 ## Volitional
 
-TODO
+The volitional form means "let's" or "shall I". `-u` becomes `-ou`, and `-ru` verbs like `taberu` take `-you`. In the keigo form it is `-mashou`.
+
+<pre class="word-highlighter">
+English:  #2{Let's} #1{go}
+Japanese: #1{ik}#2{ou}
+Hindi:    #2{chalo} #1{chalein}
+Bengali:  #2{cholo} #1{jai}
+</pre>
+
+<pre class="word-highlighter">
+English:  #2{Let's} #1{eat}
+Japanese: #1{tabe}#2{you}
+Hindi:    #2{chalo} #1{khayein}
+Bengali:  #2{cholo} #1{khai}
+</pre>

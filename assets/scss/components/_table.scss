@@ -1,6 +1,6 @@
 td {
   border-right: 2px solid $secondary;
-  padding: 0px 1rem 0px 1rem;
+  padding: 0 1rem;
   color: $gray-600;
 }
 
@@ -10,12 +10,12 @@ tr:nth-child(even) {
 
 th {
   border: 2px solid $secondary;
-  padding: 0px 1rem 0px 1rem;
+  padding: 0 1rem;
   color: $secondary;
 }
 
 table {
-  margin: 1rem 0px 1rem 0px;
+  margin: 1rem 0;
   border: 2px solid $secondary;
 }
 
@@ -27,4 +27,13 @@ body.dark tr:nth-child(even) {
 
 body.dark td {
   color: $body-color-dark;
+}
+
+// Let wide tables scroll on narrow screens
+
+.docs-content table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
 }

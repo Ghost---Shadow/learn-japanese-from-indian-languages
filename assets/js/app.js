@@ -1,31 +1,74 @@
+import 'instant.page';
+import { Document } from 'flexsearch';
+import { docs } from '@params';
+
 document.getElementById('mode').addEventListener('click', () => {
-
-  document.body.classList.toggle('dark');
-  localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
-
+  const dark = document.body.classList.toggle('dark');
+  document.documentElement.dataset.bsTheme = dark ? 'dark' : 'light';
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
 });
 
-if (localStorage.getItem('theme') === 'dark') {
+const input = document.getElementById('userinput');
+const suggestions = document.getElementById('suggestions');
 
-  document.body.classList.add('dark');
+const index = new Document({
+  tokenize: 'forward',
+  document: { id: 'id', index: ['title', 'description', 'content'] },
+});
+docs.forEach((doc, id) => index.add({ id, ...doc }));
 
+function createSuggestion({ href, title, description }) {
+  const entry = document.createElement('div');
+  const link = document.createElement('a');
+  link.href = href;
+  for (const text of [title, description]) {
+    const span = document.createElement('span');
+    span.textContent = text;
+    link.append(span);
+  }
+  entry.append(link);
+  return entry;
 }
 
-/* eslint-disable */
-var clipboard = new ClipboardJS('.btn-clipboard');
+function showResults() {
+  const matches = index.search(input.value, { limit: 5 }).flatMap((field) => field.result);
+  const ids = [...new Set(matches)].slice(0, 5);
+  suggestions.replaceChildren(...ids.map((id) => createSuggestion(docs[id])));
+  suggestions.classList.toggle('d-none', ids.length === 0);
+}
 
-clipboard.on('success', function(e) {
-    /*
-    console.info('Action:', e.action);
-    console.info('Text:', e.text);
-    console.info('Trigger:', e.trigger);
-    */
+input.addEventListener('input', showResults);
+input.addEventListener('focus', showResults);
+input.form.addEventListener('submit', (event) => event.preventDefault());
 
-    e.clearSelection();
+document.addEventListener('click', (event) => {
+  if (event.target !== input && !suggestions.contains(event.target)) {
+    suggestions.classList.add('d-none');
+  }
 });
 
-clipboard.on('error', function(e) {
-    console.error('Action:', e.action);
-    console.error('Trigger:', e.trigger);
+document.addEventListener('keydown', (event) => {
+  if (event.key === '/' && document.activeElement !== input) {
+    event.preventDefault();
+    input.focus();
+    return;
+  }
+
+  if (event.key === 'Escape') {
+    input.blur();
+    suggestions.classList.add('d-none');
+    return;
+  }
+
+  if (event.key !== 'ArrowUp' && event.key !== 'ArrowDown') return;
+
+  const links = [...suggestions.querySelectorAll('a')];
+  const inSearch = document.activeElement === input || links.includes(document.activeElement);
+  if (!inSearch || links.length === 0) return;
+
+  event.preventDefault();
+  const current = links.indexOf(document.activeElement);
+  const step = event.key === 'ArrowDown' ? 1 : -1;
+  const next = Math.min(Math.max(current + step, 0), links.length - 1);
+  links[next].focus();
 });
-/* eslint-enable */

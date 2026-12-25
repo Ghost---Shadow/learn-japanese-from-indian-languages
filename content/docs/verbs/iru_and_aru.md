@@ -1,6 +1,6 @@
 ---
 title: "iru and aru"
-description: "to be"
+description: "iru and aru, the two Japanese verbs for existing, and the noun sonzai."
 lead: "to be"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -19,16 +19,15 @@ toc: true
 
 <pre class="word-highlighter">
 English:      There #2{is} a #1{cat}
-English(alt): Let there #2{be} a #1{cat}
 Japanese:     #1{neko} ga #2{imasu}
-Hindi:        #1{billi} #2{hain}
+Hindi:        #1{billi} #2{hai}
 Bengali:      #1{beral} #2{ache}
 </pre>
 
 <pre class="word-highlighter">
 English:      There #2{is no} #1{table}
 Japanese:     #1{tsukue} ga #2{arimasen}
-Hindi:        #1{table} #2{nahi hain}
+Hindi:        #1{table} #2{nahi hai}
 Bengali:      #1{table} #2{nei}
 </pre>
 
@@ -38,34 +37,37 @@ The [remaining examples](https://www.learn-japanese-adventure.com/arimasu-imasu-
 
 | Explanation                   | English | Japanese | Hindi     | Bengali |
 | ------------------------------| --------| ---------| ----------| --------|
-| living non-keigo              | is      | iru      | hain      | ache    |
-| non-living non-keigo          | is      | aru      | hain      | ache    |
-| living non-keigo negation     | is not  | inai     | nahi hain | nei     |
-| non-living non-keigo negation | is not  | nai      | nahi hain | nei     |
+| living non-keigo              | is      | iru      | hai       | ache    |
+| non-living non-keigo          | is      | aru      | hai       | ache    |
+| living non-keigo negation     | is not  | inai     | nahi hai  | nei     |
+| non-living non-keigo negation | is not  | nai      | nahi hai  | nei     |
 | living keigo                  | is      | imasu    | hain      | achen   |
-| non-living keigo              | is      | arimasu  | hain      | ache    |
+| non-living keigo              | is      | arimasu  | hai       | ache    |
 | living keigo negation         | is not  | imasen   | nahi hain | nei     |
-| non-living keigo negation     | is not  | arimasen | nahi hain | nei     |
+| non-living keigo negation     | is not  | arimasen | nahi hai  | nei     |
 
 ### past
 
 | Explanation                   | English | Japanese         | Hindi     | Bengali  |
 | ------------------------------| --------| -----------------| ----------| -------- |
-| living non-keigo              | was     | itta             | tha       | chhilo   |
-| non-living non-keigo          | was     | atta             | tha       | chhilo   |
-| living non-keigo negation     | was not | inakatta         | nahi tha  | chhilona |
-| non-living non-keigo negation | was not | nakatta          | nahi tha  | chhilona |
-| living keigo                  | was     | imashita         | tha       | chhilen  |
-| non-living keigo              | was     | arimashita       | tha       | chhilo   |
-| living keigo negation         | was not | imasen deshita   | nahi tha  | chhilenna|
-| non-living keigo negation     | was not | arimasen deshita | nahi tha  | chhilona |
+| living non-keigo              | was     | ita              | tha       | chhilo     |
+| non-living non-keigo          | was     | atta             | tha       | chhilo     |
+| living non-keigo negation     | was not | inakatta         | nahi tha  | chhilo na  |
+| non-living non-keigo negation | was not | nakatta          | nahi tha  | chhilo na  |
+| living keigo                  | was     | imashita         | the       | chhilen    |
+| non-living keigo              | was     | arimashita       | tha       | chhilo     |
+| living keigo negation         | was not | imasen deshita   | nahi the  | chhilen na |
+| non-living keigo negation     | was not | arimasen deshita | nahi tha  | chhilo na  |
 
-Full list available [here](http://www.japaneseverbconjugator.com/BeingVerbs.asp)
+See the [full conjugation of the being verbs](http://www.japaneseverbconjugator.com/BeingVerbs.asp).
 
 ## sonzai
 
-`sonzai` on the other hand is used to denote `existence` i.e. `astitva` and it should not be confused with `aru` or `iru`.
+`sonzai` on the other hand is a noun meaning `existence`, i.e. `astitva` in Hindi and `ostitto` in Bengali. Add `suru` (to do) to make the verb "to exist". It is used for abstract or philosophical existence and should not be confused with `aru` or `iru`.
 
 <pre class="word-highlighter">
-TODO
+English:  Do #1{ghosts} #2{exist}?
+Japanese: #1{Yuurei} wa #2{sonzai suru} no?
+Hindi:    Kya #1{bhoot} ka #2{astitva hai}?
+Bengali:  #1{Bhoot}-er #2{ostitto ache} ki?
 </pre>

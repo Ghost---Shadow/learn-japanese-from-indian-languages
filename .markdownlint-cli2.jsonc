@@ -1,0 +1,13 @@
+{
+  "globs": ["README.md", "content/**/*.md"],
+  "config": {
+    "default": true,
+    "line-length": false,
+    "no-inline-html": false,
+    "no-trailing-punctuation": false,
+    "no-duplicate-heading": false,
+    "no-bare-urls": false,
+    "first-line-heading": false,
+    "table-column-style": false
+  }
+}

@@ -1,6 +1,6 @@
 ---
-title: "Verbs"
-description: "Verbs"
+title: "Miscellaneous"
+description: "Adjectives, comparisons, conditionals and other patterns."
 lead: ""
 date: 2020-10-06T08:49:15+00:00
 lastmod: 2020-10-06T08:49:15+00:00

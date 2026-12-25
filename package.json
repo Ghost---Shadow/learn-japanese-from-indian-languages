@@ -1,55 +1,42 @@
 {
-  "name": "doks",
-  "version": "0.1.5",
+  "name": "learn-japanese-from-indian-languages",
+  "version": "1.0.0",
+  "description": "Learn Japanese through the grammar you already know from Hindi, Bengali and other Indian languages.",
   "private": true,
-  "hugo-bin": {
-    "buildTags": "extended"
+  "license": "MIT",
+  "homepage": "https://ghost---shadow.github.io/learn-japanese-from-indian-languages/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ghost---Shadow/learn-japanese-from-indian-languages.git"
   },
   "browserslist": [
     "defaults"
   ],
   "scripts": {
-    "init": "rimraf .git && git init -b main",
-    "create": "hugo new",
-    "prestart": "npm run clean",
-    "start": "hugo server --disableFastRender",
-    "prebuild": "npm run clean",
-    "build": "hugo --gc --minify && npm run build:functions",
-    "build:functions": "netlify-lambda build assets/lambda",
-    "build:preview": "npm run build -D -F",
-    "clean": "rimraf public resources functions",
-    "lint": "npm run -s lint:scripts && npm run -s lint:styles && npm run -s lint:markdown",
-    "lint:scripts": "eslint assets/js assets/lambda config",
-    "lint:styles": "stylelint \"assets/scss/**/*.{css,sass,scss,sss,less}\"",
-    "lint:markdown": "markdownlint *.md content/**/*.md",
-    "release": "standard-version",
-    "server": "hugo server",
-    "test": "npm run -s lint",
-    "env": "env",
-    "precheck": "npm version",
-    "check": "hugo version"
+    "create": "npm run hugo -- new",
+    "start": "node scripts/hugo.mjs server --disableFastRender",
+    "build": "node scripts/hugo.mjs --gc --minify --cleanDestinationDir",
+    "lint": "npm run lint:scripts && npm run lint:styles && npm run lint:markdown",
+    "lint:scripts": "eslint",
+    "lint:styles": "stylelint \"assets/scss/**/*.scss\"",
+    "lint:markdown": "markdownlint-cli2",
+    "test": "npm run lint",
+    "hugo": "node scripts/hugo.mjs"
   },
   "devDependencies": {
-    "@babel/cli": "^7.12",
-    "@babel/core": "^7.12",
-    "@babel/preset-env": "^7.12",
-    "@fullhuman/postcss-purgecss": "^4.0",
-    "autoprefixer": "^10.2",
-    "bootstrap": "^4.6",
-    "clipboard": "^2.0",
-    "eslint": "^7.18",
-    "flexsearch": "^0.6",
-    "hugo-bin": "^0.68.0",
-    "instant.page": "^5.1",
-    "lazysizes": "^5.3",
-    "markdownlint-cli": "^0.26",
-    "netlify-lambda": "^2.0",
-    "postcss": "^8.2",
-    "postcss-cli": "^8.3",
-    "purgecss-whitelister": "^2.4",
-    "rimraf": "^3.0",
-    "standard-version": "^9.1",
-    "stylelint": "^13.9",
-    "stylelint-config-standard": "^20.0"
+    "@eslint/js": "^10.0.1",
+    "bootstrap": "^5.3.9",
+    "eslint": "^10.17.0",
+    "flexsearch": "^0.8.212",
+    "globals": "^17.15.1",
+    "hugo-extended": "^0.172.2",
+    "instant.page": "^5.2.0",
+    "markdownlint-cli2": "^0.25.0",
+    "sass-embedded": "^1.109.0",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard-scss": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=22.13"
   }
 }

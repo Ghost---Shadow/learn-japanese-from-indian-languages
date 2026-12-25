@@ -1,6 +1,6 @@
 ---
 title: "tai, hoshii and tsumori"
-description: "tai, hoshii and tsumori description"
+description: "Expressing wishes and intentions with tai, hoshii and tsumori."
 lead: "Wishes and intention"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -15,18 +15,18 @@ toc: true
 
 ## tai
 
-Adding a `-tai` to a verb makes it a wish.
+Adding `-tai` to the masu stem of a verb (`tabemasu` → `tabe`) makes it a wish.
 
 <pre class="word-highlighter">
 English:  #1{Want} to #2{eat}!
 Japanese: #2{Tabe}#1{tai}!
-Hindi:    #2{Khane} ki #1{ichha} hain!
+Hindi:    #2{Khana} #1{chahta hoon}!
 Bengali:  #2{Khete}#1{chai}!
 </pre>
 
 ## hoshii
 
-`hoshii` is used to denote wishes.
+`hoshii` is used when you want a thing (a noun) rather than an action.
 
 <pre class="word-highlighter">
 English:  Do you #2{want} #1{something to eat}?
@@ -41,7 +41,7 @@ Bengali:  #1{Khaowar jinish} #2{chai}?
 
 <pre class="word-highlighter">
 English:  #1{What} do you #2{intend to do}?
-Japanese: #1{nani} ga #2{tsumori} da?
-Hindi:    #1{kya} #2{karna chahate} ho?
+Japanese: #1{nani} wo suru #2{tsumori} da?
+Hindi:    #1{kya} #2{karne ka irada} hai?
 Bengali:  #1{ki} #2{korte chao}?
 </pre>

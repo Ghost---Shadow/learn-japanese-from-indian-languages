@@ -1,10 +1,7 @@
-.docs-content > h2[id]::before,
-.docs-content > h3[id]::before,
-.docs-content > h4[id]::before {
-  display: block;
-  height: 6rem;
-  margin-top: -6rem;
-  content: "";
+.docs-content > h2[id],
+.docs-content > h3[id],
+.docs-content > h4[id] {
+  scroll-margin-top: 6rem;
 }
 
 .anchor {
@@ -22,21 +19,6 @@ h4:hover a {
 
 .card-list {
   margin-top: 2.25rem;
-}
-
-.edit-page {
-  margin-top: 3rem;
-  font-size: $font-size-base;
-}
-
-.edit-page svg {
-  margin-right: 0.5rem;
-  margin-bottom: 0.25rem;
-}
-
-p.meta {
-  margin-top: 0.5rem;
-  font-size: $font-size-base;
 }
 
 p {

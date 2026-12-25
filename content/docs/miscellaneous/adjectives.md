@@ -1,7 +1,7 @@
 ---
 title: "Adjectives"
-description: "Adjectives description"
-lead: ""
+description: "i-adjectives, na-adjectives and a table of common ones."
+lead: "Describing things"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
 draft: false
@@ -13,7 +13,7 @@ weight: 401
 toc: true
 ---
 
-In Japanese, adjectives usually end with `-i` or `-n` and are usually not followed by any particles. If they do, the `na` particle is used.
+Japanese has two kinds of adjectives. i-adjectives end in `-i` and go directly before the noun. na-adjectives need `na` between them and the noun. A few na-adjectives, such as `kirei` and `kirai`, also end in `i`.
 
 <pre class="word-highlighter">
 English:  #1{lovely} #2{child}
@@ -25,8 +25,8 @@ Bengali:  #1{sundor} #2{bachha}
 <pre class="word-highlighter">
 English:  #1{Mr} #2{Tanaka} #3{is} a #4{kind} #5{person}
 Japanese: #2{tanaka}-#1{san} #3{wa} #4{yasashii} #5{hito} #6{desu}
-Hindi:    #2{tanaka}-#1{ji} #4{dayalu} #5{admi} #6{hain}
-Bengali:  #2{tanaka}-#1{da} #4{sodoy} #5{lok}
+Hindi:    #2{tanaka}-#1{ji} #4{dayalu} #5{aadmi} #6{hain}
+Bengali:  #2{tanaka}-#1{da} #4{doyalu} #5{lok}
 </pre>
 
 The [remaining examples](https://www.learn-japanese-adventure.com/japanese-adjectives.html) have been left as an exercise for the reader.
@@ -35,16 +35,16 @@ The [remaining examples](https://www.learn-japanese-adventure.com/japanese-adjec
 
 Here is a list of some common adjectives
 
-| English  | Japanese | Hindi     | Bengali    |
-| ---------| ---------| ----------| -----------|
-| expensive| takai    | mehenga   | dami       |
-| cheap    | yasui    | sashta    | soshta     |
-| potent   | tsuyoi   | saktishali| shoktishali|
-| disliked | kirai    | napasand  | apochondo  |
-| lovely   | kirei    | pyara     | sundor     |
-| cute     | kawaii   | pyara     | sundor     |
-| scary    | kowai    | darabna   | bhoyonkor  |
-| cramped  | semai    | tang      | aboddho    |
-| open     | hiroi    | khula     | khola      |
-| large    | ookii    | bara      | boro       |
-| small    | chiisai  | chota     | choto      |
+| English         | Japanese | Type | Hindi       | Bengali    |
+| --------------- | -------- | ---- | ----------- | ---------- |
+| expensive       | takai    | i    | mehnga      | dami       |
+| cheap           | yasui    | i    | sasta       | soshta     |
+| strong          | tsuyoi   | i    | shaktishali | shoktishali |
+| disliked        | kirai    | na   | napasand    | apochondo  |
+| pretty, clean   | kirei    | na   | sundar      | sundor     |
+| cute            | kawaii   | i    | pyara       | mishti     |
+| scary           | kowai    | i    | daraavna    | bhoyonkor  |
+| narrow, cramped | semai    | i    | tang        | shonkirno  |
+| spacious, wide  | hiroi    | i    | chauda      | proshosto  |
+| large           | ookii    | i    | bada        | boro       |
+| small           | chiisai  | i    | chhota      | chhoto     |

@@ -1,6 +1,6 @@
 ---
 title: "Introduction to particles"
-description: "Introduction to particles"
+description: "What Japanese particles are, and the three Japanese scripts."
 lead: "Glue between words"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -20,6 +20,8 @@ If we look at Japanese text, we would notice that there are no spaces between wo
 ![particles introduction 1](../../../images/particles_introduction_1.png)
 
 Words are punctuated with special words called particles. These decide the interactions between words.
+
+Japanese text such as ジョンは食べました (`Jon wa tabemashita`, "John has eaten") has no spaces; the particle は (`wa`) shows where "John" ends.
 
 ## Character sets
 

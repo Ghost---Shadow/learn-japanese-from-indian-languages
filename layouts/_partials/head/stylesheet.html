@@ -1,0 +1,15 @@
+{{- $options := dict
+  "transpiler" "dartsass"
+  "targetPath" "main.css"
+  "outputStyle" (cond hugo.IsProduction "compressed" "expanded")
+  "includePaths" (slice "node_modules")
+  "silenceDeprecations" (slice "import" "global-builtin" "color-functions" "if-function")
+  "silenceDependencyDeprecations" true
+-}}
+{{- $css := resources.Get "scss/app.scss" | css.Sass $options -}}
+{{- if hugo.IsProduction -}}
+  {{- $css = $css | fingerprint "sha512" -}}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous">
+{{- else -}}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- end }}

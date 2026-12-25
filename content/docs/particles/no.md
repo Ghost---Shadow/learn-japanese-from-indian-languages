@@ -1,6 +1,6 @@
 ---
 title: "no"
-description: "no description"
+description: "The possessive and descriptive particle no, and its use at the end of a sentence."
 lead: "Think *of* but backwards"
 date: 2020-10-06T08:49:31+00:00
 lastmod: 2020-10-06T08:49:31+00:00
@@ -15,7 +15,7 @@ toc: true
 
 ## In mid sentence
 
-In Hindi, we can use the word `ka` in place of `no` for most cases. For Bengali, we need to use the suffix `-er` and its variants.
+In Hindi, `ka` (or `ke`/`ki`) can stand in for `no` in most cases. In Bengali, the suffix `-er` or `-r` does the same job.
 
 In English, when we say `A of B`, the Japanese equivalent is `B no A`. Also, in English we often contract `A of B` as `B A`. Let us clarify with some examples.
 
@@ -53,7 +53,7 @@ English:            #1{Room} #2{for} #3{eating}
 English(alternate): #3{Dining} #1{room}
 Japanese:           #3{Shokuji} #2{no} #1{heya}
 Hindi:              #3{Khane} #2{ka} #1{kamra}
-Bengali:            #3{Khawar} #1{ghor}
+Bengali:            #3{Khaw}#2{ar} #1{ghor}
 </pre>
 
 The [remaining examples](https://www.learn-japanese-adventure.com/japanese-nouns-2.html) have been left as an exercise for the reader.
@@ -62,10 +62,10 @@ The [remaining examples](https://www.learn-japanese-adventure.com/japanese-nouns
 
 ### Emphasis and confirmation
 
-When `no` appears at the end of a sentence, it completely changes function. Instead of connecting nouns, it becomes a sentence-ending particle that adds a gentle emphasis and seeks confirmation from the listener. Think of it like adding "you know?" or "right?" in English, or the way Hindi speakers use "na" for confirmation. It makes statements sound softer and more conversational.
+When `no` appears at the end of a sentence, it completely changes function. Instead of connecting nouns, it becomes a sentence-ending particle that adds gentle emphasis, asks for an explanation or seeks confirmation from the listener. Think of it like adding "you know?" or "right?" in English, or the way Hindi speakers use "na" for confirmation. It makes statements sound softer and more conversational.
 
 <pre class="word-highlighter">
-English:  You #4{haven't} #3{eaten} #2{yet}, #5{right}? #6{That's why} you're #8{not} feeling #7{energetic}.
+English:  You #4{haven't} #3{eaten} #1{yet}, #5{right}? #6{That's why} you're #8{not} feeling #7{energetic}.
 Japanese: #1{Mada} #3{tabe}#4{te nai} #5{no}? #6{Dakara} #7{genki} #8{ja nai} #5{no}.
 Hindi:    #1{Abhi tak} #3{khana nahi} #3{khaya} #5{na}? #6{Isliye} #7{josh} #8{nahi hai}.
 Bengali:  #1{Ekhono} #3{khao} #4{ni} #5{to}? #6{Tai} #7{sokti} #8{nei}.

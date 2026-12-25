@@ -1,11 +1,3 @@
-.banner .nav li {
-  @extend .nav-item;
-}
-
-.banner .nav a {
-  @extend .nav-link;
-}
-
 .navbar-text {
   margin-left: 1rem;
 }
@@ -44,13 +36,13 @@
   }
 }
 
-@include media-breakpoint-down(sm) {
+@include media-breakpoint-down(md) {
   .nav-item:first-child {
     margin-left: 0;
   }
 }
 
-@include media-breakpoint-down(md) {
+@include media-breakpoint-down(lg) {
   .navbar .container {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
@@ -63,7 +55,7 @@
 }
 
 .navbar {
-  background-color: rgba(255, 255, 255, 0.95);
+  background-color: rgb(255 255 255 / 95%);
   border-bottom: 1px solid $gray-200;
   margin-top: 4px;
 }
@@ -149,44 +141,6 @@
   border: 1px solid $gray-300;
   border-radius: 0.25rem;
 }
-
-/*! purgecss start ignore */
-.algolia-autocomplete {
-  display: flex !important;
-}
-
-.algolia-autocomplete .ds-dropdown-menu {
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
-}
-
-@include media-breakpoint-down(sm) {
-  .algolia-autocomplete .ds-dropdown-menu {
-    max-width: 512px !important;
-    min-width: 312px !important;
-    width: auto !important;
-  }
-
-  .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--subcategory-column::after {
-    content: "|";
-    margin-right: 0.25rem;
-  }
-}
-
-.algolia-autocomplete .algolia-docsearch-suggestion--title {
-  margin-bottom: 0;
-}
-
-.algolia-autocomplete .algolia-docsearch-suggestion--highlight {
-  padding: 0 0.05em;
-}
-
-.algolia-autocomplete .algolia-docsearch-footer {
-  margin-top: 1rem;
-  margin-right: 0.5rem;
-  margin-bottom: 0.5rem;
-}
-
-/*! purgecss end ignore */
 
 /*
  * Source: https://medium.com/creative-technology-concepts-code/responsive-mobile-dropdown-navigation-using-css-only-7218e4498a99

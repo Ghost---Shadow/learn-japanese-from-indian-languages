@@ -1,36 +1,23 @@
 ---
 title: "Privacy Policy"
-description: "We do not use cookies and we do not collect any personal data."
+description: "This site has no analytics, no advertising and no accounts."
 date: 2020-08-27T19:23:18+02:00
-lastmod: 2020-08-27T19:23:18+02:00
-draft: true
+lastmod: 2026-12-26T00:00:00+00:00
+draft: false
 images: []
 ---
 
-__TLDR__: We do not use cookies and we do not collect any personal data.
+__TLDR__: This site sets no cookies of its own and runs no analytics or advertising.
 
-## Website visitors
+## What is stored in your browser
 
-- No personal information is collected.
-- No information is stored in the browser.
-- No information is shared with, sent to or sold to third-parties.
-- No information is shared with advertising companies.
-- No information is mined and harvested for personal and behavioral trends.
-- No information is monetized.
+If you switch between light and dark mode, your choice is saved in your browser's local storage. It is never sent anywhere.
 
-### Information we collect and what we use it for
+## Third parties
 
-We run [Plausible](https://plausible.io/) analytics on getdoks.org. The following information is collected:
-
-- __Page URL__. We track the page URL of each page view on this website. We use this to understand which pages have been viewed and how many times a particular page has been viewed. For example: _https://getdoks.org/_.
-- __HTTP Referrer__. We use the referrer string to understand the number of visitors referred to this website from links on other sites. For example: _https://github.com/_.
-- __Browser__. We use this to understand what browsers people use when visiting this website. This is derived from the User-Agent HTTP header. The full User-Agent is discarded. For example: _Chrome_.
-- __Operating system__. We use this to understand what operating systems people use when visiting this website. We only use the brand of the operating system and don’t include the version number or any other details. This is derived from the User-Agent HTTP header. The full User-Agent is discarded. For example: _GNU/Linux_.
-- __Device type__. We use this to understand what devices people use when visiting this website. This is derived from window.innerWidth. The actual width of the browser in pixels is discarded. For example: _Desktop_.
-- __Visitor Country__. We look up the visitor’s country using the IP address. We do not track anything more granular than the country of origin and the IP address of the visitor is discarded. We never store IP addresses in our database or logs. For example: _Canada_.
+- The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- The home page embeds YouTube videos through `youtube-nocookie.com`. Playing a video sends data to YouTube. See the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Contact us
 
-[Contact us]({{< ref "contact/index.md" >}}) if you have any questions.
-
-Effective Date: _27th August 2020_
+Questions can be raised as an issue on the [GitHub repository](https://github.com/Ghost---Shadow/learn-japanese-from-indian-languages/issues).

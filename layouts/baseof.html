@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+  {{ partial "head/head.html" . }}
+  <body class="{{ if .IsHome }}home{{ else }}{{ .Type }}{{ if .IsPage }} single{{ else }} list{{ end }}{{ end }}">
+    <script>
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark');
+        document.documentElement.dataset.bsTheme = 'dark';
+      }
+    </script>
+    {{ partial "header.html" . }}
+    <div class="wrap container" role="document">
+      <div class="content">
+        {{ block "main" . }}{{ end }}
+      </div>
+    </div>
+    {{ partial "footer.html" . }}
+    {{ partial "scripts.html" . }}
+  </body>
+</html>

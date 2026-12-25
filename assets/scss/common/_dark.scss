@@ -1,21 +1,21 @@
+@use "sass:color";
+
 /** Theme variables */
 
 // Source: https://material.io/design/color/dark-theme.html
 
 $body-bg-dark: $gray-900;
-$body-overlay-dark: darken($body-bg-dark, 2.5%);
-$border-dark: darken($body-bg-dark, 2.5%);
+$body-overlay-dark: color.adjust($body-bg-dark, $lightness: -2.5%);
+$border-dark: color.adjust($body-bg-dark, $lightness: -2.5%);
 $body-color-dark: $gray-300;
-$dots-dark: darken($body-color-dark, 50%);
-
+$dots-dark: color.adjust($body-color-dark, $lightness: -50%);
 $link-color-dark: $rose;
 $button-color-dark: $link-color-dark;
-$focus-color-dark: lighten($link-color-dark, 2.5%);
-$selection-color-dark: lighten($link-color-dark, 2.5%);
-
-$navbar-dark-color:                 $body-color-dark;
-$navbar-dark-hover-color:           $link-color-dark;
-$navbar-dark-active-color:          $link-color-dark;
+$focus-color-dark: color.adjust($link-color-dark, $lightness: 2.5%);
+$selection-color-dark: color.adjust($link-color-dark, $lightness: 2.5%);
+$navbar-dark-color: $body-color-dark;
+$navbar-dark-hover-color: $link-color-dark;
+$navbar-dark-active-color: $link-color-dark;
 
 /** Theme styles */
 
@@ -40,7 +40,6 @@ body.dark .btn-primary {
 
 body.dark .navbar {
   background: $body-bg-dark;
-  opacity: 0.975;
   border-bottom: 1px solid $border-dark;
 }
 
@@ -76,26 +75,8 @@ body.dark .navbar-light .navbar-text {
   color: $navbar-dark-color;
 }
 
-body.dark .alert-primary a {
-  color: $body-bg-dark;
-}
-
-body.dark .alert-warning {
-  background: $body-overlay-dark;
-  color: $body-color-dark;
-}
-
 body.dark .page-links a {
   color: $body-color-dark;
-}
-
-body.dark .showcase-meta a {
-  color: $body-color-dark;
-}
-
-body.dark .showcase-meta a:hover,
-body.dark .showcase-meta a:focus {
-  color: $link-color-dark;
 }
 
 body.dark .docs-link:hover,
@@ -263,31 +244,16 @@ body.dark .navbar .menu-icon .navicon::after {
   background: $navbar-dark-color;
 }
 
-body.dark .logo-light {
-  display: none !important;
-}
-
-body.dark .logo-dark {
-  display: inline-block !important;
-}
-
-body.dark .bg-light {
-  background: darken($body-bg-dark, 1.5%) !important;
-}
-
-body.dark .bg-dots {
-  background-image: radial-gradient($dots-dark 15%, transparent 15%);
-}
-
 body.dark .text-muted {
-  color: darken($body-color-dark, 7.5%) !important;
+  color: color.adjust($body-color-dark, $lightness: -7.5%) !important;
 }
 
-body.dark .alert-primary {
-  background: $link-color-dark;
-  color: $body-bg-dark;
+body.dark #suggestions a:hover,
+body.dark #suggestions a:focus {
+  background: $body-overlay-dark;
 }
 
-body.dark .figure-caption {
+body.dark #suggestions span:first-child,
+body.dark #suggestions span:nth-child(2) {
   color: $body-color-dark;
 }

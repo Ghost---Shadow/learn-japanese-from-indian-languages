@@ -1,0 +1,21 @@
+baseURL = "https://ghost---shadow.github.io/learn-japanese-from-indian-languages/"
+locale = "en-US"
+title = "Learn Japanese from Indian languages"
+disableAliases = true
+disableHugoGeneratorInject = true
+disableKinds = ["taxonomy", "term"]
+enableEmoji = true
+enableRobotsTXT = true
+
+[markup.goldmark.extensions]
+  linkify = false
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  noClasses = false
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
