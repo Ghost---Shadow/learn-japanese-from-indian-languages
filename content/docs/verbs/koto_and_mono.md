@@ -22,10 +22,10 @@ Japanese has two words for "thing". `koto` is for intangible things such as matt
 `no koto` after a noun means "about" it. It is like `ke baare mein` in Hindi or `byapare` in Bengali.
 
 <pre class="word-highlighter">
-English:  #4{I} #3{know} #2{about} #1{him}
+English:  #4{[I]} #3{know} #2{about} #1{him}
 Japanese: #1{Kare} no #2{koto} wo #3{shitte iru}
-Hindi:    #4{Main} #1{uske} #2{baare mein} #3{jaanta hoon}
-Bengali:  #4{Ami} #1{or} #2{byapare} #3{jani}
+Hindi:    #4{[Main]} #1{uske} #2{baare mein} #3{jaanta hoon}
+Bengali:  #4{[Ami]} #1{or} #2{byapare} #3{jani}
 </pre>
 
 ### Matters and actions
@@ -33,7 +33,7 @@ Bengali:  #4{Ami} #1{or} #2{byapare} #3{jani}
 `koto` is also the English word `thing` when you mean something said or done. Usually `baat` in Hindi and `kotha` or `byapar` in Bengali.
 
 <pre class="word-highlighter">
-English:  He #4{said} a #1{strange} #2{thing}
+English:  #3{He} #4{said} a #1{strange} #2{thing}
 Japanese: #3{Kare} wa #1{hen na} #2{koto} wo #4{itta}
 Hindi:    #3{Usne} #1{ajeeb} #2{baat} #4{kahi}
 Bengali:  #3{O} #1{odbhut} #2{kotha} #4{bollo}
@@ -44,9 +44,9 @@ Bengali:  #3{O} #1{odbhut} #2{kotha} #4{bollo}
 `mono` is used for physical objects. Usually `cheez` in Hindi and `jinish` in Bengali.
 
 <pre class="word-highlighter">
-English:  #4{What} is #1{this} #2{weird} #3{thing}?
+English:  #4{What} #5{is} #1{this} #2{weird} #3{thing}?
 Japanese: #1{Kono} #2{hen na} #3{mono} wa #4{nani}?
-Hindi:    #1{Yeh} #2{ajeeb} #3{cheez} #4{kya} hai?
+Hindi:    #1{Yeh} #2{ajeeb} #3{cheez} #4{kya} #5{hai}?
 Bengali:  #1{Ei} #2{odbhut} #3{jinish}-ta #4{ki}?
 </pre>
 

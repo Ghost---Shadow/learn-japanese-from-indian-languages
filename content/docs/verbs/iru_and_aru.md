@@ -28,10 +28,10 @@ Bengali:      #1{beral} #2{ache}
 </pre>
 
 <pre class="word-highlighter">
-English:      There #2{is no} #1{table}
-Japanese:     #1{tsukue} ga #2{arimasen}
-Hindi:        #1{table} #2{nahi hai}
-Bengali:      #1{table} #2{nei}
+English:  There #2{is} #3{no} #1{table}
+Japanese: #1{tsukue} ga #2{ari}#3{masen}
+Hindi:    #1{table} #3{nahi} #2{hai}
+Bengali:  #1{table} #3{nei}
 </pre>
 
 The [remaining examples](https://www.learn-japanese-adventure.com/arimasu-imasu-existence.html) have been left as an exercise for the reader.
@@ -80,9 +80,9 @@ Bengali:  #1{Bhoot}-er #2{ostitto ache} #3{ki}?
 Position words are nouns, joined with `no`. The order is the same as in Hindi, `mez ke upar`.
 
 <pre class="word-highlighter">
-English:  The #4{cat} is #3{under} the #1{table}
-Japanese: #4{Neko} wa #1{tsukue} #2{no} #3{shita} ni imasu
-Hindi:    #4{Billi} #1{mez} #2{ke} #3{neeche} hai
+English:  The #4{cat} #5{is} #3{under} the #1{table}
+Japanese: #4{Neko} wa #1{tsukue} #2{no} #3{shita} ni #5{imasu}
+Hindi:    #4{Billi} #1{mez} #2{ke} #3{neeche} #5{hai}
 Bengali:  #4{Beral}-ta #1{table}#2{-er} #3{niche}
 </pre>
 

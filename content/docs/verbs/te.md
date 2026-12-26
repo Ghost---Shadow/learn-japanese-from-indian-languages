@@ -29,7 +29,7 @@ This form is difficult to translate to English.
 Let's take an example
 
 <pre class="word-highlighter">
-English:  I #2{woke up} in the #1{morning}, #3{then} I #5{ate} #4{breakfast}, #3{then} I #8{went} to #7{school}
+English:  [I] #2{woke up} in the #1{morning}, #3{then} [I] #5{ate} #4{breakfast}, #3{then} [I] #8{went} to #7{school}
 Japanese: #1{Asa} #2{oki}#3{te}, #4{asagohan} wo #5{tabe}#3{te}, #7{gakkou} e #8{ikimashita}
 Hindi:    #1{Subah} #2{uth} #3{ke}, #4{naashta} #5{kha} #3{ke}, #7{school} #8{gaya}
 Bengali:  #1{Shokale} #2{uth}#3{e}, #4{jolkhabar} #5{khe}#3{ye}, #7{school}-e #8{gelam}
@@ -38,10 +38,10 @@ Bengali:  #1{Shokale} #2{uth}#3{e}, #4{jolkhabar} #5{khe}#3{ye}, #7{school}-e #8
 ## te miru (try doing)
 
 <pre class="word-highlighter">
-English:  #3{Try} #1{eating} it
-Japanese: #1{Tabete} #3{mite} kudasai
-Hindi:    #1{Kha kar} #3{dekhiye}
-Bengali:  #1{Kheye} #3{dekhun}
+English:  #4{Please} #3{try} #1{eating} [it]
+Japanese: #1{Tabete} #3{mite} #4{kudasai}
+Hindi:    #1{Kha kar} #3{dekh}#4{iye}
+Bengali:  #1{Kheye} #3{dekh}#4{un}
 </pre>
 
 `te mitai` means "would like to try": `itte mitai desu` (I would like to try going).
@@ -49,10 +49,10 @@ Bengali:  #1{Kheye} #3{dekhun}
 ## naide (without doing)
 
 <pre class="word-highlighter">
-English:  I #4{left} #3{without} #2{eating} #1{breakfast}
+English:  #5{[I]} #4{left} #3{without} #2{eating} #1{breakfast}
 Japanese: #1{Asagohan} wo #2{tabe}#3{naide} #4{demashita}
-Hindi:    Main #1{naashta} #2{kiye} #3{bina} #4{nikal gaya}
-Bengali:  Ami #1{jolkhabar} #3{na} #2{kheye} #4{beriye gelam}
+Hindi:    #5{[Main]} #1{naashta} #2{kiye} #3{bina} #4{nikal gaya}
+Bengali:  #5{[Ami]} #1{jolkhabar} #3{na} #2{kheye} #4{beriye gelam}
 </pre>
 
 The same `naide` also means "instead of". `nagara` is different: it is for two actions at once (`aruki nagara`, while walking).
@@ -62,10 +62,10 @@ The same `naide` also means "instead of". `nagara` is different: it is for two a
 Use the masu stem + `nagara` when one person does two things at once. The main action comes last.
 
 <pre class="word-highlighter">
-English:  I #4{study} #2{while} #3{listening to} #1{music}
+English:  #5{[I]} #4{study} #2{while} #3{listening to} #1{music}
 Japanese: #1{Ongaku} wo #3{kiki}#2{nagara} #4{benkyou shimasu}
-Hindi:    Main #1{gaana} #3{sunte} #2{hue} #4{padhta hoon}
-Bengali:  Ami #1{gaan} #3{shunte} #2{shunte} #4{pori}
+Hindi:    #5{[Main]} #1{gaana} #3{sunte} #2{hue} #4{padhta hoon}
+Bengali:  #5{[Ami]} #1{gaan} #3{shunte} #2{shunte} #4{pori}
 </pre>
 
 ## te for cause
@@ -73,8 +73,8 @@ Bengali:  Ami #1{gaan} #3{shunte} #2{shunte} #4{pori}
 The `te` form can give a reason, but only when the result is a feeling or something beyond your control. Do not follow it with a request, order or plan: use `kara` for those.
 
 <pre class="word-highlighter">
-English:  I am #3{glad} #2{to} #1{meet you}
+English:  #5{[I] am} #3{glad} to #1{meet} #4{[you]}
 Japanese: #1{Oai dekite} #3{ureshii} desu
-Hindi:    #1{Aapse milkar} #3{khushi hui}
-Bengali:  #1{Apnar shathe dekha hoye} #3{bhalo laglo}
+Hindi:    #4{[Aapse]} #1{milkar} #3{khushi hui}
+Bengali:  #4{[Apnar shathe]} #1{dekha hoye} #3{bhalo laglo}
 </pre>

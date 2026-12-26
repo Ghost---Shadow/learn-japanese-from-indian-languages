@@ -50,10 +50,10 @@ In Japanese, certain suffixes are used after names to show respect. These are an
 Let us take an example:
 
 <pre class="word-highlighter">
-English:  #1{Mr.} #2{Tanaka}, #5{are} you #3{ok}#4{?}
+English:  #1{Mr.} #2{Tanaka}, #5{are} [you] #3{ok}#4{?}
 Japanese: #2{Tanaka}-#1{san}, #3{daijoubu} #5{desu} #4{ka}?
-Hindi:    #2{Tanaka}-#1{ji}, sab #3{theek} #5{hai} #4{kya}?
-Bengali:  #2{Tanaka}-#1{da}, sob #3{thik} #5{ache} #4{ki}?
+Hindi:    #2{Tanaka}-#1{ji}, [sab] #3{theek} #5{hai} #4{kya}?
+Bengali:  #2{Tanaka}-#1{da}, [sob] #3{thik} #5{ache} #4{ki}?
 </pre>
 
 Here is a table of commonly used suffixes and their equivalents in other languages:
@@ -99,16 +99,16 @@ In Hindi and Bengali, politeness mostly follows the person you are talking **abo
 Let us imagine a scenario where you are asking your senior if he has eaten, while informing him that your junior has already eaten.
 
 <pre class="word-highlighter">
-English:     #1{Senior}, have #6{you} #2{eaten}#5{?}                 #3{Junior} has #4{already} #2{eaten}.
+English:     #1{Senior}, have #6{[you]} #2{eaten}#5{?}                 #3{Junior} has #4{already} #2{eaten}.
 
 J (correct): #1{Senpai}, #2{tabe}#7{mashita} #5{ka}?              #3{Kouhai} wa #4{mou} #2{tabe}#7{mashita}.
 J (wrong):   #1{Senpai}, #2{tabe}#7{mashita} #5{ka}?              #3{Kouhai} wa #4{mou} #2{tabe}#8{ta}.
 
-H (correct): #1{Bhaiya}, #6{aap} ne #2{kha liya} #5{kya}?        #3{Chhote} ne #4{pehle hi} #2{kha liya}.
-H (wrong):   #1{Bhaiya}, #6{aap} ne #2{kha liya} #5{kya}?        #3{Chhote} #8{ji} ne #4{pehle hi} #2{kha liya}.
+H (correct): #1{Bhaiya}, #6{[aap] ne} #2{kha liya} #5{kya}?      #3{Chhote} ne #4{pehle hi} #2{kha liya}.
+H (wrong):   #1{Bhaiya}, #6{[aap] ne} #2{kha liya} #5{kya}?      #3{Chhote} #8{ji} ne #4{pehle hi} #2{kha liya}.
 
-B (correct): #1{Dada}, #6{apni} #2{kheye}#7{chen} #5{ki}?          #3{Bhai} #4{age-i} #2{kheye}#7{che}.
-B (wrong):   #1{Dada}, #6{apni} #2{kheye}#7{chen} #5{ki}?          #3{Bhai} #4{age-i} #2{kheye}#8{chen}.
+B (correct): #1{Dada}, #6{[apni]} #2{kheye}#7{chen} #5{ki}?        #3{Bhai} #4{age-i} #2{kheye}#7{che}.
+B (wrong):   #1{Dada}, #6{[apni]} #2{kheye}#7{chen} #5{ki}?        #3{Bhai} #4{age-i} #2{kheye}#8{chen}.
 </pre>
 
 Since you are talking to your senior, every Japanese sentence stays in the polite form, even the one about your junior. In Hindi and Bengali you would instead drop the honorific for the junior.

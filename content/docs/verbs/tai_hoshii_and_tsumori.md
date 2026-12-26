@@ -23,7 +23,7 @@ sources:
 Adding `-tai` to the masu stem of a verb (`tabemasu` → `tabe`) makes it a wish.
 
 <pre class="word-highlighter">
-English:  I #1{want} to #2{eat}!
+English:  [I] #1{want} to #2{eat}!
 Japanese: #2{Tabe}#1{tai}!
 Hindi:    #2{Khana} #1{chahta hoon}!
 Bengali:  #2{Khete} #1{chai}!
@@ -34,10 +34,10 @@ Bengali:  #2{Khete} #1{chai}!
 `hoshii` is used when you want a thing (a noun) rather than an action.
 
 <pre class="word-highlighter">
-English:  Do you #2{want} #1{something to eat}?
-Japanese: #1{tabemono} #2{hoshii}?
-Hindi:    #1{Khane ki cheez} #2{chahiye}?
-Bengali:  #1{Khaowar jinish} #2{chai}?
+English:  Do #4{[you]} #2{want} #3{something} to #1{eat}#5{?}
+Japanese: #1{tabe}#3{mono} #2{hoshii}?
+Hindi:    #4{[Aapko]} #1{khane} ki #3{cheez} #2{chahiye}?
+Bengali:  #4{[Apnar]} #1{khaowar} #3{jinish} #2{chai}?
 </pre>
 
 ## tsumori
@@ -45,10 +45,10 @@ Bengali:  #1{Khaowar jinish} #2{chai}?
 `tsumori` is used to denote intentions.
 
 <pre class="word-highlighter">
-English:  #1{What} do you #2{intend} to #3{do}?
+English:  #1{What} do #4{[you]} #2{intend} to #3{do}?
 Japanese: #1{Nani} wo #3{suru} #2{tsumori} da?
-Hindi:    #1{Kya} #3{karne} ka #2{irada} hai?
-Bengali:  #1{Ki} #3{korte} #2{chao}?
+Hindi:    #4{[Aapka]} #1{kya} #3{karne} ka #2{irada} hai?
+Bengali:  #4{[Tumi]} #1{ki} #3{korte} #2{chao}?
 </pre>
 
 ## Negative and past
@@ -69,10 +69,10 @@ Bengali:  #1{Ki} #3{korte} #2{chao}?
 Use the volitional form with `to omotte imasu` for an intention you are still considering. `tsumori` sounds more settled.
 
 <pre class="word-highlighter">
-English:  I am #3{thinking of} #2{going} to #1{Japan}
+English:  #4{[I]} am #3{thinking of} #2{going} to #1{Japan}
 Japanese: #1{Nihon} e #2{ikou} #3{to omotte imasu}
-Hindi:    Main #1{Japan} #2{jaane} ki #3{soch raha hoon}
-Bengali:  Ami #1{Japan} #2{jabo} #3{bhabchhi}
+Hindi:    #4{[Main]} #1{Japan} #2{jaane} ki #3{soch raha hoon}
+Bengali:  #4{[Ami]} #1{Japan} #2{jabo} #3{bhabchhi}
 </pre>
 
 Asking a senior `tsumori desu ka` about their plans can sound like questioning them. Ask `ikimasu ka` instead.

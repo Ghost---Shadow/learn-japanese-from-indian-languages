@@ -21,10 +21,10 @@ sources:
 Use the masu stem, then `ni`, then a motion verb (`iku`, `kuru`, `kaeru`). This matches `khane jaana` in Hindi and `khete jawa` in Bengali.
 
 <pre class="word-highlighter">
-English:  I #3{am going} #2{to} #1{see} a #4{film}
+English:  #5{[I]} #3{am going} #2{to} #1{see} a #4{film}
 Japanese: #4{Eiga} wo #1{mi} #2{ni} #3{ikimasu}
-Hindi:    #4{Film} #1{dekh}#2{ne} #3{ja raha hoon}
-Bengali:  #4{Cinema} #1{dekh}#2{te} #3{jachhi}
+Hindi:    #5{[Main]} #4{film} #1{dekh}#2{ne} #3{ja raha hoon}
+Bengali:  #5{[Ami]} #4{cinema} #1{dekh}#2{te} #3{jachhi}
 </pre>
 
 A noun for an activity works too: `kaimono ni ikimasu` (I am going shopping).
@@ -41,9 +41,9 @@ Bengali:  #2{Doya kore} #1{opekkha korun}
 </pre>
 
 <pre class="word-highlighter">
-English:  Please #2{don't} #1{forget}
-Japanese: #1{Wasure}#2{naide} kudasai
-Hindi:    #1{Bhooliye} #2{mat}
+English:  #3{Please} #2{don't} #1{forget}
+Japanese: #1{Wasure}#2{naide} #3{kudasai}
+Hindi:    #1{Bhool}#3{iye} #2{mat}
 Bengali:  #1{Bhulben} #2{na}
 </pre>
 

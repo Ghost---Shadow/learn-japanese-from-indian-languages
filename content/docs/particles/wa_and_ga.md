@@ -102,17 +102,19 @@ Questions often use `ga`, answers can use either:
 
 <pre class="word-highlighter">
 J (question): #1{Nani} #2{ga} #3{suki} #4{desu} #5{ka}?
-English:      #1{What} do you #3{like}#5{?}
-Hindi:        Aapko #1{kya} #3{pasand} #4{hai}#5{?}
-Bengali:      Apnar #1{ki} #3{pochhondo}#5{?}
+English:      #1{What} do #8{[you]} #3{like}#5{?}
+Hindi:        #8{[Aapko]} #1{kya} #3{pasand} #4{hai}#5{?}
+Bengali:      #8{[Apnar]} #1{ki} #3{pochhondo}#5{?}
 
 J (answer):   #6{Ringo} #2{ga} #3{suki} #4{desu}       (apples are what I like)
-Hindi:        Mujhe #6{seb} #2{hi} #3{pasand} #4{hai}
-Bengali:      Amar #6{apel}#2{-i} #3{pochhondo}
+English:      #6{Apples} #2{are what} [I] #3{like}
+Hindi:        [Mujhe] #6{seb} #2{hi} #3{pasand} #4{hai}
+Bengali:      [Amar] #6{apel}#2{-i} #3{pochhondo}
 
 J (answer):   #6{Ringo} #7{wa} #3{suki} #4{desu}       (as for apples, I like them)
-Hindi:        #6{Seb} #7{to} mujhe #3{pasand} #4{hai}
-Bengali:      #6{Apel} #7{to} amar #3{pochhondo}
+English:      #7{As for} #6{apples}, [I] #3{like} [them]
+Hindi:        #6{Seb} #7{to} [mujhe] #3{pasand} #4{hai}
+Bengali:      #6{Apel} #7{to} [amar] #3{pochhondo}
 </pre>
 
 ## Memory Tricks for Indian Language Speakers
@@ -145,9 +147,9 @@ Sometimes `ga` appears at the end of sentences, but this is different from the s
 
 <pre class="word-highlighter">
 Japanese: #1{Oishii} #2{desu} #3{ga}...
-English:  #4{It}#2{'s} #1{delicious}, #3{but}...
-Hindi:    #4{Yeh} #1{swadisht} #2{hai}, #3{lekin}...
-Bengali:  #4{Eta} #1{shushadu}, #3{kintu}...
+English:  #4{[It]}#2{'s} #1{delicious}, #3{but}...
+Hindi:    #4{[Yeh]} #1{swadisht} #2{hai}, #3{lekin}...
+Bengali:  #4{[Eta]} #1{shushadu}, #3{kintu}...
 </pre>
 
 ### Expressing Hesitation or Politeness
@@ -179,8 +181,8 @@ The particle `ka` will be discussed in a [later chapter](../ka_and_ne/).
 `ga` can also simply lead into the next sentence, with no sense of "but".
 
 <pre class="word-highlighter">
-English:  #1{Excuse me}, I #2{have a question}
-Japanese: #1{Sumimasen} #3{ga}, #2{shitsumon ga arimasu}
-Hindi:    #1{Maaf kijiye}, #2{ek sawaal hai}
-Bengali:  #1{Maaf korben}, #2{ekta proshno achhe}
+English:  #1{Excuse me}, #5{[I]} #4{have} #6{a} #2{question}
+Japanese: #1{Sumimasen} #3{ga}, #2{shitsumon} ga #4{arimasu}
+Hindi:    #1{Maaf kijiye}, #6{ek} #2{sawaal} #4{hai}
+Bengali:  #1{Maaf korben}, #6{ekta} #2{proshno} #4{achhe}
 </pre>

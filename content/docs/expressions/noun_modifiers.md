@@ -26,17 +26,17 @@ Bengali:  #3{amar} #2{kena} #1{boi}
 </pre>
 
 <pre class="word-highlighter">
-English:  the #1{man} who is #2{sleeping} #3{over there}
+English:  the #1{man} [who is] #2{sleeping} #3{over there}
 Japanese: #3{asoko de} #2{nete iru} #1{hito}
-Hindi:    #3{wahan} #2{so raha} #1{aadmi}
+Hindi:    #3{wahan} #2{so raha [hua]} #1{aadmi}
 Bengali:  #3{okhane} #2{ghumiye thaka} #1{lok}
 </pre>
 
 The verb before the noun is in the plain form. Inside the description, the subject takes `ga` or `no`, never `wa`.
 
 <pre class="word-highlighter">
-English:  #4{This is} the #1{cake} that #2{my mother} #3{made}
-Japanese: #4{Kore wa} #2{haha no} #3{tsukutta} #1{keeki} #4{desu}
-Hindi:    #4{Yeh} #2{maa ka} #3{banaya} #1{cake} #4{hai}
+English:  #4{This} #5{is} the #1{cake} [that] #2{my mother} #3{made}
+Japanese: #4{Kore} wa #2{haha} no #3{tsukutta} #1{keeki} #5{desu}
+Hindi:    #4{Yeh} #2{maa ka} #3{banaya} #1{cake} #5{hai}
 Bengali:  #4{Eta} #2{mayer} #3{banano} #1{cake}
 </pre>

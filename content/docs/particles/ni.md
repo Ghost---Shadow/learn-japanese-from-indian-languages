@@ -34,10 +34,10 @@ Just like "mein" in Hindi and "te" in Bengali, "ni" tells us WHERE something is 
 ## Going to a place (Direction)
 
 <pre class="word-highlighter">
-English:  #1{I} #7{go} #3{to} #4{school}
+English:  #1{[I]} #7{go} #3{to} #4{school}
 Japanese: #4{Gakkou} #3{ni} #7{ikimasu}
-Hindi:    #1{Main} #4{school} #7{jaata hoon}
-Bengali:  #1{Ami} #4{school}#3{-e} #7{jai}
+Hindi:    #1{[Main]} #4{school} #7{jaata hoon}
+Bengali:  #1{[Ami]} #4{school}#3{-e} #7{jai}
 </pre>
 
 Bengali marks the destination with `-e`, just as Japanese uses `ni`. Hindi usually needs no postposition here.
@@ -45,10 +45,10 @@ Bengali marks the destination with `-e`, just as Japanese uses `ni`. Hindi usual
 ## At a specific time
 
 <pre class="word-highlighter">
-English:  #1{I} #7{wake up} #3{at} #4{7 o'clock}
+English:  #1{[I]} #7{wake up} #3{at} #4{7 o'clock}
 Japanese: #4{Shichi-ji} #3{ni} #7{okimasu}
-Hindi:    #1{Main} #4{saat baje} #7{uthta hoon}
-Bengali:  #1{Ami} #4{saat-ta}#3{-y} #7{uthi}
+Hindi:    #1{[Main]} #4{saat baje} #7{uthta hoon}
+Bengali:  #1{[Ami]} #4{shaat-ta}#3{-y} #7{uthi}
 </pre>
 
 For time, "ni" is like saying "at" in English. Hindi and Bengali often don't need a separate word for this.
@@ -56,10 +56,10 @@ For time, "ni" is like saying "at" in English. Hindi and Bengali often don't nee
 ## Purpose (In order to)
 
 <pre class="word-highlighter">
-English:  #1{I} #5{came} #3{to} #4{study}
+English:  #1{[I]} #5{came} #3{to} #4{study}
 Japanese: #4{Benkyou} shi #3{ni} #5{kimashita}
-Hindi:    #1{Main} #4{padhne} #3{ke liye} #5{aaya}
-Bengali:  #1{Ami} #4{pora}-r #3{jonno} #5{eshechi}
+Hindi:    #1{[Main]} #4{padhne} #3{ke liye} #5{aaya}
+Bengali:  #1{[Ami]} #4{pora}-r #3{jonno} #5{eshechi}
 </pre>
 
 Here "ni" shows purpose, similar to "ke liye" in Hindi and "jonno" in Bengali.

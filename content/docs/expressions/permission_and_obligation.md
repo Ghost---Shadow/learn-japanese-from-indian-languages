@@ -21,16 +21,16 @@ sources:
 ## Permission: te mo ii
 
 <pre class="word-highlighter">
-English:  #3{May I} #1{take} a #2{photo}?
-Japanese: #2{Shashin} wo #1{totte} #3{mo ii desu ka}?
-Hindi:    #3{Kya main} #2{photo} #1{le} #3{sakta hoon}?
-Bengali:  #3{Ami ki} #2{chhobi} #1{tulte} #3{pari}?
+English:  #3{May} #4{[I]} #1{take} a #2{photo}#5{?}
+Japanese: #2{Shashin} wo #1{totte} #3{mo ii desu} #5{ka}?
+Hindi:    #5{Kya} #4{[main]} #2{photo} #1{le} #3{sakta hoon}?
+Bengali:  #4{[Ami]} #5{ki} #2{chhobi} #1{tulte} #3{pari}?
 </pre>
 
 ## Prohibition: te wa ikemasen
 
 <pre class="word-highlighter">
-English:  You #3{must not} #1{smoke} #2{here}
+English:  [You] #3{must not} #1{smoke} #2{here}
 Japanese: #2{Koko de} #1{tabako wo sutte} #3{wa ikemasen}
 Hindi:    #2{Yahan} #1{cigarette peena} #3{mana hai}
 Bengali:  #2{Ekhane} #1{cigarette khawa} #3{baron}
@@ -43,10 +43,10 @@ To refuse politely, say `sumimasen, chotto...` (sorry, that is a little...) rath
 Literally "if I do not, it will not do", which is exactly how Hindi and Bengali say it.
 
 <pre class="word-highlighter">
-English:  I #3{have to} #1{study}
-Japanese: #1{Benkyou shi}#2{nakereba} #3{narimasen}
-Hindi:    #1{Padhna} #3{padega}
-Bengali:  #1{Porte} #3{hobe}
+English:  #4{[I]} #3{have to} #1{study}
+Japanese: #1{Benkyou shi}#3{nakereba narimasen}
+Hindi:    #4{[Mujhe]} #1{padhna} #3{padega}
+Bengali:  #4{[Amake]} #1{porte} #3{hobe}
 </pre>
 
 | Style    | Ending              |
@@ -60,10 +60,10 @@ Bengali:  #1{Porte} #3{hobe}
 ## Not necessary: nakute mo ii
 
 <pre class="word-highlighter">
-English:  You #3{don't need to} #1{come}
+English:  #4{[You]} #2{don't} #3{need to} #1{come}
 Japanese: #1{Ko}#2{nakute} #3{mo ii desu}
-Hindi:    #1{Aane} ki #3{zaroorat nahi}
-Bengali:  #1{Ashar} #3{dorkar nei}
+Hindi:    #4{[Aapko]} #1{aane} ki #3{zaroorat} #2{nahi}
+Bengali:  #4{[Apnar]} #1{ashar} #3{dorkar} #2{nei}
 </pre>
 
 A question such as `ikanakereba narimasen ka` (do I have to go?) is answered with `hai, ikanakereba narimasen` or `iie, ikanakute mo ii desu`.

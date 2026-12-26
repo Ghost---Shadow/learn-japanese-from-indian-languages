@@ -75,11 +75,11 @@ The `-te` form is covered in detail in [its own chapter](../te/).
 The potential is used to express that one has the [ability](https://japanese.stackexchange.com/a/33063/41336) to do something.
 
 <pre class="word-highlighter">
-E (wiki): I #3{can} #2{read} #1{Japanese}
-E (alt):  #1{Japanese} is #2{read}#3{able} by me.
+E (wiki): #4{[I]} #3{can} #2{read} #1{Japanese}
+E (alt):  #1{Japanese} is #2{read}#3{able} [by me].
 Japanese: #1{Nihongo} ga #2{yom}#3{eru}
-Hindi:    #1{Japani} #2{padh} #3{sakta hoon}
-Bengali:  #1{Japani} #2{porte} #3{pari}
+Hindi:    #4{[Main]} #1{Japani} #2{padh} #3{sakta hoon}
+Bengali:  #4{[Ami]} #1{Japani} #2{porte} #3{pari}
 </pre>
 
 It can also be used to ask for things, e.g. `koohii kaeru?`: "Can (you) buy (some) coffee?"
@@ -102,15 +102,15 @@ Bengali:  #1{Ei} #2{TV}-ta #4{Toshiba}#5{r dara} #3{banano hoyechhilo}
 This is to inform if someone is letting or making someone do something.
 
 <pre class="word-highlighter">
-English:  (I) #2{make} (him) #3{do} his #1{homework}
+English:  #4{[I]} #2{make} [him] #3{do} [his] #1{homework}
 Japanese: #1{Shukudai} wo #3{sa}#2{seru}
-Hindi:    #1{Homework} #3{kar}#2{waunga}
-Bengali:  #1{Porashona} #3{kor}#2{abo}
+Hindi:    #4{[Main]} #1{homework} #3{kar}#2{waunga}
+Bengali:  #4{[Ami]} #1{homework} #3{kor}#2{abo}
 </pre>
 
 <pre class="word-highlighter">
-English:  #2{Do} #3{not} #2{let} #1{eat}
-Japanese: #1{tabe}#2{sase}#3{nai}
+English:  #3{Don't} #2{let} [them] #1{eat}
+Japanese: #1{tabe}#2{sase}#3{naide}
 Hindi:    #1{khane} #3{mat} #2{do}
 Bengali:  #1{khete} #2{diyo} #3{na}
 </pre>
@@ -118,20 +118,20 @@ Bengali:  #1{khete} #2{diyo} #3{na}
 In Bengali `-k` suffix is also used
 
 <pre class="word-highlighter">
-English:      #2{If} he #1{dies}, #4{let} him #3{die}
-Japanese:     #1{shin}#2{eba} #3{shin}#4{aseru}
-Hindi:        #1{marta hai} #2{to} #3{mar}#4{ne do}
-Bengali:      #1{mor}#2{le} #3{mor}#4{te dao}
-Bengali(alt): #1{mor}#2{le} #3{mor}#4{uk}
+English:  #2{If} #5{[he]} #1{dies}, #4{let} [him] #3{die}
+Japanese: #1{shin}#2{eba} #3{shin}#4{asero}
+Hindi:    #5{[woh]} #1{marta hai} #2{to} #3{mar}#4{ne do}
+Bengali:  #5{[o]} #1{mor}#2{le} #3{mor}#4{te dao}
+B (alt):  #5{[o]} #1{mor}#2{le} #3{mor}#4{uk}
 </pre>
 
 ## Causative passive
 
 <pre class="word-highlighter">
-English:  (I) #3{was} #2{made to} #1{buy} (something)
+English:  #4{[I]} #3{was} #2{made to} #1{buy} [something]
 Japanese: #1{Kawa}#2{serare}#3{ta}
-Hindi:    Mujhse #1{kharid}#2{waya} #3{gaya}
-Bengali:  Amake diye #1{kin}#2{ono} #3{hoyechhilo}
+Hindi:    #4{[Mujhse]} #1{kharid}#2{waya} #3{gaya}
+Bengali:  #4{[Amake diye]} #1{kin}#2{ano} #3{hoyechhilo}
 </pre>
 
 ## Conditional
@@ -143,7 +143,7 @@ Conditional forms will be discussed in detail in a later chapter
 `-u` is replaced with `-e`, and `-ru` verbs like `taberu` take `-ro`. This is a blunt command; use `-te kudasai` to ask politely.
 
 <pre class="word-highlighter">
-English:  (you) #1{stop}
+English:  #2{[you]} #1{stop}
 Japanese: #1{tomar}#2{e}
 Hindi:    #1{ruk}#2{o}
 Bengali:  #1{tham}#2{o}
@@ -172,7 +172,7 @@ Bengali:  #2{cholo} #1{khai}
 `dekiru` (can) can follow a noun, or a verb with `koto ga`.
 
 <pre class="word-highlighter">
-English:  #1{I} #3{can} speak #2{Japanese}
+English:  #1{I} #3{can} [speak] #2{Japanese}
 Japanese: #1{Watashi} wa #2{Nihongo} ga #3{dekimasu}
 Hindi:    #1{Mujhe} #2{Japanese} #3{aati hai}
 Bengali:  #1{Ami} #2{Japanese} #3{pari}

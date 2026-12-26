@@ -27,10 +27,10 @@ sources:
 | han      | half past   | raishuu  | next week    |
 
 <pre class="word-highlighter">
-English:  #4{It is} #2{half past} #1{three}
-Japanese: Ima #1{san-ji} #2{han} #4{desu}
-Hindi:    Abhi #2{saadhe} #1{teen} #4{hain}
-Bengali:  Ekhon #2{shaare} #1{tin-te}
+English:  #5{Now} #4{[it] is} #2{half past} #1{three}
+Japanese: #5{Ima} #1{san-ji} #2{han} #4{desu}
+Hindi:    #5{Abhi} #2{saadhe} #1{teen [baje]} #4{hain}
+Bengali:  #5{Ekhon} #2{shaare} #1{tin-te [baje]}
 </pre>
 
 ## When to use ni
@@ -38,17 +38,17 @@ Bengali:  Ekhon #2{shaare} #1{tin-te}
 Use `ni` with clock times, dates and weekdays. Leave it out with words like "today", "tomorrow" and "every day".
 
 <pre class="word-highlighter">
-English:  I #3{get up} #2{at} #1{six o'clock}
+English:  #4{[I]} #3{get up} #2{at} #1{six o'clock}
 Japanese: #1{Roku-ji} #2{ni} #3{okimasu}
-Hindi:    Main #1{chhe baje} #3{uthta hoon}
-Bengali:  Ami #1{chhoy-ta}#2{y} #3{uthi}
+Hindi:    #4{[Main]} #1{chhe baje} #3{uthta hoon}
+Bengali:  #4{[Ami]} #1{chhoy-ta}#2{y} #3{uthi}
 </pre>
 
 <pre class="word-highlighter">
-English:  I will #2{go} #1{tomorrow}
+English:  #3{[I]} will #2{go} #1{tomorrow}
 Japanese: #1{Ashita} #2{ikimasu}
-Hindi:    Main #1{kal} #2{jaunga}
-Bengali:  Ami #1{kal} #2{jabo}
+Hindi:    #3{[Main]} #1{kal} #2{jaunga}
+Bengali:  #3{[Ami]} #1{kal} #2{jabo}
 </pre>
 
 ## How long
@@ -56,17 +56,17 @@ Bengali:  Ami #1{kal} #2{jabo}
 Duration takes no particle. Add `-kan` for a span of time, and `gurai` (or `kurai`) for "about".
 
 <pre class="word-highlighter">
-English:  I #3{studied} #2{for about} #1{two hours}
-Japanese: #1{Ni-jikan} #2{gurai} #3{benkyou shimashita}
-Hindi:    Maine #2{lagbhag} #1{do ghante} #3{padha}
-Bengali:  Ami #2{praay} #1{du ghonta} #3{porechhi}
+English:  #4{[I]} #3{studied} for #2{about} #1{two} #5{hours}
+Japanese: #1{Ni}-#5{jikan} #2{gurai} #3{benkyou shimashita}
+Hindi:    #4{[Maine]} #2{lagbhag} #1{do} #5{ghante} #3{padha}
+Bengali:  #4{[Ami]} #2{praay} #1{du} #5{ghonta} #3{porechhi}
 </pre>
 
 <pre class="word-highlighter">
-English:  #3{How long} does it take #1{from here} to #2{the station}?
-Japanese: #1{Koko kara} #2{eki} made #3{dono gurai} kakarimasu ka?
-Hindi:    #1{Yahan se} #2{station} tak #3{kitna time} lagta hai?
-Bengali:  #1{Ekhan theke} #2{station} porjonto #3{koto khon} lage?
+English:  #3{How long} does [it] #4{take} #5{from} #1{here} #6{to} #2{the station}?
+Japanese: #1{Koko} #5{kara} #2{eki} #6{made} #3{dono gurai} #4{kakarimasu} ka?
+Hindi:    #1{Yahan} #5{se} #2{station} #6{tak} #3{kitna time} #4{lagta hai}?
+Bengali:  #1{Ekhan} #5{theke} #2{station} #6{porjonto} #3{koto khon} #4{lage}?
 </pre>
 
 | Question        | Meaning     |

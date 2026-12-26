@@ -43,10 +43,10 @@ Bengali:  #1{Ami} #2{roj sokale} #3{doudai}
 </pre>
 
 <pre class="word-highlighter">
-English:  #1{My brother} #3{works} #2{at a bank}
-Japanese: #1{Ani} wa #2{ginkou de} #3{hataraite imasu}
-Hindi:    #1{Mera bhai} #2{bank mein} #3{kaam karta hai}
-Bengali:  #1{Amar dada} #2{bank-e} #3{kaaj kore}
+English:  #1{My elder brother} #3{works} #4{at} a #2{bank}
+Japanese: #1{Ani} wa #2{ginkou} #4{de} #3{hataraite imasu}
+Hindi:    #1{Mere bhaiya} #2{bank} #4{mein} #3{kaam karte hain}
+Bengali:  #1{Amar dada} #2{bank}#4{-e} #3{kaaj kore}
 </pre>
 
 ## A state that continues
@@ -54,10 +54,10 @@ Bengali:  #1{Amar dada} #2{bank-e} #3{kaaj kore}
 With verbs of change, `te iru` describes the result, not the action. Hindi does this with `hua hai`.
 
 <pre class="word-highlighter">
-English:  The #1{window} is #2{open}
-Japanese: #1{Mado} ga #2{aite imasu}
-Hindi:    #1{Khidki} #2{khuli hui hai}
-Bengali:  #1{Janala}-ta #2{khola achhe}
+English:  The #1{window} #3{is} #2{open}
+Japanese: #1{Mado} ga #2{aite} #3{imasu}
+Hindi:    #1{Khidki} #2{khuli hui} #3{hai}
+Bengali:  #1{Janala}-ta #2{khola} #3{achhe}
 </pre>
 
 Clothes use a different verb for each part of the body.

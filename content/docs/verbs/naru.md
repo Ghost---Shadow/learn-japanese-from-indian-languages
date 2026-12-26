@@ -26,24 +26,24 @@ sources:
 - na-adjective or noun: add `ni naru`
 
 <pre class="word-highlighter">
-English:  It is #2{getting} #1{cold}
+English:  [It] is #2{getting} #1{cold}
 Japanese: #1{Samuku} #2{natte iru}
 Hindi:    #1{Thand} #2{ho rahi hai}
 Bengali:  #1{Thanda} #2{hoye jachhe}
 </pre>
 
 <pre class="word-highlighter">
-English:  #3{I} will #2{become} a #1{doctor}
+English:  #3{[I]} will #2{become} a #1{doctor}
 Japanese: #1{Isha} ni #2{naru}
-Hindi:    #3{Main} #1{doctor} #2{banunga}
-Bengali:  #3{Ami} #1{daktar} #2{hobo}
+Hindi:    #3{[Main]} #1{doctor} #2{banunga}
+Bengali:  #3{[Ami]} #1{daktar} #2{hobo}
 </pre>
 
 <pre class="word-highlighter">
-English:  #3{I} have #2{become} #1{well} #4{again}
+English:  #3{[I]} have #2{become} #1{well} #4{[again]}
 Japanese: #1{Genki} ni #2{natta}
-Hindi:    #3{Main} #4{phir se} #1{theek} #2{ho gaya}
-Bengali:  #3{Ami} #4{abar} #1{sustho} #2{hoye gechi}
+Hindi:    #3{[Main]} #4{[phir se]} #1{theek} #2{ho gaya}
+Bengali:  #3{[Ami]} #4{[abar]} #1{sustho} #2{hoye gechi}
 </pre>
 
 ## you ni naru (come to do)
@@ -51,10 +51,10 @@ Bengali:  #3{Ami} #4{abar} #1{sustho} #2{hoye gechi}
 For a change of habit or ability, use a verb followed by `you ni naru`. A potential form is very common here.
 
 <pre class="word-highlighter">
-English:  I have #3{become able to} #2{read} #1{kanji}
+English:  #4{[I]} have #3{become able to} #2{read} #1{kanji} #5{[now]}
 Japanese: #1{Kanji} ga #2{yomeru} #3{you ni narimashita}
-Hindi:    Ab main #1{kanji} #2{padh} #3{paata hoon}
-Bengali:  Ekhon ami #1{kanji} #2{porte} #3{pari}
+Hindi:    #5{[Ab]} #4{[main]} #1{kanji} #2{padh} #3{paane laga hoon}
+Bengali:  #5{[Ekhon]} #4{[ami]} #1{kanji} #2{porte} #3{parchhi}
 </pre>
 
 ## ku suru and ni suru (make something so)
@@ -62,17 +62,17 @@ Bengali:  Ekhon ami #1{kanji} #2{porte} #3{pari}
 `naru` is "becomes"; `suru` is "make it". This is `hona` against `karna`.
 
 <pre class="word-highlighter">
-English:  #2{Please make} the #3{room} #1{warm}
-Japanese: #3{Heya} wo #1{atatakaku} #2{shite kudasai}
-Hindi:    #3{Kamra} #1{garam} #2{kar dijiye}
-Bengali:  #3{Ghor}-ta #1{gorom} #2{kore din}
+English:  #4{Please} #2{make} the #3{room} #1{warm}
+Japanese: #3{Heya} wo #1{atatakaku} #2{shite} #4{kudasai}
+Hindi:    #3{Kamra} #1{garam} #2{kar} #4{dijiye}
+Bengali:  #3{Ghor}-ta #1{gorom} #2{kore} #4{din}
 </pre>
 
 `ni suru` with a noun also means choosing.
 
 <pre class="word-highlighter">
-English:  #2{I will have} the #1{coffee}
+English:  #3{[I]} #2{will have} the #1{coffee}
 Japanese: #1{Koohii} #2{ni shimasu}
-Hindi:    Main #1{coffee} #2{loonga}
-Bengali:  Ami #1{coffee} #2{nebo}
+Hindi:    #3{[Main]} #1{coffee} #2{loonga}
+Bengali:  #3{[Ami]} #1{coffee} #2{nebo}
 </pre>

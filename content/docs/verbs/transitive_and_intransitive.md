@@ -51,9 +51,9 @@ The particle is the clue: `wo` with transitive verbs, `ga` with intransitive one
 - transitive + `te aru`: someone did it on purpose, and it is still so
 
 <pre class="word-highlighter">
-English:  The #1{light} is #2{on}
-Japanese: #1{Denki} ga #2{tsuite imasu}
-Hindi:    #1{Batti} #2{jal rahi hai}
+English:  The #1{light} #3{is} #2{on}
+Japanese: #1{Denki} ga #2{tsuite} #3{imasu}
+Hindi:    #1{Batti} #2{jal rahi} #3{hai}
 Bengali:  #1{Alo} #2{jolchhe}
 </pre>
 

@@ -29,10 +29,10 @@ Bengali:  #2{Taratari} #1{doudao}
 </pre>
 
 <pre class="word-highlighter">
-English:  #1{Please sit} #2{quietly}
-Japanese: #2{Shizuka ni} #1{suwatte kudasai}
-Hindi:    #2{Chupchaap} #1{baithiye}
-Bengali:  #2{Chupchap} #1{boshun}
+English:  #3{Please} #1{sit} #2{quietly}
+Japanese: #2{Shizuka ni} #1{suwatte} #3{kudasai}
+Hindi:    #2{Chupchaap} #1{baith}#3{iye}
+Bengali:  #2{Chupchap} #1{bosh}#3{un}
 </pre>
 
 ## Common adverbs
@@ -49,8 +49,8 @@ Bengali:  #2{Chupchap} #1{boshun}
 `amari` and `zenzen` need a negative ending.
 
 <pre class="word-highlighter">
-English:  I #3{don't} #2{understand} #1{at all}
+English:  #4{[I]} #3{don't} #2{understand} #1{at all}
 Japanese: #1{Zenzen} #2{wakari}#3{masen}
-Hindi:    #1{Bilkul} #3{nahi} #2{samajh aaya}
-Bengali:  #1{Ektuo} #2{bujhte} #3{parini}
+Hindi:    #4{[Mujhe]} #1{bilkul} #2{samajh} #3{nahi} #2{aata}
+Bengali:  #4{[Ami]} #1{ektuo} #2{bujhte} #3{pari na}
 </pre>

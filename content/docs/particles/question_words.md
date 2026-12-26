@@ -26,10 +26,10 @@ Add `ka` to a question word to get "some-", and `mo` with a negative verb to get
 | itsu     | itsuka (some day)    | itsumo (always, even in positive) |
 
 <pre class="word-highlighter">
-English:  #3{Is there} #1{something} in the #2{box}?
-Japanese: #2{Hako} no naka ni #1{nanika} #3{arimasu ka}?
-Hindi:    #2{Dibbe} mein #1{kuch} #3{hai kya}?
-Bengali:  #2{Bakshe} #1{kichu} #3{achhe ki}?
+English:  #3{Is there} #1{something} #4{in} the #2{box}#5{?}
+Japanese: #2{Hako} no #4{naka ni} #1{nanika} #3{arimasu} #5{ka}?
+Hindi:    #2{Dibbe} #4{mein} #1{kuch} #3{hai} #5{kya}?
+Bengali:  #2{Baksh}#4{e} #1{kichu} #3{achhe} #5{ki}?
 </pre>
 
 <pre class="word-highlighter">
@@ -51,8 +51,8 @@ With other particles, the particle goes in the middle: `doko ni mo ikimasen` (I 
 `dokomo` with a positive verb means "everywhere".
 
 <pre class="word-highlighter">
-English:  It is #2{crowded} #1{everywhere}
-Japanese: #1{Dokomo} #2{konde imasu}
-Hindi:    #1{Har jagah} #2{bheed hai}
+English:  [It] #3{is} #2{crowded} #1{everywhere}
+Japanese: #1{Dokomo} #2{konde} #3{imasu}
+Hindi:    #1{Har jagah} #2{bheed} #3{hai}
 Bengali:  #1{Shob jaygay} #2{bheer}
 </pre>

@@ -32,8 +32,8 @@ Bengali:  #1{Ami} #2{ghumate} #3{jachhi}
 One exception is the "must not fail to" pattern, a double negative. `ikemasen` comes from `iku` (to go) and literally means "it cannot go".
 
 <pre class="word-highlighter">
-English:  #3{If} you #2{don't} #1{eat}, it #4{won't} #5{be okay}
+English:  #3{If} [you] #2{don't} #1{eat}, [it] #4{won't} #5{do}
 Japanese: #1{Tabe}#2{nai} #3{to} #5{ike}#4{masen}
 Hindi:    #2{Na} #1{khaya} #3{to} #4{nahi} #5{chalega}
-Bengali:  #2{Na} #1{khel}#3{e} to #5{cholbe} #4{na}
+Bengali:  #2{Na} #1{khel}#3{e to} #5{cholbe} #4{na}
 </pre>

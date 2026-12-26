@@ -46,17 +46,17 @@ Like Bengali `-ta` and `-jon`, Japanese adds a counter that depends on what you 
 The number usually comes after the particle, just as in "apple, two give me".
 
 <pre class="word-highlighter">
-English:  #3{Please give me} #2{two} #1{apples}
+English:  #3{Please give} [me] #2{two} #1{apples}
 Japanese: #1{Ringo} wo #2{futatsu} #3{kudasai}
-Hindi:    #2{Do} #1{seb} #3{dijiye}
-Bengali:  #2{Du-to} #1{apel} #3{din}
+Hindi:    [mujhe] #2{do} #1{seb} #3{dijiye}
+Bengali:  [amake] #2{du-to} #1{apel} #3{din}
 </pre>
 
 ## Listing with to
 
 <pre class="word-highlighter">
-English:  #1{One coffee} #3{and} #2{two teas}, #4{please}
-Japanese: #1{Koohii wo hitotsu} #3{to} #2{koucha wo futatsu} #4{kudasai}
-Hindi:    #1{Ek coffee} #3{aur} #2{do chai} #4{dijiye}
-Bengali:  #1{Ek-ta coffee} #3{ar} #2{du-to cha} #4{din}
+English:  #5{One} #1{coffee} #3{and} #6{two} [black] #2{teas}, #4{please [give]}
+Japanese: #1{Koohii} wo #5{hitotsu} #3{to} #2{koucha} wo #6{futatsu} #4{kudasai}
+Hindi:    #5{Ek} #1{coffee} #3{aur} #6{do} [kali] #2{chai} #4{dijiye}
+Bengali:  #5{Ek-ta} #1{coffee} #3{ar} #6{du-to} [lal] #2{cha} #4{din}
 </pre>

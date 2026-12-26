@@ -77,8 +77,8 @@ Verbs ending in a vowel plus `u` take `wa` before `nai`: `kau` → `kawanai`. Th
 ## Past of the polite form
 
 <pre class="word-highlighter">
-English:  #2{Yesterday} I #4{did not read} the #3{newspaper}
+English:  #2{Yesterday} #1{[I]} #4{did not read} the #3{newspaper}
 Japanese: #2{Kinou} #3{shinbun} wo #4{yomimasen deshita}
-Hindi:    #2{Kal} maine #3{akhbaar} #4{nahi padha}
-Bengali:  #2{Kal} ami #3{khoborer kagoj} #4{porini}
+Hindi:    #2{Kal} #1{[maine]} #3{akhbaar} #4{nahi padha}
+Bengali:  #2{Kal} #1{[ami]} #3{khoborer kagoj} #4{porini}
 </pre>

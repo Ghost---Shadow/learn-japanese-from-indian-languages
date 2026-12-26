@@ -34,9 +34,9 @@ Bengali:  #1{Ami} #2{beshi} #3{kheye felechhi}
 </pre>
 
 <pre class="word-highlighter">
-English:  #1{This} is #3{too} #2{expensive}
-Japanese: #1{Kore} wa #2{taka}#3{sugimasu}
-Hindi:    #1{Yeh} #3{bahut zyada} #2{mehnga} hai
+English:  #1{This} #4{is} #3{too} #2{expensive}
+Japanese: #1{Kore} wa #2{taka}#3{sugi}#4{masu}
+Hindi:    #1{Yeh} #3{bahut zyada} #2{mehnga} #4{hai}
 Bengali:  #1{Eta} #3{khub beshi} #2{daami}
 </pre>
 

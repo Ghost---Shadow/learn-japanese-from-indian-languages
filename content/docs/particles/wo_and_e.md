@@ -57,8 +57,8 @@ Bengali:  #1{Ami} #2{Japan}#3{-e} #4{jachhi}
 In a negative answer, `wo` usually changes to `wa`, adding the feeling of "not that, at least". `ga` also tends to become `wa`, while `ni` and `de` become `ni wa` and `de wa`. This is similar to adding `to` in Hindi or Bengali.
 
 <pre class="word-highlighter">
-English:  #5{No}, I #4{don't drink} #1{alcohol}
+English:  #5{No}, #3{[I]} #4{don't drink} #1{alcohol}
 Japanese: #5{Iie}, #1{osake} #2{wa} #4{nomimasen}
-Hindi:    #5{Nahi}, #1{sharab} #2{to} main #4{nahi peeta}
-Bengali:  #5{Na}, #1{mod} #2{to} ami #4{khai na}
+Hindi:    #5{Nahi}, #1{sharab} #2{to} #3{[main]} #4{nahi peeta}
+Bengali:  #5{Na}, #1{mod} #2{to} #3{[ami]} #4{khai na}
 </pre>

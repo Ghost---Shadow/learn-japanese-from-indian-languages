@@ -21,10 +21,10 @@ sources:
 Japanese has two kinds of adjectives. i-adjectives end in `-i` and go directly before the noun. na-adjectives need `na` between them and the noun. A few na-adjectives, such as `kirei` and `kirai`, also end in `i`.
 
 <pre class="word-highlighter">
-English:  #1{lovely} #2{child}
+English:  #1{beautiful} #2{child}
 Japanese: #1{kirei} #3{na} #2{kodomo}
-Hindi:    #1{pyara} #2{bachha}
-Bengali:  #1{sundor} #2{bachha}
+Hindi:    #1{sundar} #2{bachha}
+Bengali:  #1{sundor} #2{bachcha}
 </pre>
 
 <pre class="word-highlighter">
@@ -72,10 +72,10 @@ i-adjectives change their own ending. na-adjectives behave like nouns.
 To say "A and B", change `-i` to `-kute`, or add `de` to a na-adjective.
 
 <pre class="word-highlighter">
-English:  #1{This room} is #2{large} #3{and} #4{quiet}
-Japanese: #1{Kono heya} wa #2{hiro}#3{kute} #4{shizuka} desu
-Hindi:    #1{Yeh kamra} #2{bada} #3{aur} #4{shaant} hai
-Bengali:  #1{Ei ghor}-ta #2{boro} #3{ar} #4{shanto}
+English:  #5{This} #1{room} #6{is} #2{large} #3{and} #4{quiet}
+Japanese: #5{Kono} #1{heya} wa #2{hiro}#3{kute} #4{shizuka} #6{desu}
+Hindi:    #5{Yeh} #1{kamra} #2{bada} #3{aur} #4{shaant} #6{hai}
+Bengali:  #5{Ei} #1{ghor}-ta #2{boro} #3{ar} #4{shanto}
 </pre>
 
 Join only adjectives that agree in feeling: both good or both bad. The `te` form of `ii` is `yokute`.

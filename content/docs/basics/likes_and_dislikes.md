@@ -44,10 +44,10 @@ Bengali:  #1{Amar} #2{sobji} #3{bhalo lage na}
 `donna` means "what kind of".
 
 <pre class="word-highlighter">
-English:  #3{What kind of} #1{food} do you #2{like}?
-Japanese: #3{Donna} #1{tabemono} ga #2{suki desu ka}?
-Hindi:    Aapko #3{kaisa} #1{khana} #2{pasand hai}?
-Bengali:  Apnar #3{kemon} #1{khabar} #2{bhalo lage}?
+English:  #3{What kind of} #1{food} do #4{[you]} #2{like}#5{?}
+Japanese: #3{Donna} #1{tabemono} ga #2{suki desu} #5{ka}?
+Hindi:    #4{[Aapko]} #3{kaisa} #1{khana} #2{pasand hai}?
+Bengali:  #4{[Apnar]} #3{kemon} #1{khabar} #2{bhalo lage}?
 </pre>
 
 To ask for a preference, use `ii` (good): `koohii to ocha, dochira ga ii desu ka?` (coffee or tea?).
